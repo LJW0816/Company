@@ -176,7 +176,7 @@ capitalizeListTitles = false
 
   [params.footer]
     text = '从砖机生产、销售、安装，到配套耗材供应。十六年只做一件事：让制砖产线在现场稳定出料。'
-    note = '本站为演示站点，图片为示意素材，客户名称与数据仅作展示，正式发布前请替换。'
+    note = ''
 
   [params.seo]
     titleSeparator = '·'
@@ -257,7 +257,7 @@ capitalizeListTitles = false
         secondaryURL = '/en/services/'
       [languages.en.params.footer]
         text = 'From brick machine production and sales to installation and consumables supply. Sixteen years focused on one thing: keeping brick lines producing on site.'
-        note = 'This is a demo site. Images and project data are for illustration only.'
+        note = ''
       [languages.en.params.seo]
         titleSeparator = '·'
         organizationType = 'Corporation'

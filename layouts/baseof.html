@@ -77,7 +77,7 @@
           <div class="ref-footer-col ref-footer-about">
             <h3>{{ if $en }}About Dingshengda{{ else }}关于鼎盛达{{ end }}</h3>
             <p>{{ site.Params.footer.text }}</p>
-            <p class="ref-footer-note">{{ site.Params.footer.note }}</p>
+            {{ with site.Params.footer.note }}<p class="ref-footer-note">{{ . }}</p>{{ end }}
           </div>
           <div class="ref-footer-col">
             <h3>{{ if $en }}Products &amp; Services{{ else }}产品中心{{ end }}</h3>
