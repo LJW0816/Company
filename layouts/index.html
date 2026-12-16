@@ -84,7 +84,9 @@
       <span class="ref-kicker">{{ $t.gallery.kicker }}</span>
       <h2>{{ $t.gallery.title }}</h2>
       <div class="ref-rule"></div>
-      <p>{{ $t.gallery.lead }}</p>
+      {{ with $t.gallery.lead }}
+      <p>{{ . }}</p>
+      {{ end }}
     </div>
     <div class="ref-gallery-grid">
       {{ range $i, $name := slice "images/brick-machine.png" "images/concrete-mixer.png" "images/brick-baler.png" }}
