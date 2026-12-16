@@ -39,8 +39,8 @@ sections:
     eyebrow: "服务保障 01"
     title: "数控精密雕刻"
     body: "对制砖机关键部件进行精密加工，可实现±0.01毫米的加工精度。"
-    image: images/about-studio.png
-    imageAlt: "工程师在车间对制砖机关键部件进行精密加工"
+    image: images/about-cnc-engraving.jpg
+    imageAlt: "鼎盛达机械加工车间内的钢板与数控切割设备"
   - type: about
     class: "service-feature service-feature--flip service-feature--product"
     tone: muted

@@ -38,8 +38,8 @@ sections:
     eyebrow: "SERVICE 01"
     title: "CNC precision machining"
     body: "Precision machining of key brick-machine components achieves an accuracy of ±0.01 mm."
-    image: images/about-studio.png
-    imageAlt: "Engineers machining key brick-machine components in the workshop"
+    image: images/about-cnc-engraving.jpg
+    imageAlt: "Steel plates and CNC cutting equipment in the Dingshengda machining workshop"
   - type: about
     class: "service-feature service-feature--flip service-feature--product"
     tone: muted
