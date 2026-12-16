@@ -28,9 +28,6 @@ sections:
   - type: stats
     eyebrow: "用数字说话"
     title: "十六年积累"
-  - type: timeline
-    eyebrow: "历程"
-    title: "从三台二手机器开始"
   - type: testimonials
     eyebrow: "客户评价"
     title: "现场上的生产经理愿意替我们说话"

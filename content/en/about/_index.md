@@ -28,9 +28,6 @@ sections:
   - type: stats
     eyebrow: "In numbers"
     title: "Sixteen years of service"
-  - type: timeline
-    eyebrow: "Our history"
-    title: "From three used machines"
   - type: testimonials
     eyebrow: "Clients"
     title: "Site managers willing to take your call"
