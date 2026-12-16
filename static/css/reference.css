@@ -87,7 +87,7 @@ img { max-width: 100%; display: block; }
 .ref-slide { opacity: 0; transition: opacity .6s ease; }
 .ref-slide.is-active { opacity: 1; }
 .ref-slide > img { width: 100%; height: 100%; object-fit: cover; }
-.ref-slide-equipment > img { object-fit: cover; object-position: right bottom; background: #fff; transform: scale(.92); transform-origin: right bottom; }
+.ref-slide-equipment > img { object-fit: contain; object-position: right center; background: #fff; }
 .ref-slide-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14,20,38,.78) 0%, rgba(14,20,38,.45) 48%, rgba(14,20,38,.08) 100%); }
 .ref-slide-inner { position: relative; height: 100%; display: flex; align-items: center; }
 .ref-slide-caption { max-width: 620px; color: #fff; padding: 40px 0; }
