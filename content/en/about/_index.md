@@ -1,25 +1,26 @@
 ---
 title: "About Dingshengda"
-description: "Sixteen years of brick machinery service, with our own workshops and consumables warehouses."
+description: "A professional manufacturer focused on the R&D and production of concrete block and cement brick making machinery, exported to Africa, the Middle East, Southeast Asia and Latin America."
 eyebrow: "About us"
-lead: "We started with three used brick machines. Today we manage more than 1,200 machines, but the principle has not changed: machines must keep running on site."
+lead: "We focus on the R&D and production of concrete block and cement brick making machinery, earning global customer trust through stable quality and reliable service."
 sections:
   - type: about
-    title: "Why we exist"
-    lead: "Our clients buy uptime, not just a machine."
-    image: images/concrete-mixer.png
-    imageAlt: "Engineers inspecting a machine in the workshop"
+    class: "about-machine-photo"
+    title: "Stable machines, reliable service, global reach"
+    lead: "Years of manufacturing experience have made machine quality and after-sales service the foundation of long-term customer trust."
+    image: images/about-factory.jpg
+    imageAlt: "A brick making machine in the Dingshengda workshop"
     body: |
-      Dingshengda was founded in 2009 in Pudong, Shanghai, supplying equipment to a municipal pipeline project. The client asked for one thing: when a machine breaks, someone must come and fix it.
+      We are a professional manufacturer focused on the R&D and production of concrete block and cement brick making machinery. With years of manufacturing experience, our factory has built a solid reputation in the global brick-making industry through stable machine quality and trustworthy after-sales service.
 
-      That request shaped the company. We built our own workshop, consumables inventory and service engineers before building our sales operation. Long after handover, we are still the people our clients see on site.
+      Our machines have been exported to Africa, the Middle East, Southeast Asia and Latin America. Many customers have visited our workshop to inspect the equipment, and our brick machines have helped many of them build profitable local brick plants.
     points:
-      - title: "Mission"
-        text: "Let contractors focus on the work, not on machine downtime."
-      - title: "Service before sales"
-        text: "We do not push a new machine when the old one can be repaired, or a purchase when three months of installation will do."
-      - title: "Local responsibility"
-        text: "Each service point is run by local engineers who can make decisions without going back to head office."
+      - title: "Professional manufacturing"
+        text: "Focused on the R&D and production of concrete block and cement brick making machinery."
+      - title: "Global exports"
+        text: "Our machines are exported to Africa, the Middle East, Southeast Asia and Latin America."
+      - title: "On-site inspection"
+        text: "Customers are welcome to inspect equipment in our workshop, and our machines help build profitable local brick plants."
   - type: values
     eyebrow: "What we stand for"
     title: "Four things we do not compromise on"
