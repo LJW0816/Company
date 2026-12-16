@@ -199,6 +199,9 @@ img { max-width: 100%; display: block; }
 .ref-footer h3 { color: #fff; font-size: 17px; margin: 0 0 18px; padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,.12); }
 .ref-footer p { font-size: 14px; margin: 0 0 10px; }
 .ref-footer-note { color: #858ba5; font-size: 12px; }
+.ref-footer-strong { color: #fff; font-weight: 600; }
+.ref-footer-quote { display: inline-block; background: var(--accent); color: #fff !important; padding: 9px 15px; border-radius: 3px; font-weight: 600; }
+.ref-footer-quote:hover { background: var(--accent-dark); }
 .ref-footer-col a { display: block; color: #bfc4d8; font-size: 14px; margin-bottom: 8px; }
 .ref-footer-col a:hover { color: #fff; }
 .ref-footer-bottom { border-top: 1px solid rgba(255,255,255,.12); padding: 20px 0; display: flex; justify-content: space-between; font-size: 13px; color: #9298b0; }

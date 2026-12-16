@@ -122,11 +122,11 @@ capitalizeListTitles = false
 [params]
   description = '鼎盛达机械专注于砖机生产、销售与安装，以及配套耗材的生产和销售，为制砖企业提供整线配置与持续服务。'
   companyName = '鼎盛达机械'
-  legalName = '沂南县鼎盛达机械有限公司'
+  legalName = '鼎盛达机械有限公司'
   tagline = '装备每一处正在生长的地方'
   founded = 2009
-  email = 'liujw@dingshengdamachinery.com'
-  phone = '+86 158 6393 5779'
+  email = 'shifengjixie668@gmail.com'
+  phone = '+86-15863935779'
   phoneHref = '+8615863935779'
   vatId = '91310115MA1HXXXXXX'
   openingHours = '周一至周六 08:00–18:00（北京时间）'
@@ -153,7 +153,7 @@ capitalizeListTitles = false
     url = '/contact/'
 
   [params.address]
-    street = '山东省临沂市沂南县'
+    street = '中国山东省临沂市沂南县大庄经济开发区'
     postalCode = '276305'
     city = '临沂'
     region = '山东'
@@ -199,7 +199,7 @@ capitalizeListTitles = false
   [[params.social]]
     name = '销售邮箱'
     icon = 'mail'
-    url = 'mailto:liujw@dingshengdamachinery.com'
+    url = 'mailto:shifengjixie668@gmail.com'
   [[params.social]]
     name = '联系电话'
     icon = 'phone'
@@ -228,11 +228,11 @@ capitalizeListTitles = false
     [languages.en.params]
       description = 'Dingshengda Machinery produces and sells brick machines, provides installation services, and supplies the consumables that keep brick production lines running.'
       companyName = 'Dingshengda Machinery'
-      legalName = 'Yinan Dingshengda Machinery Co., Ltd.'
+      legalName = 'Dingshengda Machinery Co., Ltd.'
       tagline = 'Equipping every place that is growing'
-      email = 'liujw@dingshengdamachinery.com'
-      phone = '+86 158 6393 5779'
-      phoneHref = '+8615863935779'
+  email = 'shifengjixie668@gmail.com'
+  phone = '+86-15863935779'
+  phoneHref = '+8615863935779'
       openingHours = 'Mon–Sat 08:00–18:00 (Beijing time)'
       [languages.en.params.address]
         street = 'Yinan County, Linyi, Shandong'
@@ -265,7 +265,7 @@ capitalizeListTitles = false
       [[languages.en.params.social]]
         name = 'Sales email'
         icon = 'mail'
-        url = 'mailto:liujw@dingshengdamachinery.com'
+        url = 'mailto:shifengjixie668@gmail.com'
       [[languages.en.params.social]]
         name = 'Phone'
         icon = 'phone'

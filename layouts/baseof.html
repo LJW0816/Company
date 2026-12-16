@@ -77,31 +77,52 @@
       <div class="ref-container">
         <div class="ref-footer-grid">
           <div class="ref-footer-col ref-footer-about">
-            <h3>{{ if $en }}About Dingshengda{{ else }}关于鼎盛达{{ end }}</h3>
-            <p>{{ site.Params.footer.text }}</p>
-            {{ with site.Params.footer.note }}<p class="ref-footer-note">{{ . }}</p>{{ end }}
+            <h3>{{ if $en }}Dingshengda Machinery Co., Ltd.{{ else }}鼎盛达机械有限公司{{ end }}</h3>
+            {{ if $en }}
+            <p>Dingshengda Machinery supplies fully automatic brick machines, AAC block equipment and concrete mixers for construction worldwide. Precision engineering (±0.01 mm), ISO-compliant manufacturing and exports to 60+ countries have earned the trust of 500+ customers.</p>
+            <p class="ref-footer-strong">Request a quote today.</p>
+            <a class="ref-footer-quote" href="/en/contact/">Request a quote →</a>
+            {{ else }}
+            <p>鼎盛达机械有限公司为全球建筑提供全自动制砖机、AAC砌块设备和混凝土搅拌机。精密工程（±0.01毫米），符合ISO标准，出口至60+个国家。深受500+客户信赖。</p>
+            <p class="ref-footer-strong">今天就申请报价吧。</p>
+            <a class="ref-footer-quote" href="/contact/">申请报价 →</a>
+            {{ end }}
           </div>
           <div class="ref-footer-col">
-            <h3>{{ if $en }}Products &amp; Services{{ else }}产品中心{{ end }}</h3>
+            <h3>{{ if $en }}Our Products{{ else }}我们的产品{{ end }}</h3>
             {{ if $en }}
-            <a href="/en/services/equipment-sales/">Brick machine sales</a>
-            <a href="/en/services/equipment-rental/">Installation service</a>
-            <a href="/en/services/maintenance-parts/">Consumables</a>
-            <a href="/en/services/solutions/">Production line solutions</a>
+            <a href="/en/services/equipment-sales/">Fully automatic concrete hydraulic brick machine</a>
+            <a href="/en/services/equipment-sales/">Semi-automatic concrete brick machine</a>
+            <a href="/en/services/maintenance-parts/">GMT fiberglass brick pallet</a>
+            <a href="/en/services/equipment-sales/">Concrete pan mixer</a>
             {{ else }}
-            <a href="/services/equipment-sales/">砖机销售</a>
-            <a href="/services/equipment-rental/">安装服务</a>
-            <a href="/services/maintenance-parts/">配套耗材</a>
-            <a href="/services/solutions/">生产线解决方案</a>
+            <a href="/services/equipment-sales/">全自动混凝土液压制砖机</a>
+            <a href="/services/equipment-sales/">半自动混凝土制砖机</a>
+            <a href="/services/maintenance-parts/">GMT玻璃纤维砖机托盘</a>
+            <a href="/services/equipment-sales/">混凝土平口搅拌机</a>
+            {{ end }}
+          </div>
+          <div class="ref-footer-col">
+            <h3>{{ if $en }}Quick Links{{ else }}快速链接{{ end }}</h3>
+            {{ if $en }}
+            <a href="/en/">Home</a>
+            <a href="/en/services/">Products</a>
+            <a href="/en/services/maintenance-parts/">Parts</a>
+            <a href="/en/about/">About us</a>
+            <a href="/en/contact/">Contact us</a>
+            {{ else }}
+            <a href="/">首页</a>
+            <a href="/services/">产品</a>
+            <a href="/services/maintenance-parts/">配件</a>
+            <a href="/about/">关于我们</a>
+            <a href="/contact/">联系我们</a>
             {{ end }}
           </div>
           <div class="ref-footer-col">
             <h3>{{ if $en }}Contact{{ else }}联系我们{{ end }}</h3>
-            <p>{{ site.Params.legalName }}</p>
-            <p>{{ if $en }}Address{{ else }}地址{{ end }}：{{ site.Params.address.street }}</p>
-            <p>{{ if $en }}Postal code{{ else }}邮编{{ end }}：{{ site.Params.address.postalCode }}</p>
-            <p>{{ if $en }}Email{{ else }}邮箱{{ end }}：<a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
-            <p>{{ if $en }}Phone{{ else }}电话{{ end }}：<a href="tel:{{ site.Params.phoneHref }}">{{ site.Params.phone }}</a></p>
+            <p>{{ if $en }}Address{{ else }}地址{{ end }}：中国山东省临沂市沂南县大庄经济开发区</p>
+            <p>{{ if $en }}Phone{{ else }}电话{{ end }}：<a href="tel:+8615863935779">+86-15863935779</a></p>
+            <p>{{ if $en }}Email{{ else }}邮箱{{ end }}：<a href="mailto:shifengjixie668@gmail.com">shifengjixie668@gmail.com</a></p>
           </div>
         </div>
         <div class="ref-footer-bottom">
