@@ -34,5 +34,35 @@ sections:
     lead: "在第一次沟通时提出这个要求，我们会安排两三位客户与你交流，包括那条产线曾经出过故障的项目。"
     tone: muted
     limit: 3
+  - type: about
+    class: "service-feature"
+    eyebrow: "服务保障 01"
+    title: "数控精密雕刻"
+    body: "对制砖机关键部件进行精密加工，可实现±0.01毫米的加工精度。"
+    image: images/about-studio.png
+    imageAlt: "工程师在车间对制砖机关键部件进行精密加工"
+  - type: about
+    class: "service-feature service-feature--flip service-feature--product"
+    tone: muted
+    eyebrow: "服务保障 02"
+    title: "定制模具——释放砖厂制造机械的多种生产可能性"
+    body: "在自定义生产过程中，进度会同步更新。在交付产品时，会提供安装和调试手册以及操作视频，确保客户能够快速开始使用。"
+    image: images/brick-production-line.jpg
+    imageAlt: "按客户需求配置的制砖机生产设备"
+  - type: about
+    class: "service-feature"
+    eyebrow: "服务保障 03"
+    title: "制砖机配件仓库服务"
+    body: "配件发货前进行质量检验，并附上合格证书和安装说明；对于旧款/定制商品，提供专门的库存配置；建立客户档案，记录更换周期，并主动发送维护和补货提醒。"
+    image: images/blog-fleet.png
+    imageAlt: "设备与配件库存区"
+  - type: about
+    class: "service-feature service-feature--flip"
+    tone: muted
+    eyebrow: "服务保障 04"
+    title: "一体化运输与运输解决方案"
+    body: "根据设备的尺寸和重量，您可以灵活选择整装箱（FCL）或少于集装箱（LCL）运输。我们更倾向于选择长期合作的一流运输代理，以确保运输空间稳定，避免旺季因空间不足而出现延误。"
+    image: images/gallery-b.png
+    imageAlt: "设备吊装与运输作业"
   - type: cta
 ---

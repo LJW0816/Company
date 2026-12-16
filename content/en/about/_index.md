@@ -33,5 +33,35 @@ sections:
     title: "Site managers willing to take your call"
     tone: muted
     limit: 3
+  - type: about
+    class: "service-feature"
+    eyebrow: "SERVICE 01"
+    title: "CNC precision machining"
+    body: "Precision machining of key brick-machine components achieves an accuracy of ±0.01 mm."
+    image: images/about-studio.png
+    imageAlt: "Engineers machining key brick-machine components in the workshop"
+  - type: about
+    class: "service-feature service-feature--flip service-feature--product"
+    tone: muted
+    eyebrow: "SERVICE 02"
+    title: "Custom molds — unlocking more production possibilities for brick plants"
+    body: "Progress is updated throughout custom production. On delivery, we provide installation and commissioning manuals plus operating videos so customers can start production quickly."
+    image: images/brick-production-line.jpg
+    imageAlt: "Brick making equipment configured to customer requirements"
+  - type: about
+    class: "service-feature"
+    eyebrow: "SERVICE 03"
+    title: "Brick machine spare-parts warehouse service"
+    body: "Spare parts are quality-checked before dispatch and supplied with a certificate of conformity and installation instructions. Dedicated stock is configured for older or custom items, and we keep customer records of replacement cycles to send proactive maintenance and restocking reminders."
+    image: images/blog-fleet.png
+    imageAlt: "Equipment and spare-parts inventory area"
+  - type: about
+    class: "service-feature service-feature--flip"
+    tone: muted
+    eyebrow: "SERVICE 04"
+    title: "Integrated shipping and logistics solutions"
+    body: "Depending on equipment size and weight, you can choose full-container-load (FCL) or less-than-container-load (LCL) shipping. We prefer long-term partnerships with top-tier freight forwarders to keep space stable and avoid peak-season delays."
+    image: images/gallery-b.png
+    imageAlt: "Equipment lifting and shipping operations"
   - type: cta
 ---
