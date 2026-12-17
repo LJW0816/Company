@@ -2,7 +2,6 @@
 {{ $en := eq site.Language.Lang "en" }}
 {{ $p := cond $en "/en" "" }}
 {{ $t := partial "lang-data.html" (dict "name" "home") }}
-{{ $testimonials := partial "lang-data.html" (dict "name" "testimonials") }}
 
 <section class="ref-hero" aria-label="{{ if $en }}Featured{{ else }}焦点图{{ end }}">
   <div class="ref-slides">
@@ -94,26 +93,6 @@
         <img src="{{ $img.RelPermalink }}" alt="{{ index $t.gallery.captions $i }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" decoding="async" />
         <figcaption>{{ index $t.gallery.captions $i }}</figcaption>
       </figure>
-      {{ end }}
-    </div>
-  </div>
-</section>
-
-<section class="ref-section ref-alt" id="testimonials">
-  <div class="ref-container">
-    <div class="ref-section-head">
-      <span class="ref-kicker">{{ $t.testimonials.kicker }}</span>
-      <h2>{{ $t.testimonials.title }}</h2>
-      <div class="ref-rule"></div>
-      <p>{{ $t.testimonials.lead }}</p>
-    </div>
-    <div class="ref-quote-grid">
-      {{ range first 3 $testimonials }}
-      <blockquote class="ref-quote">
-        <span class="ref-quote-mark">“</span>
-        <p>{{ .quote }}</p>
-        <footer><strong>{{ .name }}</strong><span>{{ .role }} · {{ .company }}</span></footer>
-      </blockquote>
       {{ end }}
     </div>
   </div>
