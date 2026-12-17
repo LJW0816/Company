@@ -46,10 +46,10 @@ sections:
   - type: about
     class: "service-feature"
     eyebrow: "SERVICE 03"
-    title: "Brick machine spare-parts warehouse service"
-    body: "Spare parts are quality-checked before dispatch and supplied with a certificate of conformity and installation instructions. Dedicated stock is configured for older or custom items, and we keep customer records of replacement cycles to send proactive maintenance and restocking reminders."
-    image: images/blog-fleet.png
-    imageAlt: "Equipment and spare-parts inventory area"
+    title: "On-site testing zone"
+    body: "Every machine is run in our on-site testing zone before delivery. We do a live production trial with your required brick type and raw material, checking forming, vibration and demoulding to confirm output and finished-brick quality meet the target before shipping. The zone is also used for operator training — customers can work on the machine on site and learn routine maintenance, so issues are resolved before the equipment leaves the factory."
+    image: images/onsite-testing-zone.jpg
+    imageAlt: "A brick machine running a test in the Dingshengda on-site testing zone"
   - type: about
     class: "service-feature service-feature--flip"
     tone: muted

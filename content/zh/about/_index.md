@@ -46,10 +46,10 @@ sections:
   - type: about
     class: "service-feature"
     eyebrow: "服务保障 03"
-    title: "制砖机配件仓库服务"
-    body: "配件发货前进行质量检验，并附上合格证书和安装说明；对于旧款/定制商品，提供专门的库存配置；建立客户档案，记录更换周期，并主动发送维护和补货提醒。"
-    image: images/blog-fleet.png
-    imageAlt: "设备与配件库存区"
+    title: "场内试机区"
+    body: "每台设备在交付前都要在场内试机区完成实际运行检验。我们按你要求的砖型和原料进行带料试产，观察成型、振动与脱模的每个环节，确认产能和成品质量达标后再安排发货。试机区同时用于操作培训，客户可到现场上手熟悉设备、了解日常维护要点，把问题留在出厂前解决。"
+    image: images/onsite-testing-zone.jpg
+    imageAlt: "鼎盛达机械场内试机区正在试运行的砖机设备"
   - type: about
     class: "service-feature service-feature--flip"
     tone: muted
