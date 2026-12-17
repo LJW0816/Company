@@ -15,7 +15,7 @@ sections:
     facts:
       - value: "16 年"
         label: "服务制砖现场"
-      - value: "1200+"
+      - value: "12000+"
         label: "交付设备台数"
       - value: "98%"
         label: "客户产线出勤率"
