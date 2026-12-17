@@ -54,9 +54,9 @@ sections:
     class: "service-feature service-feature--flip"
     tone: muted
     eyebrow: "服务保障 04"
-    title: "一体化运输与运输解决方案"
-    body: "根据设备的尺寸和重量，您可以灵活选择整装箱（FCL）或少于集装箱（LCL）运输。我们更倾向于选择长期合作的一流运输代理，以确保运输空间稳定，避免旺季因空间不足而出现延误。"
-    image: images/gallery-b.png
-    imageAlt: "设备吊装与运输作业"
+    title: "设备组装区"
+    body: "从机架焊接到整机联调，每台砖机都在独立的设备组装区完成。经验丰富的技师按标准工序装配主机、输送与液压系统，逐项核对公差与紧固，再进入带料试机环节。分区作业让装配、检验与发运各行其道，既保证每台设备的组装质量，也让多台订单能够并行推进、按期交付。"
+    image: images/assembly-zone.jpg
+    imageAlt: "鼎盛达机械设备组装区内正在装配的砖机与叉车"
   - type: cta
 ---

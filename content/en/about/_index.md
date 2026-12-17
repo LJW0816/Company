@@ -54,9 +54,9 @@ sections:
     class: "service-feature service-feature--flip"
     tone: muted
     eyebrow: "SERVICE 04"
-    title: "Integrated shipping and logistics solutions"
-    body: "Depending on equipment size and weight, you can choose full-container-load (FCL) or less-than-container-load (LCL) shipping. We prefer long-term partnerships with top-tier freight forwarders to keep space stable and avoid peak-season delays."
-    image: images/gallery-b.png
-    imageAlt: "Equipment lifting and shipping operations"
+    title: "Equipment assembly zone"
+    body: "From frame welding to full-machine commissioning, every brick machine is built in our dedicated assembly zone. Experienced technicians fit the main unit, conveyor and hydraulic systems to standard procedures, checking tolerances and fastenings item by item before the machine moves on to live testing. Separating assembly, inspection and shipping keeps each stage focused — protecting build quality while letting multiple orders progress in parallel and ship on schedule."
+    image: images/assembly-zone.jpg
+    imageAlt: "Brick machines under assembly with a forklift in the Dingshengda assembly zone"
   - type: cta
 ---
