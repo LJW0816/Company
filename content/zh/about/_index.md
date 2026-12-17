@@ -39,10 +39,10 @@ sections:
     class: "service-feature service-feature--flip"
     tone: muted
     eyebrow: "服务保障 02"
-    title: "产品代发区"
-    body: "我们设有独立的产品代发区，常用机型与易损配件就近备货。订单确认后统一质检、打标与打包，按约定周期直接发往你的施工现场，省去多次中转。每台设备出厂前都完成试机校验，并随货附上装箱清单、安装调试手册与操作视频，到货即可对照验收、快速投产。"
+    title: "设备组装区"
+    body: "从机架焊接到整机联调，每一台砖机都在独立的组装区完成装配。技师依照标准工序安装主机、输送线与液压系统，逐项核对关键尺寸与紧固件，再通过带料试机验证整机性能。装配、检验与发运分区进行，让每一道工序清晰可追溯，既保障设备出厂品质，也支持多笔订单并行推进、按时交付。"
     image: images/product-dispatch-zone.jpg
-    imageAlt: "鼎盛达机械产品代发区内整齐排列的砖机设备"
+    imageAlt: "鼎盛达机械设备组装区内待装配的砖机设备"
   - type: about
     class: "service-feature"
     eyebrow: "服务保障 03"

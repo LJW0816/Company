@@ -39,10 +39,10 @@ sections:
     class: "service-feature service-feature--flip"
     tone: muted
     eyebrow: "SERVICE 02"
-    title: "Product dispatch zone"
-    body: "We operate a dedicated product dispatch zone with popular machine models and wear parts stocked on site. Once an order is confirmed, every item is quality-checked, labelled and packed, then shipped directly to your site on an agreed schedule — no repeated transfers. Each machine is test-run before it leaves the factory, and every shipment includes a packing list, installation and commissioning manuals, and operating videos, so you can inspect and start production right away."
+    title: "Equipment assembly zone"
+    body: "From frame welding to full-machine commissioning, every brick machine is assembled in a dedicated zone. Technicians fit the main unit, conveyor and hydraulic systems to standard procedures, checking key dimensions and fastenings item by item before verifying overall performance in a live test run. Assembly, inspection and shipping are kept in separate areas so every stage is traceable — protecting build quality while allowing multiple orders to move forward in parallel and ship on schedule."
     image: images/product-dispatch-zone.jpg
-    imageAlt: "Brick machines neatly arranged in the Dingshengda product dispatch zone"
+    imageAlt: "Brick machines awaiting assembly in the Dingshengda equipment assembly zone"
   - type: about
     class: "service-feature"
     eyebrow: "SERVICE 03"
