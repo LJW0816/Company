@@ -36,13 +36,13 @@ sections:
     image: images/about-cnc-engraving.jpg
     imageAlt: "Steel plates and CNC cutting equipment in the Dingshengda machining workshop"
   - type: about
-    class: "service-feature service-feature--flip service-feature--product"
+    class: "service-feature service-feature--flip"
     tone: muted
     eyebrow: "SERVICE 02"
-    title: "Custom molds — unlocking more production possibilities for brick plants"
-    body: "Progress is updated throughout custom production. On delivery, we provide installation and commissioning manuals plus operating videos so customers can start production quickly."
-    image: images/brick-production-line.jpg
-    imageAlt: "Brick making equipment configured to customer requirements"
+    title: "Product dispatch zone"
+    body: "We operate a dedicated product dispatch zone with popular machine models and wear parts stocked on site. Once an order is confirmed, every item is quality-checked, labelled and packed, then shipped directly to your site on an agreed schedule — no repeated transfers. Each machine is test-run before it leaves the factory, and every shipment includes a packing list, installation and commissioning manuals, and operating videos, so you can inspect and start production right away."
+    image: images/product-dispatch-zone.jpg
+    imageAlt: "Brick machines neatly arranged in the Dingshengda product dispatch zone"
   - type: about
     class: "service-feature"
     eyebrow: "SERVICE 03"

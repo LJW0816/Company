@@ -36,13 +36,13 @@ sections:
     image: images/about-cnc-engraving.jpg
     imageAlt: "鼎盛达机械加工车间内的钢板与数控切割设备"
   - type: about
-    class: "service-feature service-feature--flip service-feature--product"
+    class: "service-feature service-feature--flip"
     tone: muted
     eyebrow: "服务保障 02"
-    title: "定制模具——释放砖厂制造机械的多种生产可能性"
-    body: "在自定义生产过程中，进度会同步更新。在交付产品时，会提供安装和调试手册以及操作视频，确保客户能够快速开始使用。"
-    image: images/brick-production-line.jpg
-    imageAlt: "按客户需求配置的制砖机生产设备"
+    title: "产品代发区"
+    body: "我们设有独立的产品代发区，常用机型与易损配件就近备货。订单确认后统一质检、打标与打包，按约定周期直接发往你的施工现场，省去多次中转。每台设备出厂前都完成试机校验，并随货附上装箱清单、安装调试手册与操作视频，到货即可对照验收、快速投产。"
+    image: images/product-dispatch-zone.jpg
+    imageAlt: "鼎盛达机械产品代发区内整齐排列的砖机设备"
   - type: about
     class: "service-feature"
     eyebrow: "服务保障 03"
