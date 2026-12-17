@@ -39,10 +39,10 @@ sections:
     class: "service-feature service-feature--flip"
     tone: muted
     eyebrow: "SERVICE 02"
-    title: "Equipment assembly zone"
-    body: "From frame welding to full-machine commissioning, every brick machine is assembled in a dedicated zone. Technicians fit the main unit, conveyor and hydraulic systems to standard procedures, checking key dimensions and fastenings item by item before verifying overall performance in a live test run. Assembly, inspection and shipping are kept in separate areas so every stage is traceable — protecting build quality while allowing multiple orders to move forward in parallel and ship on schedule."
+    title: "Equipment dispatch zone"
+    body: "Machines that pass assembly and live testing move into the equipment dispatch zone to await shipment. They are parked by order, and each one gets a final check of appearance, fastenings and accompanying documents before loading, with moisture-proof, anti-rust and edge protection applied. We sequence loading and secure each unit in the container to match your on-site schedule, shipping it with a packing list, installation and commissioning manuals, and operating videos so you can inspect and start production as soon as it arrives."
     image: images/product-dispatch-zone.jpg
-    imageAlt: "Brick machines awaiting assembly in the Dingshengda equipment assembly zone"
+    imageAlt: "Brick machines awaiting shipment in the Dingshengda equipment dispatch zone"
   - type: about
     class: "service-feature"
     eyebrow: "SERVICE 03"
