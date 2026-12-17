@@ -49,6 +49,8 @@ deliverables:
   - "Replacement records and batch traceability"
   - "Consumables price list"
   - "Finished-brick rate and consumable wear analysis"
+sections:
+  - type: parts
 ---
 
 Most brick machine failures are not sudden. High oil temperature, overdue filters and excessive mould wear are signals that appeared weeks earlier. The problem is that nobody connected them.
