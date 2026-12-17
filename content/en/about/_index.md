@@ -28,11 +28,6 @@ sections:
   - type: stats
     eyebrow: "In numbers"
     title: "Sixteen years of service"
-  - type: testimonials
-    eyebrow: "Clients"
-    title: "Site managers willing to take your call"
-    tone: muted
-    limit: 3
   - type: about
     class: "service-feature"
     eyebrow: "SERVICE 01"

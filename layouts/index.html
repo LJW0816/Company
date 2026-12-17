@@ -10,7 +10,7 @@
     {{ $img := resources.Get $s.img }}
     {{ if eq $i 1 }}{{ $img = $img.Crop "1792x740 bottom" }}{{ end }}
     <div class="ref-slide{{ if eq $i 0 }} is-active{{ end }}{{ if eq $i 1 }} ref-slide-equipment{{ end }}">
-      <img src="{{ $img.RelPermalink }}" alt="{{ $s.title }}" />
+      <img src="{{ $img.RelPermalink }}" alt="{{ $s.title }}" width="{{ $img.Width }}" height="{{ $img.Height }}" {{ if eq $i 0 }}fetchpriority="high"{{ else }}loading="lazy"{{ end }} />
       <div class="ref-slide-shade"></div>
       <div class="ref-container ref-slide-inner">
         <div class="ref-slide-caption">
@@ -40,7 +40,7 @@
     </div>
     <div class="ref-about-grid">
       {{ $aboutImg := resources.Get "images/about-factory.jpg" }}
-      <div class="ref-about-img"><img src="{{ $aboutImg.RelPermalink }}" alt="{{ $t.about.heading }}" /></div>
+      <div class="ref-about-img"><img src="{{ $aboutImg.RelPermalink }}" alt="{{ $t.about.heading }}" width="{{ $aboutImg.Width }}" height="{{ $aboutImg.Height }}" loading="lazy" decoding="async" /></div>
       <div class="ref-about-text">
         <h3>{{ $t.about.heading }}</h3>
         <p>{{ $t.about.body }}</p>
@@ -66,7 +66,7 @@
       {{ range $services.Pages }}
       {{ $img := resources.Get (default "images/brick-machine.png" .Params.image) }}
       <article class="ref-card">
-        <a class="ref-card-img" href="{{ .RelPermalink }}"><img src="{{ $img.RelPermalink }}" alt="{{ default .Title .Params.imageAlt }}" /></a>
+        <a class="ref-card-img" href="{{ .RelPermalink }}"><img src="{{ $img.RelPermalink }}" alt="{{ default .Title .Params.imageAlt }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" decoding="async" /></a>
         <div class="ref-card-body">
           <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
           <p>{{ .Summary | plainify | truncate 76 "…" }}</p>
@@ -92,7 +92,7 @@
       {{ range $i, $name := slice "images/brick-machine.png" "images/concrete-mixer.png" "images/brick-baler.png" }}
       {{ $img := resources.Get $name }}
       <figure class="ref-gallery-item">
-        <img src="{{ $img.RelPermalink }}" alt="{{ index $t.gallery.captions $i }}" />
+        <img src="{{ $img.RelPermalink }}" alt="{{ index $t.gallery.captions $i }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" decoding="async" />
         <figcaption>{{ index $t.gallery.captions $i }}</figcaption>
       </figure>
       {{ end }}

@@ -1,70 +1,143 @@
 (function () {
   'use strict';
 
-  // 导航折叠
+  var mqMobile = window.matchMedia('(max-width: 991px)');
+
+  // ---------- 移动端导航：汉堡按钮 ----------
   var toggle = document.querySelector('.ref-nav-toggle');
   var nav = document.querySelector('.ref-nav');
+
+  function closeNav() {
+    if (!nav || !toggle) return;
+    nav.classList.remove('is-open');
+    toggle.setAttribute('aria-expanded', 'false');
+    document.querySelectorAll('.ref-nav-item.is-open').forEach(function (item) {
+      item.classList.remove('is-open');
+      var link = item.querySelector('.ref-has-dropdown');
+      if (link) link.setAttribute('aria-expanded', 'false');
+    });
+  }
+
   if (toggle && nav) {
-    toggle.addEventListener('click', function () {
-      nav.classList.toggle('is-open');
-      toggle.setAttribute('aria-expanded', nav.classList.contains('is-open') ? 'true' : 'false');
+    toggle.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = nav.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
-    nav.querySelectorAll('a').forEach(function (link) {
-      link.addEventListener('click', function () {
-        nav.classList.remove('is-open');
-        toggle.setAttribute('aria-expanded', 'false');
-      });
-    });
-  }
 
-  // 首页轮播
-  var slides = Array.prototype.slice.call(document.querySelectorAll('.ref-slide'));
-  var dots = Array.prototype.slice.call(document.querySelectorAll('.ref-slide-indicators button'));
-  if (!slides.length) return;
-
-  var current = 0;
-  var timer = null;
-
-  function show(index) {
-    current = (index + slides.length) % slides.length;
-    slides.forEach(function (slide, i) {
-      slide.classList.toggle('is-active', i === current);
-    });
-    dots.forEach(function (dot, i) {
-      dot.classList.toggle('is-active', i === current);
+    nav.querySelectorAll('a:not(.ref-has-dropdown)').forEach(function (link) {
+      link.addEventListener('click', closeNav);
     });
   }
 
-  function start() {
-    stop();
-    timer = window.setInterval(function () { show(current + 1); }, 6000);
-  }
+  // ---------- 产品子菜单：桌面 hover，移动/触屏点击展开 ----------
+  document.querySelectorAll('.ref-has-dropdown').forEach(function (link) {
+    var item = link.closest('.ref-nav-item');
+    if (!item) return;
 
-  function stop() {
-    if (timer) { window.clearInterval(timer); timer = null; }
-  }
-
-  dots.forEach(function (dot) {
-    dot.addEventListener('click', function () {
-      show(parseInt(dot.getAttribute('data-slide'), 10));
-      start();
+    link.addEventListener('click', function (e) {
+      if (mqMobile.matches) {
+        e.preventDefault();
+        var willOpen = !item.classList.contains('is-open');
+        document.querySelectorAll('.ref-nav-item.is-open').forEach(function (other) {
+          other.classList.remove('is-open');
+          var otherLink = other.querySelector('.ref-has-dropdown');
+          if (otherLink) otherLink.setAttribute('aria-expanded', 'false');
+        });
+        item.classList.toggle('is-open', willOpen);
+        link.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+      }
     });
   });
 
-  var prev = document.querySelector('.ref-slide-prev');
-  var next = document.querySelector('.ref-slide-next');
-  if (prev) prev.addEventListener('click', function () { show(current - 1); start(); });
-  if (next) next.addEventListener('click', function () { show(current + 1); start(); });
+  // 点击页面其它区域 / ESC 关闭菜单
+  document.addEventListener('click', function (e) {
+    if (!nav || !nav.classList.contains('is-open')) return;
+    if (nav.contains(e.target) || (toggle && toggle.contains(e.target))) return;
+    closeNav();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeNav();
+  });
 
+  function onViewportChange() {
+    if (!mqMobile.matches) closeNav();
+  }
+  if (mqMobile.addEventListener) mqMobile.addEventListener('change', onViewportChange);
+  else if (mqMobile.addListener) mqMobile.addListener(onViewportChange);
+
+  // ---------- 首页轮播 ----------
+  var slides = Array.prototype.slice.call(document.querySelectorAll('.ref-slide'));
+  var dots = Array.prototype.slice.call(document.querySelectorAll('.ref-slide-indicators button'));
   var hero = document.querySelector('.ref-hero');
-  if (hero) {
-    hero.addEventListener('mouseenter', stop);
-    hero.addEventListener('mouseleave', start);
+
+  if (slides.length) {
+    var current = 0;
+    var timer = null;
+
+    function show(index) {
+      current = (index + slides.length) % slides.length;
+      slides.forEach(function (slide, i) { slide.classList.toggle('is-active', i === current); });
+      dots.forEach(function (dot, i) { dot.classList.toggle('is-active', i === current); });
+    }
+    function start() {
+      stop();
+      timer = window.setInterval(function () { show(current + 1); }, 6000);
+    }
+    function stop() {
+      if (timer) { window.clearInterval(timer); timer = null; }
+    }
+
+    dots.forEach(function (dot) {
+      dot.addEventListener('click', function () {
+        show(parseInt(dot.getAttribute('data-slide'), 10));
+        start();
+      });
+    });
+
+    var prev = document.querySelector('.ref-slide-prev');
+    var next = document.querySelector('.ref-slide-next');
+    if (prev) prev.addEventListener('click', function () { show(current - 1); start(); });
+    if (next) next.addEventListener('click', function () { show(current + 1); start(); });
+
+    if (hero) {
+      hero.addEventListener('mouseenter', stop);
+      hero.addEventListener('mouseleave', start);
+
+      // 触屏左右滑动切换
+      var startX = 0, startY = 0, deltaX = 0, deltaY = 0;
+      hero.addEventListener('touchstart', function (e) {
+        var t = e.changedTouches[0];
+        startX = t.clientX;
+        startY = t.clientY;
+        stop();
+      }, { passive: true });
+      hero.addEventListener('touchmove', function (e) {
+        var t = e.changedTouches[0];
+        deltaX = t.clientX - startX;
+        deltaY = t.clientY - startY;
+      }, { passive: true });
+      hero.addEventListener('touchend', function () {
+        if (Math.abs(deltaX) > 45 && Math.abs(deltaX) > Math.abs(deltaY)) {
+          show(deltaX < 0 ? current + 1 : current - 1);
+        }
+        deltaX = 0; deltaY = 0;
+        start();
+      }, { passive: true });
+    }
+
+    // 页面切到后台时暂停，回来再继续，省电省资源
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) stop();
+      else start();
+    });
+
+    // 尊重系统「减少动态效果」偏好
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) stop();
+    else start();
   }
 
-  start();
-
-  // 站内搜索：按标题/摘要过滤
+  // ---------- 站内搜索：按标题/摘要过滤 ----------
   var searchInput = document.getElementById('ref-search-input');
   var searchResults = document.getElementById('ref-search-results');
   if (searchInput && searchResults) {

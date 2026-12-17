@@ -28,12 +28,6 @@ sections:
   - type: stats
     eyebrow: "用数字说话"
     title: "十六年积累"
-  - type: testimonials
-    eyebrow: "客户评价"
-    title: "现场上的生产经理愿意替我们说话"
-    lead: "在第一次沟通时提出这个要求，我们会安排两三位客户与你交流，包括那条产线曾经出过故障的项目。"
-    tone: muted
-    limit: 3
   - type: about
     class: "service-feature"
     eyebrow: "服务保障 01"
