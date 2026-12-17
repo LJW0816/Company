@@ -31,10 +31,10 @@ sections:
   - type: about
     class: "service-feature"
     eyebrow: "服务保障 01"
-    title: "数控精密雕刻"
-    body: "对制砖机关键部件进行精密加工，可实现±0.01毫米的加工精度。"
+    title: "激光数字下料区"
+    body: "机架与结构件的第一道工序，从激光数字下料开始。我们按图纸数据在数控系统里排版套料，用激光切割机对钢板精准下料，切口平整、尺寸稳定，减少后续打磨与装配误差。数字排版让板材利用率更高，每一批下料件都经过尺寸抽检，为后面的精密加工和整机装配打好底子。"
     image: images/about-cnc-engraving.jpg
-    imageAlt: "鼎盛达机械加工车间内的钢板与数控切割设备"
+    imageAlt: "鼎盛达机械激光数字下料区内的钢板与数控切割设备"
   - type: about
     class: "service-feature service-feature--flip"
     tone: muted

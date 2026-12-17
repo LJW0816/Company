@@ -31,10 +31,10 @@ sections:
   - type: about
     class: "service-feature"
     eyebrow: "SERVICE 01"
-    title: "CNC precision machining"
-    body: "Precision machining of key brick-machine components achieves an accuracy of ±0.01 mm."
+    title: "Laser digital cutting zone"
+    body: "Every frame and structural part starts with laser digital cutting. We nest the plate layout from drawing data in the CNC system and cut steel sheets to precise size, leaving clean edges and consistent dimensions that reduce later grinding and assembly error. Digital nesting makes better use of each plate, and every batch of cut parts is spot-checked for size — building a solid foundation for precision machining and final assembly."
     image: images/about-cnc-engraving.jpg
-    imageAlt: "Steel plates and CNC cutting equipment in the Dingshengda machining workshop"
+    imageAlt: "Steel plates and laser digital cutting equipment in the Dingshengda cutting zone"
   - type: about
     class: "service-feature service-feature--flip"
     tone: muted
