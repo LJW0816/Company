@@ -186,6 +186,18 @@ img { max-width: 100%; display: block; }
   color: #fff; font-size: 14px; background: linear-gradient(transparent, rgba(0,0,0,.7));
 }
 
+/* ---------- Parts gallery ---------- */
+.ref-parts-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 0 0 30px; }
+.ref-parts-tab {
+  padding: 9px 26px; font-size: 15px; font-weight: 500; font-family: inherit;
+  color: var(--ink); background: #fff; border: 1px solid var(--line);
+  border-radius: 3px; cursor: pointer; transition: background .2s, color .2s, border-color .2s;
+}
+.ref-parts-tab:hover { color: var(--accent); border-color: var(--accent); }
+.ref-parts-tab.is-active { color: #fff; background: var(--accent); border-color: var(--accent); }
+.ref-parts-panel { display: none; }
+.ref-parts-panel.is-active { display: block; }
+
 /* ---------- Testimonials ---------- */
 .ref-quote-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
 .ref-quote { position: relative; margin: 0; padding: 28px 24px 24px; background: #fff; box-shadow: var(--shadow); border-radius: 3px; border-top: 3px solid var(--accent); }

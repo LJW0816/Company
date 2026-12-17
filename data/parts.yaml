@@ -1,0 +1,19 @@
+kicker: "PARTS"
+title: "配件图库"
+lead: "搅拌机、GMT 托盘及其他配套件实拍"
+groups:
+  - id: mixer
+    label: "搅拌机"
+    images:
+      - img: "images/concrete-mixer.png"
+        caption: "搅拌机与配料系统"
+  - id: gmt-pallet
+    label: "GMT托盘"
+    images:
+      - img: "images/gallery-a.png"
+        caption: "GMT 托盘"
+  - id: others
+    label: "其他"
+    images:
+      - img: "images/gallery-c.png"
+        caption: "其他配套件"

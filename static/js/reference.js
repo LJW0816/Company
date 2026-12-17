@@ -151,4 +151,25 @@
     };
     searchInput.addEventListener('input', filter);
   }
+
+  // ---------- 配件图库：分类切换 ----------
+  var partsTabs = Array.prototype.slice.call(document.querySelectorAll('.ref-parts-tab'));
+  var partsPanels = Array.prototype.slice.call(document.querySelectorAll('.ref-parts-panel'));
+  if (partsTabs.length && partsPanels.length) {
+    partsTabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        var group = tab.getAttribute('data-group');
+        partsTabs.forEach(function (t) {
+          var active = t === tab;
+          t.classList.toggle('is-active', active);
+          t.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        partsPanels.forEach(function (panel) {
+          var active = panel.getAttribute('data-panel') === group;
+          panel.classList.toggle('is-active', active);
+          panel.hidden = !active;
+        });
+      });
+    });
+  }
 })();

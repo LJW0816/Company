@@ -2,6 +2,7 @@
 {{ $en := eq site.Language.Lang "en" }}
 {{ $p := cond $en "/en" "" }}
 {{ $t := partial "lang-data.html" (dict "name" "home") }}
+{{ $parts := partial "lang-data.html" (dict "name" "parts") }}
 
 <section class="ref-hero" aria-label="{{ if $en }}Featured{{ else }}焦点图{{ end }}">
   <div class="ref-slides">
@@ -95,6 +96,35 @@
       </figure>
       {{ end }}
     </div>
+  </div>
+</section>
+
+<section class="ref-section ref-alt" id="parts">
+  <div class="ref-container">
+    <div class="ref-section-head">
+      <span class="ref-kicker">{{ $parts.kicker }}</span>
+      <h2>{{ $parts.title }}</h2>
+      <div class="ref-rule"></div>
+      <p>{{ $parts.lead }}</p>
+    </div>
+    <div class="ref-parts-tabs" role="tablist" aria-label="{{ $parts.title }}">
+      {{ range $i, $g := $parts.groups }}
+      <button type="button" class="ref-parts-tab{{ if eq $i 0 }} is-active{{ end }}" role="tab" aria-selected="{{ if eq $i 0 }}true{{ else }}false{{ end }}" data-group="{{ $g.id }}">{{ $g.label }}</button>
+      {{ end }}
+    </div>
+    {{ range $i, $g := $parts.groups }}
+    <div class="ref-parts-panel{{ if eq $i 0 }} is-active{{ end }}" data-panel="{{ $g.id }}" role="tabpanel"{{ if ne $i 0 }} hidden{{ end }}>
+      <div class="ref-gallery-grid">
+        {{ range $g.images }}
+        {{ $img := resources.Get .img }}
+        <figure class="ref-gallery-item">
+          <img src="{{ $img.RelPermalink }}" alt="{{ .caption }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" decoding="async" />
+          <figcaption>{{ .caption }}</figcaption>
+        </figure>
+        {{ end }}
+      </div>
+    </div>
+    {{ end }}
   </div>
 </section>
 

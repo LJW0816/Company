@@ -1,0 +1,19 @@
+kicker: "PARTS"
+title: "Parts Gallery"
+lead: "Photos of mixers, GMT pallets and other spare parts"
+groups:
+  - id: mixer
+    label: "Mixers"
+    images:
+      - img: "images/concrete-mixer.png"
+        caption: "Mixer and batching system"
+  - id: gmt-pallet
+    label: "GMT Pallets"
+    images:
+      - img: "images/gallery-a.png"
+        caption: "GMT pallets"
+  - id: others
+    label: "Others"
+    images:
+      - img: "images/gallery-c.png"
+        caption: "Other spare parts"
