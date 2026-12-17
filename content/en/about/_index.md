@@ -21,10 +21,6 @@ sections:
         text: "Our machines are exported to Africa, the Middle East, Southeast Asia and Latin America."
       - title: "On-site inspection"
         text: "Customers are welcome to inspect equipment in our workshop, and our machines help build profitable local brick plants."
-  - type: values
-    eyebrow: "What we stand for"
-    title: "Four things we do not compromise on"
-    tone: muted
   - type: stats
     eyebrow: "In numbers"
     title: "Sixteen years of service"

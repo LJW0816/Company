@@ -21,10 +21,6 @@ sections:
         text: "设备已出口非洲、中东、东南亚和拉丁美洲。"
       - title: "现场验机"
         text: "客户可到车间检查设备，砖机帮助众多客户建设盈利的本地砖厂。"
-  - type: values
-    eyebrow: "原则"
-    title: "四件不妥协的事"
-    tone: muted
   - type: stats
     eyebrow: "用数字说话"
     title: "十六年积累"
