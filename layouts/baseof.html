@@ -15,7 +15,7 @@
     <meta property="og:title" content="{{ if .IsHome }}{{ if $en }}{{ site.Params.companyName }}{{ else }}{{ site.Title }}{{ end }}{{ else }}{{ .Title | plainify }}{{ end }}" />
     <meta property="og:description" content="{{ with .Description }}{{ . | plainify | chomp }}{{ else }}{{ site.Params.description }}{{ end }}" />
     <meta property="og:url" content="{{ .Permalink }}" />
-    <meta property="og:locale" content="{{ replace (or site.Language.Locale "zh_CN") "-" "_" }}" />
+    <meta property="og:locale" content="{{ if eq site.Language.Lang "en" }}en_US{{ else }}zh_CN{{ end }}" />
     <meta property="og:image" content="{{ site.Params.ogImage | relURL }}" />
     <meta name="twitter:card" content="summary_large_image" />
     {{ partial "head/favicon.html" . }}

@@ -52,10 +52,6 @@ sections:
     title: "一条产线从询价到投产的过程"
     lead: "四个阶段，每个阶段都有书面确认。没有藏在报价之外的费用。"
     tone: muted
-  - type: testimonials
-    eyebrow: "客户"
-    title: "产线上的评价，比宣传册有分量"
-    limit: 3
   - type: faq
     eyebrow: "常见问题"
     title: "在联系之前"

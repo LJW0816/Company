@@ -12,7 +12,6 @@ sections:
   - type: about
   - type: stats
   - type: process
-  - type: testimonials
   - type: faq
   - type: cta
 ---
