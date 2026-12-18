@@ -36,21 +36,10 @@ products:
 gallery:
   kicker: ""
   title: "Why Choose Us"
-  lead: "Choosing our brick-making equipment means more stable production efficiency, lower operating costs and the best product quality. With us, you enjoy worry-free cross-border service throughout the entire process."
-whychoose:
-  items:
-    - icon: "cost"
-      title: "Lower Costs, Higher Efficiency"
-      desc: "With 26 years of brick-plant experience, our new design cuts energy cost by 20 RMB per brick, and core component purchase cost is 15% below the market average, helping customers lower production costs."
-    - icon: "custom"
-      title: "Professional Customization"
-      desc: "Based on your site, raw materials and capacity requirements, we tailor brick machine production line solutions to measure, with one-on-one follow-up and customization throughout the process."
-    - icon: "service"
-      title: "Lifelong After-sales Service"
-      desc: "Even after the warranty period, we still provide equipment repair and parts replacement, regular follow-up and maintenance advice to extend equipment service life."
-    - icon: "support"
-      title: "Round-the-clock Response"
-      desc: "Our 24-hour multilingual technical team is online around the clock. Overseas partners can provide on-site installation and commissioning. We offer free parts replacement during the warranty and remote diagnosis to solve 90% of common faults."
+  captions:
+    - "Brick machine forming concrete blocks"
+    - "Mixer and batching system feeding the line"
+    - "Packing machine wrapping finished bricks"
 testimonials:
   kicker: "CLIENTS"
   title: "Client Voices"
