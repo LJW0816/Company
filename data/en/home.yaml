@@ -34,9 +34,8 @@ products:
   lead: "Four capabilities, one team across the whole production line"
   more: "View details →"
 gallery:
-  kicker: "GALLERY"
-  title: "On Site"
-  lead: "Our machines where they belong"
+  kicker: ""
+  title: "Why Choose Us"
   captions:
     - "Brick machine forming concrete blocks"
     - "Mixer and batching system feeding the line"
