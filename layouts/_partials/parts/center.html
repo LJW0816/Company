@@ -15,7 +15,7 @@
       <a class="ref-pcenter-card" href="{{ $base }}{{ $c.id }}/">
         <span class="ref-pcenter-card__index">{{ printf "%02d" (add $i 1) }}</span>
         <h3 class="ref-pcenter-card__title">{{ $c.title }}</h3>
-        <p class="ref-pcenter-card__intro">{{ $c.intro }}</p>
+        {{ with $c.intro }}<p class="ref-pcenter-card__intro">{{ . }}</p>{{ end }}
         <span class="ref-pcenter-card__more">{{ if eq site.Language.Lang "en" }}View parts{{ else }}查看配件{{ end }} →</span>
       </a>
       {{ end }}

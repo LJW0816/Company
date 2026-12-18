@@ -7,6 +7,8 @@
   <div class="ref-slides">
     {{ range $i, $s := $t.slides }}
     {{ $img := resources.Get $s.img }}
+    {{ if eq $i 1 }}{{ $img = $img.Crop "1792x760 bottom" }}{{ end }}
+    {{ if eq $i 2 }}{{ $img = $img.Crop "1706x800 bottom" }}{{ end }}
     <div class="ref-slide{{ if eq $i 0 }} is-active{{ end }}{{ if gt $i 0 }} ref-slide-equipment{{ end }}">
       <img src="{{ $img.RelPermalink }}" alt="{{ $s.title }}" width="{{ $img.Width }}" height="{{ $img.Height }}" {{ if eq $i 0 }}fetchpriority="high"{{ else }}loading="lazy"{{ end }} />
       <div class="ref-slide-shade"></div>

@@ -4,7 +4,7 @@ lead: "Mixer, GMT pallet and other equipment spare parts"
 categories:
   - id: mixers
     title: "Mixer Parts"
-    intro: "Components for JS500 and JS750 concrete mixers and feeding systems."
+    intro: ""
     products:
       - name: "Product name"
         model: "Model"
@@ -12,7 +12,7 @@ categories:
         image: ""
   - id: gmt-pallets
     title: "GMT Pallets"
-    intro: "Fiberglass brick pallets and matching conveyor equipment."
+    intro: ""
     products:
       - name: "Product name"
         model: "Model"
@@ -20,7 +20,7 @@ categories:
         image: ""
   - id: others
     title: "Other Equipment Parts"
-    intro: "Components for batching machines, palletizers, control cabinets and main brick machines."
+    intro: ""
     products:
       - name: "Product name"
         model: "Model"

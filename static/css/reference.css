@@ -89,7 +89,7 @@ img { max-width: 100%; display: block; }
 .ref-slide.is-active { opacity: 1; }
 .ref-slide > img { width: 100%; height: 100%; object-fit: cover; }
 /* Equipment shots: aspect ratio is close to square, contain keeps the whole machine visible and centered. */
-.ref-slide-equipment > img { object-fit: contain; object-position: center center; background: #eceff2; }
+.ref-slide-equipment > img { object-fit: cover; object-position: center; background: #eceff2; }
 .ref-slide-equipment .ref-slide-shade { background: linear-gradient(90deg, rgba(14,20,38,.55) 0%, rgba(14,20,38,.18) 42%, rgba(14,20,38,.02) 70%); }
 .ref-slide-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14,20,38,.78) 0%, rgba(14,20,38,.45) 48%, rgba(14,20,38,.08) 100%); }
 .ref-slide-inner { position: absolute; inset: 0; display: flex; align-items: center; }

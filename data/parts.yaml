@@ -4,7 +4,7 @@ lead: "提供搅拌机、GMT托板及其他设备配件"
 categories:
   - id: mixers
     title: "搅拌机配件"
-    intro: "JS500、JS750 混凝土搅拌机及上料系统的配套部件。"
+    intro: ""
     products:
       - name: "产品名称"
         model: "型号"
@@ -12,7 +12,7 @@ categories:
         image: ""
   - id: gmt-pallets
     title: "GMT托板"
-    intro: "玻璃纤维砖机托板及配套输送设备。"
+    intro: ""
     products:
       - name: "产品名称"
         model: "型号"
@@ -20,7 +20,7 @@ categories:
         image: ""
   - id: others
     title: "其他设备配件"
-    intro: "配料机、码垛机、电控柜及砖机主机等配套部件。"
+    intro: ""
     products:
       - name: "产品名称"
         model: "型号"
