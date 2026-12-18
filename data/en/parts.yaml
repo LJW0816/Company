@@ -5,36 +5,12 @@ groups:
   - id: mixer
     label: "Mixers"
     desc: "JS500 and JS750 concrete mixers with feeding systems that keep the brick line supplied."
-    images:
-      - img: "images/parts/mixer-js500-a.jpg"
-        caption: "JS500 concrete mixer"
-      - img: "images/parts/mixer-js500-b.jpg"
-        caption: "JS500 concrete mixer (orange)"
-      - img: "images/parts/mixer-js750.jpg"
-        caption: "JS750 concrete mixer with lifting system"
-      - img: "images/parts/mixer-hopper.jpg"
-        caption: "Mixer feeding hopper and drive unit"
+    images: []
   - id: gmt-pallet
     label: "GMT Pallets"
     desc: "Fiberglass brick pallets with matching conveyor frames and vibrating conveyors."
-    images:
-      - img: "images/parts/pallet-conveyor.jpg"
-        caption: "GMT pallet conveyor frame"
-      - img: "images/parts/pallet-vibrator.jpg"
-        caption: "Pallet vibrating conveyor table"
+    images: []
   - id: others
     label: "Others"
     desc: "Batching machines, palletizers, control cabinets and main brick machines and more."
-    images:
-      - img: "images/parts/other-batcher-a.jpg"
-        caption: "PLD1200 concrete batching machine"
-      - img: "images/parts/other-batcher-b.jpg"
-        caption: "PLD1200 twin-bin batching machine"
-      - img: "images/parts/other-palletizer-a.jpg"
-        caption: "Palletizing and board feeder"
-      - img: "images/parts/other-palletizer-b.jpg"
-        caption: "Lifting palletizing platform"
-      - img: "images/parts/other-control-cabinet.jpg"
-        caption: "Equipment control cabinet"
-      - img: "images/parts/other-brick-machine.jpg"
-        caption: "Automatic hydraulic brick machine"
+    images: []

@@ -5,36 +5,12 @@ groups:
   - id: mixer
     label: "搅拌机"
     desc: "JS500、JS750 混凝土搅拌机及上料系统，为制砖生产线稳定供料。"
-    images:
-      - img: "images/parts/mixer-js500-a.jpg"
-        caption: "JS500 混凝土搅拌机"
-      - img: "images/parts/mixer-js500-b.jpg"
-        caption: "JS500 搅拌机（橙色款）"
-      - img: "images/parts/mixer-js750.jpg"
-        caption: "JS750 混凝土搅拌机及提升系统"
-      - img: "images/parts/mixer-hopper.jpg"
-        caption: "搅拌机上料斗与动力装置"
+    images: []
   - id: gmt-pallet
     label: "GMT托盘"
     desc: "玻璃纤维砖机托板及配套输送架、振动输送台。"
-    images:
-      - img: "images/parts/pallet-conveyor.jpg"
-        caption: "GMT 托盘输送架"
-      - img: "images/parts/pallet-vibrator.jpg"
-        caption: "托盘振动输送台"
+    images: []
   - id: others
     label: "其他"
     desc: "配料机、码垛上板机、电控柜及砖机主机等配套设备。"
-    images:
-      - img: "images/parts/other-batcher-a.jpg"
-        caption: "PLD1200 混凝土配料机"
-      - img: "images/parts/other-batcher-b.jpg"
-        caption: "PLD1200 双仓配料机"
-      - img: "images/parts/other-palletizer-a.jpg"
-        caption: "码垛上板机"
-      - img: "images/parts/other-palletizer-b.jpg"
-        caption: "升降码垛平台"
-      - img: "images/parts/other-control-cabinet.jpg"
-        caption: "设备电控柜"
-      - img: "images/parts/other-brick-machine.jpg"
-        caption: "全自动液压砖机主机"
+    images: []

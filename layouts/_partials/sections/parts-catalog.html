@@ -16,10 +16,13 @@
           <h3 class="ref-pcat__title">{{ $g.label }}</h3>
           {{ with $g.desc }}<p class="ref-pcat__desc">{{ . }}</p>{{ end }}
         </div>
-        <span class="ref-pcat__count">{{ len $g.images }} {{ if eq site.Language.Lang "en" }}photos{{ else }}张实拍{{ end }}</span>
+        {{ with $g.images }}
+        <span class="ref-pcat__count">{{ len . }} {{ if eq site.Language.Lang "en" }}photos{{ else }}张实拍{{ end }}</span>
+        {{ end }}
       </div>
+      {{ with $g.images }}
       <div class="ref-gallery-grid">
-        {{ range $g.images }}
+        {{ range . }}
         {{ $img := resources.Get .img }}
         <figure class="ref-gallery-item ref-pcat__item">
           <img src="{{ $img.RelPermalink }}" alt="{{ .caption }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" decoding="async" />
@@ -27,6 +30,7 @@
         </figure>
         {{ end }}
       </div>
+      {{ end }}
     </div>
     {{ end }}
   </div>
