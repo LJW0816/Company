@@ -46,6 +46,9 @@ categories:
               text: "With ample power, it runs with little vibration and low noise. The compact vertical disc structure occupies little space and supplies raw materials steadily, ensuring stable forming of special bricks such as paving bricks and irregular landscape bricks."
             - title: "Easy maintenance, readily available spare parts"
               text: "Core components such as the forming cylinder and conveyor motor use mature, well-known brands, with ample spare parts in the market and low procurement costs. The simplified structure makes faults easy to spot and troubleshooting simple and time-saving."
+        - id: "more"
+          label: "More Products"
+          jump: "products"
       images:
         - "images/mixers/mixer-main.jpg"
         - "images/mixers/t1.jpg"

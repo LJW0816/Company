@@ -6,6 +6,8 @@
 {{- $en := eq site.Language.Lang "en" -}}
 {{- $base := "/services/maintenance-parts/" -}}
 {{- if $en }}{{ $base = "/en/services/maintenance-parts/" }}{{ end -}}
+{{- $productsURL := "/services/" -}}
+{{- if $en }}{{ $productsURL = "/en/services/" }}{{ end -}}
 <section class="ref-section ref-mxd">
   <div class="ref-container">
     <nav class="ref-pcat-nav" aria-label="{{ if $en }}Parts categories{{ else }}配件分类{{ end }}">
@@ -57,10 +59,15 @@
     {{ with $detail.tabs }}
     <nav class="ref-mxd-tabs" aria-label="{{ if $en }}Product details{{ else }}产品详情{{ end }}">
       {{ range . }}
+      {{ if eq .jump "products" }}
+      <a class="ref-mxd-tab ref-mxd-tab-link" href="{{ $productsURL }}">{{ .label }} →</a>
+      {{ else }}
       <a class="ref-mxd-tab" href="#mxd-{{ .id }}">{{ .label }}</a>
+      {{ end }}
       {{ end }}
     </nav>
     {{ range $detail.tabs }}
+    {{ if ne .jump "products" }}
     <section class="ref-mxd-panel" id="mxd-{{ .id }}">
       <h3>{{ .label }}</h3>
       {{ with .items }}
@@ -73,6 +80,7 @@
       {{ with .body }}<p class="ref-mxd-panel-text">{{ . }}</p>{{ end }}
       {{ end }}
     </section>
+    {{ end }}
     {{ end }}
     {{ end }}
     {{ end }}
