@@ -1,0 +1,58 @@
+{{- /* Electric concrete pan mixer product detail (image gallery + specs). */ -}}
+{{- $parts := partial "lang-data.html" (dict "name" "parts") -}}
+{{- $cid := .Params.category -}}
+{{- $cat := dict -}}
+{{- range $parts.categories }}{{ if eq .id $cid }}{{ $cat = . }}{{ end }}{{ end -}}
+{{- $en := eq site.Language.Lang "en" -}}
+{{- $base := "/services/maintenance-parts/" -}}
+{{- if $en }}{{ $base = "/en/services/maintenance-parts/" }}{{ end -}}
+<section class="ref-section ref-mxd">
+  <div class="ref-container">
+    <nav class="ref-pcat-nav" aria-label="{{ if $en }}Parts categories{{ else }}配件分类{{ end }}">
+      <a href="{{ $base }}">{{ if $en }}All parts{{ else }}配件中心{{ end }}</a>
+      {{ range $parts.categories }}
+      <a href="{{ $base }}{{ .id }}/"{{ if eq .id $cid }} class="is-active"{{ end }}>{{ .title }}</a>
+      {{ end }}
+    </nav>
+
+    {{ $detail := $cat.detail }}
+    {{ with $detail }}
+    <div class="ref-mxd-wrap">
+      <div class="ref-mxd-gallery" data-mixer-gallery>
+        <div class="ref-mxd-stage">
+          {{ range $i, $img := .images }}
+          {{ $res := resources.Get $img }}
+          <img class="ref-mxd-main{{ if eq $i 0 }} is-active{{ end }}" data-mixer-main="{{ $i }}" src="{{ $res.RelPermalink }}" alt="{{ $cat.title }}" {{ if eq $i 0 }}fetchpriority="high"{{ else }}loading="lazy"{{ end }} decoding="async" />
+          {{ end }}
+          <button class="ref-mxd-arrow ref-mxd-prev" type="button" data-mixer-prev aria-label="Previous">‹</button>
+          <button class="ref-mxd-arrow ref-mxd-next" type="button" data-mixer-next aria-label="Next">›</button>
+        </div>
+        <div class="ref-mxd-thumbs">
+          {{ range $i, $img := .images }}
+          {{ $res := resources.Get $img }}
+          <button class="ref-mxd-thumb{{ if eq $i 0 }} is-active{{ end }}" type="button" data-mixer-thumb="{{ $i }}" aria-label="Photo {{ add $i 1 }}">
+            <img src="{{ $res.RelPermalink }}" alt="" loading="lazy" decoding="async" />
+          </button>
+          {{ end }}
+        </div>
+      </div>
+
+      <div class="ref-mxd-info">
+        <h2 class="ref-mxd-title">{{ .title }}</h2>
+        <div class="ref-mxd-rule"></div>
+        <div class="ref-mxd-features">
+          {{ range .features }}
+          <div class="ref-mxd-feature">
+            <strong>{{ .label }}</strong><span>{{ .text }}</span>
+          </div>
+          {{ end }}
+          <div class="ref-mxd-feature ref-mxd-brand">
+            <strong>{{ $detail.brandLabel }}</strong><span>{{ $detail.brand }}</span>
+          </div>
+        </div>
+        <a class="ref-mxd-quote" href="{{ if $en }}/en/contact/{{ else }}/contact/{{ end }}">{{ .quote }}</a>
+      </div>
+    </div>
+    {{ end }}
+  </div>
+</section>

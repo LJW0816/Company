@@ -1,6 +1,6 @@
 ---
 title: "Mixer Parts"
-layout: "parts-category"
+layout: "parts-mixer-detail"
 category: "mixers"
 eyebrow: "Parts Center"
 ---

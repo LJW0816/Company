@@ -213,6 +213,45 @@ img { max-width: 100%; display: block; }
   color: #fff; font-size: 14px; background: linear-gradient(transparent, rgba(0,0,0,.7));
 }
 
+/* ---------- Mixer product detail ---------- */
+.ref-mxd-wrap { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 44px; align-items: start; }
+.ref-mxd-stage { position: relative; overflow: hidden; border-radius: 4px; background: #f2f4f7; }
+.ref-mxd-main { display: none; width: 100%; height: auto; aspect-ratio: 687 / 475; object-fit: cover; }
+.ref-mxd-main.is-active { display: block; }
+.ref-mxd-arrow {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 34px; height: 46px; border: 0; cursor: pointer;
+  background: #e9a80c; color: #fff; font-size: 26px; line-height: 46px;
+  font-family: inherit; transition: background .2s;
+}
+.ref-mxd-arrow:hover { background: #cf9507; }
+.ref-mxd-prev { left: 0; }
+.ref-mxd-next { right: 0; }
+.ref-mxd-thumbs { display: flex; gap: 8px; margin-top: 12px; }
+.ref-mxd-thumb {
+  flex: 1 1 0; padding: 0; border: 2px solid transparent; border-radius: 3px;
+  overflow: hidden; cursor: pointer; background: #f2f4f7; line-height: 0; transition: border-color .2s;
+}
+.ref-mxd-thumb img { width: 100%; height: 64px; object-fit: cover; }
+.ref-mxd-thumb.is-active { border-color: #e9a80c; }
+.ref-mxd-title { margin: 4px 0 18px; font-size: 30px; font-weight: 800; color: #e9a80c; }
+.ref-mxd-rule { height: 1px; background: var(--line); margin-bottom: 22px; }
+.ref-mxd-features { display: flex; flex-direction: column; gap: 18px; }
+.ref-mxd-feature strong { display: block; font-size: 15px; font-weight: 700; color: var(--ink); margin-bottom: 4px; }
+.ref-mxd-feature span { font-size: 14px; line-height: 1.7; color: var(--muted); }
+.ref-mxd-brand { margin-top: 2px; }
+.ref-mxd-brand strong { display: inline; }
+.ref-mxd-quote {
+  display: inline-block; margin-top: 26px; padding: 13px 40px;
+  background: #e9a80c; color: #fff; font-size: 15px; font-weight: 700;
+  text-decoration: none; border-radius: 2px; transition: background .2s;
+}
+.ref-mxd-quote:hover { background: #cf9507; color: #fff; }
+@media (max-width: 860px) {
+  .ref-mxd-wrap { grid-template-columns: 1fr; gap: 30px; }
+  .ref-mxd-title { font-size: 26px; }
+}
+
 /* ---------- Parts gallery ---------- */
 .ref-parts-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 0 0 30px; }
 .ref-parts-tab {

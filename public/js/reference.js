@@ -152,6 +152,26 @@
     searchInput.addEventListener('input', filter);
   }
 
+  // ---------- 搅拌机产品详情：图片轮播 ----------
+  document.querySelectorAll('[data-mixer-gallery]').forEach(function (gallery) {
+    var mains = Array.prototype.slice.call(gallery.querySelectorAll('[data-mixer-main]'));
+    var thumbs = Array.prototype.slice.call(gallery.querySelectorAll('[data-mixer-thumb]'));
+    if (!mains.length) return;
+    var idx = 0;
+    function show(i) {
+      idx = (i + mains.length) % mains.length;
+      mains.forEach(function (m, n) { m.classList.toggle('is-active', n === idx); });
+      thumbs.forEach(function (t, n) { t.classList.toggle('is-active', n === idx); });
+    }
+    thumbs.forEach(function (t) {
+      t.addEventListener('click', function () { show(parseInt(t.getAttribute('data-mixer-thumb'), 10)); });
+    });
+    var prev = gallery.querySelector('[data-mixer-prev]');
+    var next = gallery.querySelector('[data-mixer-next]');
+    if (prev) prev.addEventListener('click', function () { show(idx - 1); });
+    if (next) next.addEventListener('click', function () { show(idx + 1); });
+  });
+
   // ---------- 配件图库：分类切换 ----------
   var partsTabs = Array.prototype.slice.call(document.querySelectorAll('.ref-parts-tab'));
   var partsPanels = Array.prototype.slice.call(document.querySelectorAll('.ref-parts-panel'));
