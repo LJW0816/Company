@@ -1,0 +1,24 @@
+{{- /* Parts center home: three category entry cards. */ -}}
+{{- $parts := partial "lang-data.html" (dict "name" "parts") -}}
+{{- $base := "/services/maintenance-parts/" -}}
+{{- if eq site.Language.Lang "en" }}{{ $base = "/en/services/maintenance-parts/" }}{{ end -}}
+<section class="ref-section ref-pcenter">
+  <div class="ref-container">
+    <div class="ref-section-head">
+      <span class="ref-kicker">{{ $parts.kicker }}</span>
+      <h2>{{ $parts.title }}</h2>
+      <div class="ref-rule"></div>
+      <p>{{ $parts.lead }}</p>
+    </div>
+    <div class="ref-pcenter-grid">
+      {{ range $i, $c := $parts.categories }}
+      <a class="ref-pcenter-card" href="{{ $base }}{{ $c.id }}/">
+        <span class="ref-pcenter-card__index">{{ printf "%02d" (add $i 1) }}</span>
+        <h3 class="ref-pcenter-card__title">{{ $c.title }}</h3>
+        <p class="ref-pcenter-card__intro">{{ $c.intro }}</p>
+        <span class="ref-pcenter-card__more">{{ if eq site.Language.Lang "en" }}View parts{{ else }}查看配件{{ end }} →</span>
+      </a>
+      {{ end }}
+    </div>
+  </div>
+</section>

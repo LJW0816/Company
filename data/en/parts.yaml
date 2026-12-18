@@ -1,16 +1,28 @@
-kicker: "PARTS"
-title: "Parts Gallery"
-lead: "Photos of mixers, GMT pallets and other spare parts"
-groups:
-  - id: mixer
-    label: "Mixers"
-    desc: "JS500 and JS750 concrete mixers with feeding systems that keep the brick line supplied."
-    images: []
-  - id: gmt-pallet
-    label: "GMT Pallets"
-    desc: "Fiberglass brick pallets with matching conveyor frames and vibrating conveyors."
-    images: []
+kicker: "PARTS CENTER"
+title: "Parts Center"
+lead: "Mixer, GMT pallet and other equipment spare parts"
+categories:
+  - id: mixers
+    title: "Mixer Parts"
+    intro: "Components for JS500 and JS750 concrete mixers and feeding systems."
+    products:
+      - name: "Product name"
+        model: "Model"
+        spec: "Material / specification"
+        image: ""
+  - id: gmt-pallets
+    title: "GMT Pallets"
+    intro: "Fiberglass brick pallets and matching conveyor equipment."
+    products:
+      - name: "Product name"
+        model: "Model"
+        spec: "Material / specification"
+        image: ""
   - id: others
-    label: "Others"
-    desc: "Batching machines, palletizers, control cabinets and main brick machines and more."
-    images: []
+    title: "Other Equipment Parts"
+    intro: "Components for batching machines, palletizers, control cabinets and main brick machines."
+    products:
+      - name: "Product name"
+        model: "Model"
+        spec: "Material / specification"
+        image: ""

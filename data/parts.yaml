@@ -1,16 +1,28 @@
-kicker: "PARTS"
-title: "配件图库"
-lead: "搅拌机、GMT 托盘及其他配套件实拍"
-groups:
-  - id: mixer
-    label: "搅拌机"
-    desc: "JS500、JS750 混凝土搅拌机及上料系统，为制砖生产线稳定供料。"
-    images: []
-  - id: gmt-pallet
-    label: "GMT托盘"
-    desc: "玻璃纤维砖机托板及配套输送架、振动输送台。"
-    images: []
+kicker: "PARTS CENTER"
+title: "配件中心"
+lead: "提供搅拌机、GMT托板及其他设备配件"
+categories:
+  - id: mixers
+    title: "搅拌机配件"
+    intro: "JS500、JS750 混凝土搅拌机及上料系统的配套部件。"
+    products:
+      - name: "产品名称"
+        model: "型号"
+        spec: "材质/规格"
+        image: ""
+  - id: gmt-pallets
+    title: "GMT托板"
+    intro: "玻璃纤维砖机托板及配套输送设备。"
+    products:
+      - name: "产品名称"
+        model: "型号"
+        spec: "材质/规格"
+        image: ""
   - id: others
-    label: "其他"
-    desc: "配料机、码垛上板机、电控柜及砖机主机等配套设备。"
-    images: []
+    title: "其他设备配件"
+    intro: "配料机、码垛机、电控柜及砖机主机等配套部件。"
+    products:
+      - name: "产品名称"
+        model: "型号"
+        spec: "材质/规格"
+        image: ""
