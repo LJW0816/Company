@@ -62,6 +62,42 @@
       <p>{{ . }}</p>
       {{ end }}
     </div>
+    {{ with $t.whychoose }}
+    <div class="ref-why-grid">
+      {{ range .items }}
+      <article class="ref-why-card">
+        <div class="ref-why-icon">
+          {{ if eq .icon "cost" }}
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="26" cy="34" r="18"/><path d="M26 22v24"/><path d="M33 28c-1.5-2-3.8-3-7-3-4 0-6.5 2-6.5 4.8 0 6.5 13.5 2.8 13.5 9.4 0 2.8-2.8 4.8-6.8 4.8-3.2 0-5.8-1.2-7.2-3.4"/>
+            <path d="M44 18h11v11"/><path d="M55 18 40 33"/>
+          </svg>
+          {{ else if eq .icon "custom" }}
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M28 8h8l1.5 6.2 5.1 2.9 6-1.7 4 6.9-4.6 4.3v5.8l4.6 4.3-4 6.9-6-1.7-5.1 2.9L36 46h-8l-1.5-6.2-5.1-2.9-6 1.7-4-6.9 4.6-4.3v-5.8L11.4 22l4-6.9 6 1.7 5.1-2.9L28 8z"/>
+            <circle cx="32" cy="27" r="7"/><path d="M44 39l9-9 3 3-9 9-4 1z"/>
+          </svg>
+          {{ else if eq .icon "service" }}
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M8 38c6-3 12-3 18 0l6 4H8z"/><path d="M8 38v10h24v-6"/><path d="M32 42c8 0 14 2 18 6"/>
+            <circle cx="40" cy="22" r="9"/><path d="M40 11v4M40 29v4M29 22h4M47 22h4M32 14l3 3M45 27l3 3M48 14l-3 3M35 27l-3 3"/>
+          </svg>
+          {{ else if eq .icon "support" }}
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M50 20a22 22 0 0 0-38 6"/><path d="M12 14v12h12"/>
+            <path d="M14 44a22 22 0 0 0 38 6"/><path d="M52 50V38H40"/>
+            <text x="32" y="36" text-anchor="middle" font-size="15" font-weight="700" stroke="none" fill="currentColor" font-family="Arial, sans-serif">24/7</text>
+          </svg>
+          {{ end }}
+        </div>
+        <div class="ref-why-body">
+          <h3>{{ .title }}</h3>
+          <p>{{ .desc }}</p>
+        </div>
+      </article>
+      {{ end }}
+    </div>
+    {{ end }}
   </div>
   <div class="ref-capability-banner">
     {{ $capability := resources.Get "images/capability-banner.png" }}

@@ -181,9 +181,19 @@ img { max-width: 100%; display: block; }
 .ref-news-body h3 a:hover { color: var(--accent); }
 .ref-news-body p { font-size: 14px; color: var(--muted); margin: 0; }
 
-/* ---------- Gallery / Capability banner ---------- */
+/* ---------- Gallery / Why Choose Us / Capability banner ---------- */
 .ref-gallery-full { padding-left: 0; padding-right: 0; }
 .ref-gallery-full .ref-section-head { margin-bottom: 28px; }
+.ref-why-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; margin-bottom: 34px; }
+.ref-why-card {
+  display: flex; align-items: flex-start; gap: 20px;
+  background: #dfad25; border-radius: 4px; padding: 30px 32px;
+  box-shadow: var(--shadow);
+}
+.ref-why-icon { flex: 0 0 66px; width: 66px; height: 66px; color: #1a1205; }
+.ref-why-icon svg { width: 100%; height: 100%; display: block; }
+.ref-why-body h3 { font-size: 19px; font-weight: 800; color: #17120a; margin: 4px 0 12px; }
+.ref-why-body p { font-size: 14px; line-height: 1.75; color: #25325e; margin: 0; }
 .ref-capability-banner { width: 100%; overflow: hidden; }
 .ref-capability-banner img { display: block; width: 100%; height: auto; }
 .ref-gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
@@ -357,6 +367,11 @@ img { max-width: 100%; display: block; }
   .ref-section-head h2 { font-size: 26px; }
   .ref-section-head p { font-size: 15px; }
   .ref-grid-4, .ref-grid-3, .ref-news-list, .ref-quote-grid, .ref-gallery-grid, .ref-list-grid, .ref-about-grid, .ref-footer-grid { grid-template-columns: 1fr; }
+  .ref-why-grid { grid-template-columns: 1fr; gap: 14px; margin-bottom: 24px; }
+  .ref-why-card { padding: 22px 20px; gap: 14px; }
+  .ref-why-icon { flex-basis: 50px; width: 50px; height: 50px; }
+  .ref-why-body h3 { font-size: 17px; margin-bottom: 8px; }
+  .ref-why-body p { font-size: 13px; }
   .ref-pcenter-grid, .ref-product-grid { grid-template-columns: 1fr; }
   .ref-footer-bottom { flex-direction: column; gap: 6px; text-align: center; }
   .ref-logo-img { height: 40px; max-width: 46px; }
