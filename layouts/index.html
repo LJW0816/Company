@@ -11,6 +11,7 @@
     <div class="ref-slide{{ if eq $i 0 }} is-active{{ end }}{{ if gt $i 0 }} ref-slide-equipment{{ end }}">
       <img src="{{ $img.RelPermalink }}" alt="{{ $s.title }}" width="{{ $img.Width }}" height="{{ $img.Height }}" {{ if eq $i 0 }}fetchpriority="high"{{ else }}loading="lazy"{{ end }} />
       <div class="ref-slide-shade"></div>
+      {{ if gt $i 0 }}<span class="ref-slide-brand">DINGSHENGDA <strong>MACHINERY</strong></span>{{ end }}
       <div class="ref-container ref-slide-inner">
         <div class="ref-slide-caption">
           <span class="ref-slide-kicker">{{ $s.kicker }}</span>

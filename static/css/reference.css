@@ -98,6 +98,8 @@ img { max-width: 100%; display: block; }
 .ref-slide-kicker { display: inline-block; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #cfd8ff; margin-bottom: 12px; }
 .ref-slide-caption h1 { font-size: 44px; line-height: 1.3; font-weight: 800; margin: 0 0 18px; color: #fff; }
 .ref-slide-caption p { font-size: 18px; line-height: 1.8; color: #e6e6e6; margin: 0 0 28px; }
+.ref-slide-brand { position: absolute; top: 34px; right: 42px; z-index: 2; color: #2b3550; font-size: 15px; font-weight: 600; letter-spacing: 2px; line-height: 1; text-shadow: 0 1px 2px rgba(255,255,255,.7); }
+.ref-slide-brand strong { font-weight: 800; color: #16213c; }
 .ref-slide-indicators { position: absolute; left: 50%; bottom: 26px; transform: translateX(-50%); display: flex; gap: 9px; z-index: 3; }
 .ref-slide-indicators button { width: 10px; height: 10px; border-radius: 50%; border: 2px solid #fff; background: transparent; padding: 0; cursor: pointer; }
 .ref-slide-indicators button.is-active { background: var(--accent); border-color: var(--accent); }
