@@ -87,14 +87,9 @@
       <p>{{ . }}</p>
       {{ end }}
     </div>
-    <div class="ref-gallery-grid">
-      {{ range $i, $name := slice "images/brick-machine.png" "images/concrete-mixer.png" "images/brick-baler.png" }}
-      {{ $img := resources.Get $name }}
-      <figure class="ref-gallery-item">
-        <img src="{{ $img.RelPermalink }}" alt="{{ index $t.gallery.captions $i }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" decoding="async" />
-        <figcaption>{{ index $t.gallery.captions $i }}</figcaption>
-      </figure>
-      {{ end }}
+    <div class="ref-capability-banner">
+      {{ $capability := resources.Get "images/capability-banner.png" }}
+      <img src="{{ $capability.RelPermalink }}" alt="Ability Technology Manufacturer Delivery Service Feedback" width="{{ $capability.Width }}" height="{{ $capability.Height }}" loading="lazy" decoding="async" />
     </div>
   </div>
 </section>

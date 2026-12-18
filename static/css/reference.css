@@ -181,7 +181,9 @@ img { max-width: 100%; display: block; }
 .ref-news-body h3 a:hover { color: var(--accent); }
 .ref-news-body p { font-size: 14px; color: var(--muted); margin: 0; }
 
-/* ---------- Gallery ---------- */
+/* ---------- Gallery / Capability banner ---------- */
+.ref-capability-banner { width: 100%; overflow: hidden; border-radius: 3px; box-shadow: var(--shadow); }
+.ref-capability-banner img { display: block; width: 100%; height: auto; }
 .ref-gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .ref-gallery-item { position: relative; margin: 0; overflow: hidden; border-radius: 3px; box-shadow: var(--shadow); }
 .ref-gallery-item img { width: 100%; height: 260px; object-fit: cover; }
