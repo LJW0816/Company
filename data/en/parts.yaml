@@ -48,7 +48,6 @@ categories:
               text: "Core components such as the forming cylinder and conveyor motor use mature, well-known brands, with ample spare parts in the market and low procurement costs. The simplified structure makes faults easy to spot and troubleshooting simple and time-saving."
         - id: "more"
           label: "More Products"
-      tabPlaceholder: "Content to be added"
       images:
         - "images/mixers/mixer-main.jpg"
         - "images/mixers/t1.jpg"

@@ -48,7 +48,6 @@ categories:
               text: "核心部件如成型油缸、输送电机选用成熟知名品牌，市面配件货源充足、采购成本低；设备结构简化，故障直观好排查，维修简单省时。"
         - id: "more"
           label: "更多产品"
-      tabPlaceholder: "内容待添加"
       images:
         - "images/mixers/mixer-main.jpg"
         - "images/mixers/t1.jpg"

@@ -267,7 +267,6 @@ img { max-width: 100%; display: block; }
 .ref-mxd-item { padding: 4px 0 4px 16px; border-left: 3px solid #e9a80c; }
 .ref-mxd-item-title { display: block; margin-bottom: 6px; font-size: 16px; font-weight: 700; color: var(--ink); }
 .ref-mxd-item-text { display: block; font-size: 14px; line-height: 1.8; color: var(--muted); }
-.ref-mxd-placeholder { margin: 0; padding: 40px 20px; text-align: center; color: var(--muted); background: #f7f8fa; border: 1px dashed var(--line); border-radius: 4px; }
 @media (max-width: 860px) {
   .ref-mxd-wrap { grid-template-columns: 1fr; gap: 30px; }
   .ref-mxd-title { font-size: 26px; }
