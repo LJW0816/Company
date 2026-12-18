@@ -184,8 +184,25 @@ img { max-width: 100%; display: block; }
 /* ---------- Gallery / Capability banner ---------- */
 .ref-gallery-full { padding-left: 0; padding-right: 0; }
 .ref-gallery-full .ref-section-head { margin-bottom: 28px; }
-.ref-why-banner { margin: 0 0 48px; }
-.ref-why-banner img { display: block; width: 100%; height: auto; }
+
+/* ---------- Why choose us (bilingual) ---------- */
+.ref-why { padding: 0 0 48px; }
+.ref-why .ref-container { max-width: 1400px; }
+.ref-why-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+.ref-why-card {
+  display: flex; align-items: flex-start; gap: 18px;
+  background: #e9a80c; color: #1a1a1a;
+  padding: 30px 32px; border-radius: 5px;
+}
+.ref-why-icon { flex: 0 0 56px; width: 56px; height: 56px; color: #1a1a1a; }
+.ref-why-icon svg { width: 100%; height: 100%; display: block; }
+.ref-why-text h3 { margin: 2px 0 10px; font-size: 20px; font-weight: 800; color: #111; }
+.ref-why-text p { margin: 0; font-size: 14px; line-height: 1.75; color: #333; }
+@media (max-width: 720px) {
+  .ref-why-grid { grid-template-columns: 1fr; }
+  .ref-why-card { padding: 24px 20px; }
+}
+
 .ref-capability-banner { width: 100%; overflow: hidden; }
 .ref-capability-banner img { display: block; width: 100%; height: auto; }
 .ref-gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }

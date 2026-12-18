@@ -63,12 +63,37 @@
       {{ end }}
     </div>
   </div>
-  <div class="ref-container">
-    <div class="ref-why-banner">
-      {{ $why := resources.Get "images/why-choose-us.png" }}
-      <img src="{{ $why.RelPermalink }}" alt="Why Choose Us" width="{{ $why.Width }}" height="{{ $why.Height }}" loading="lazy" decoding="async" />
+  <section class="ref-why" id="why">
+    <div class="ref-container">
+      <div class="ref-section-head">
+        <span class="ref-kicker">{{ $t.why.kicker }}</span>
+        <h2>{{ $t.why.title }}</h2>
+        <div class="ref-rule"></div>
+        <p>{{ $t.why.lead }}</p>
+      </div>
+      <div class="ref-why-grid">
+        {{ range $t.why.cards }}
+        <article class="ref-why-card">
+          <div class="ref-why-icon">
+            {{ if eq .icon "cost" }}
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="17"/><circle cx="24" cy="24" r="13"/><path d="M28 17h-5a3.5 3.5 0 0 0 0 7h2a3.5 3.5 0 0 1 0 7h-5M24 14v3M24 31v3"/></svg>
+            {{ else if eq .icon "custom" }}
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6l1.5 4a14 14 0 0 1 4 1.7L29 8l4 4-3.7 3.5a14 14 0 0 1 1.7 4L35 21v6l-4 1.5a14 14 0 0 1-1.7 4L33 36l-4 4-3.5-3.7a14 14 0 0 1-4 1.7L20 42h-6l-1.5-4a14 14 0 0 1-4-1.7L5 40l-4-4 3.7-3.5a14 14 0 0 1-1.7-4L1 27v-6l4-1.5a14 14 0 0 1 1.7-4L3 12l4-4 3.5 3.7a14 14 0 0 1 4-1.7L16 6z" transform="translate(6 0) scale(0.82)"/><circle cx="24" cy="24" r="5"/></svg>
+            {{ else if eq .icon "service" }}
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 34h32v4H8zM12 34V22a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4v12"/><path d="M19 18v-3a5 5 0 0 1 10 0v3"/><path d="M24 10V6M20 7l2-3M28 7l-2-3"/></svg>
+            {{ else }}
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="26" r="16"/><path d="M24 17v9l6 4M24 6v4M8 10l3 3M40 10l-3 3M4 26h4M44 26h-4"/><text x="24" y="33" font-size="8" fill="currentColor" stroke="none" text-anchor="middle" font-family="Arial">24/7</text></svg>
+            {{ end }}
+          </div>
+          <div class="ref-why-text">
+            <h3>{{ .title }}</h3>
+            <p>{{ .body }}</p>
+          </div>
+        </article>
+        {{ end }}
+      </div>
     </div>
-  </div>
+  </section>
   <div class="ref-capability-banner">
     {{ $capability := resources.Get "images/capability-banner.png" }}
     <img src="{{ $capability.RelPermalink }}" alt="Ability Technology Manufacturer Delivery Service Feedback" width="{{ $capability.Width }}" height="{{ $capability.Height }}" loading="lazy" decoding="async" />
