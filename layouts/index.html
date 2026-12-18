@@ -52,7 +52,7 @@
   </div>
 </section>
 
-<section class="ref-section" id="gallery">
+<section class="ref-section ref-gallery-full" id="gallery">
   <div class="ref-container">
     <div class="ref-section-head">
       <span class="ref-kicker">{{ $t.gallery.kicker }}</span>
@@ -62,10 +62,10 @@
       <p>{{ . }}</p>
       {{ end }}
     </div>
-    <div class="ref-capability-banner">
-      {{ $capability := resources.Get "images/capability-banner.png" }}
-      <img src="{{ $capability.RelPermalink }}" alt="Ability Technology Manufacturer Delivery Service Feedback" width="{{ $capability.Width }}" height="{{ $capability.Height }}" loading="lazy" decoding="async" />
-    </div>
+  </div>
+  <div class="ref-capability-banner">
+    {{ $capability := resources.Get "images/capability-banner.png" }}
+    <img src="{{ $capability.RelPermalink }}" alt="Ability Technology Manufacturer Delivery Service Feedback" width="{{ $capability.Width }}" height="{{ $capability.Height }}" loading="lazy" decoding="async" />
   </div>
 </section>
 
