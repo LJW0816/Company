@@ -216,7 +216,7 @@ img { max-width: 100%; display: block; }
 /* ---------- Mixer product detail ---------- */
 .ref-mxd-wrap { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 44px; align-items: start; }
 .ref-mxd-stage { position: relative; overflow: hidden; border-radius: 4px; background: #f2f4f7; }
-.ref-mxd-main { display: none; width: 100%; height: auto; aspect-ratio: 687 / 475; object-fit: cover; }
+.ref-mxd-main { display: none; width: 100%; height: auto; aspect-ratio: 687 / 475; object-fit: contain; background: #f2f4f7; }
 .ref-mxd-main.is-active { display: block; }
 .ref-mxd-arrow {
   position: absolute; top: 50%; transform: translateY(-50%);
