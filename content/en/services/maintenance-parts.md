@@ -1,12 +1,13 @@
 ---
-title: "Consumables"
+title: "Parts"
+layout: "parts-catalog"
 weight: 30
 icon: "shield"
 image: "images/concrete-mixer.png"
 imageAlt: "Mixer and batching system feeding a brick production line"
-description: "Production and supply of brick machine moulds, belts, hydraulic oil, filters and vibration components, with consumables lists built around each machine."
-eyebrow: "Products & Service"
-lead: "Consumables are not an afterthought. They decide finished-brick quality and how often the line stops. We build a consumables list around each machine and brick type, and keep common items in stock."
+description: "Photo gallery of mixers, GMT pallets and other spare parts, shown in three categories."
+eyebrow: "Products"
+lead: "Parts are shown in three categories: mixers, GMT pallets and other equipment. Every category uses real photos to help you choose."
 summary: "Production and supply of moulds, wear parts, hydraulic oils and conveyor components."
 highlights:
   - "Moulds and wear parts matched to the machine and brick type"

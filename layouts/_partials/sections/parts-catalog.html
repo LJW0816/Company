@@ -1,0 +1,33 @@
+{{- /* Parts catalog: show all three categories side by side, no tab switching. */ -}}
+{{- $parts := partial "lang-data.html" (dict "name" "parts") -}}
+<section class="ref-section ref-pcat" id="parts">
+  <div class="ref-container">
+    <div class="ref-section-head">
+      <span class="ref-kicker">{{ $parts.kicker }}</span>
+      <h2>{{ $parts.title }}</h2>
+      <div class="ref-rule"></div>
+      <p>{{ $parts.lead }}</p>
+    </div>
+    {{ range $i, $g := $parts.groups }}
+    <div class="ref-pcat__group{{ if modBool $i 2 }} ref-pcat__group--alt{{ end }}">
+      <div class="ref-pcat__head">
+        <span class="ref-pcat__index">{{ printf "%02d" (add $i 1) }}</span>
+        <div>
+          <h3 class="ref-pcat__title">{{ $g.label }}</h3>
+          {{ with $g.desc }}<p class="ref-pcat__desc">{{ . }}</p>{{ end }}
+        </div>
+        <span class="ref-pcat__count">{{ len $g.images }} {{ if eq site.Language.Lang "en" }}photos{{ else }}张实拍{{ end }}</span>
+      </div>
+      <div class="ref-gallery-grid">
+        {{ range $g.images }}
+        {{ $img := resources.Get .img }}
+        <figure class="ref-gallery-item ref-pcat__item">
+          <img src="{{ $img.RelPermalink }}" alt="{{ .caption }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" decoding="async" />
+          <figcaption>{{ .caption }}</figcaption>
+        </figure>
+        {{ end }}
+      </div>
+    </div>
+    {{ end }}
+  </div>
+</section>

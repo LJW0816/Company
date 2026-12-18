@@ -1,12 +1,13 @@
 ---
-title: "配套耗材"
+title: "配件"
+layout: "parts-catalog"
 weight: 30
 icon: "shield"
 image: "images/concrete-mixer.png"
 imageAlt: "搅拌机与配料系统为砖机生产线供料"
-description: "砖机模具、输送带、液压油、滤芯、振动组件等配套耗材的生产与供应，按机型建立耗材清单。"
-eyebrow: "产品与服务"
-lead: "耗材不是附属品，它决定砖的成型质量和设备停机频率。我们按机型与砖型建立耗材清单，常用件保持备货。"
+description: "搅拌机、GMT托盘及其他配套件实拍图库，按三大类展示。"
+eyebrow: "产品中心"
+lead: "配件按三大类展示：搅拌机、GMT托盘及其他配套设备。每类均为实拍图，方便你对照选型。"
 summary: "砖机模具、易损件、液压油品与输送部件的生产和供应。"
 highlights:
   - "按砖机机型与砖型匹配模具和易损件"

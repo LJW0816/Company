@@ -1,0 +1,5 @@
+{{ define "main" }}
+  {{ partial "page-header.html" . }}
+  {{ partial "sections/parts-catalog.html" (dict "page" . "cfg" dict) }}
+  {{ partial "cta.html" . }}
+{{ end }}

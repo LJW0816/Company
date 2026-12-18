@@ -4,6 +4,7 @@ lead: "Photos of mixers, GMT pallets and other spare parts"
 groups:
   - id: mixer
     label: "Mixers"
+    desc: "JS500 and JS750 concrete mixers with feeding systems that keep the brick line supplied."
     images:
       - img: "images/parts/mixer-js500-a.jpg"
         caption: "JS500 concrete mixer"
@@ -15,6 +16,7 @@ groups:
         caption: "Mixer feeding hopper and drive unit"
   - id: gmt-pallet
     label: "GMT Pallets"
+    desc: "Fiberglass brick pallets with matching conveyor frames and vibrating conveyors."
     images:
       - img: "images/parts/pallet-conveyor.jpg"
         caption: "GMT pallet conveyor frame"
@@ -22,6 +24,7 @@ groups:
         caption: "Pallet vibrating conveyor table"
   - id: others
     label: "Others"
+    desc: "Batching machines, palletizers, control cabinets and main brick machines and more."
     images:
       - img: "images/parts/other-batcher-a.jpg"
         caption: "PLD1200 concrete batching machine"
