@@ -172,6 +172,26 @@
     if (next) next.addEventListener('click', function () { show(idx + 1); });
   });
 
+  // ---------- 搅拌机详情：标签栏锚点跳转 + 选中态 ----------
+  var mxdTabs = Array.prototype.slice.call(document.querySelectorAll('.ref-mxd-tab'));
+  if (mxdTabs.length) {
+    mxdTabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        mxdTabs.forEach(function (t) { t.classList.toggle('is-active', t === tab); });
+      });
+    });
+    var firstTab = mxdTabs[0];
+    firstTab.classList.add('is-active');
+    var mxdHash = window.location.hash;
+    if (mxdHash) {
+      var matched = mxdTabs.querySelector('[href="' + mxdHash + '"]');
+      if (matched) {
+        mxdTabs.forEach(function (t) { t.classList.remove('is-active'); });
+        matched.classList.add('is-active');
+      }
+    }
+  }
+
   // ---------- 配件图库：分类切换 ----------
   var partsTabs = Array.prototype.slice.call(document.querySelectorAll('.ref-parts-tab'));
   var partsPanels = Array.prototype.slice.call(document.querySelectorAll('.ref-parts-panel'));

@@ -16,6 +16,16 @@ categories:
       brandLabel: "品牌："
       brand: "Dingshengda机械"
       quote: "获取报价"
+      tabs:
+        - id: "specs"
+          label: "产品参数"
+        - id: "application"
+          label: "应用"
+        - id: "advantages"
+          label: "优点"
+        - id: "more"
+          label: "更多产品"
+      tabPlaceholder: "内容待添加"
       images:
         - "images/mixers/mixer-main.jpg"
         - "images/mixers/t1.jpg"

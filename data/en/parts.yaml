@@ -16,6 +16,16 @@ categories:
       brandLabel: "Brand:"
       brand: "Dingshengda Machinery"
       quote: "Get a quote"
+      tabs:
+        - id: "specs"
+          label: "Specifications"
+        - id: "application"
+          label: "Applications"
+        - id: "advantages"
+          label: "Advantages"
+        - id: "more"
+          label: "More Products"
+      tabPlaceholder: "Content to be added"
       images:
         - "images/mixers/mixer-main.jpg"
         - "images/mixers/t1.jpg"

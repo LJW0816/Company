@@ -247,9 +247,26 @@ img { max-width: 100%; display: block; }
   text-decoration: none; border-radius: 2px; transition: background .2s;
 }
 .ref-mxd-quote:hover { background: #cf9507; color: #fff; }
+
+/* ---------- Mixer detail: section tabs ---------- */
+.ref-mxd-tabs {
+  display: flex; flex-wrap: wrap; margin: 52px 0 0;
+  border-bottom: 1px solid var(--line);
+}
+.ref-mxd-tab {
+  flex: 1 1 0; min-width: 130px; padding: 16px 12px; text-align: center;
+  font-size: 16px; font-weight: 600; color: var(--muted); text-decoration: none;
+  border-bottom: 3px solid transparent; margin-bottom: -1px; transition: color .2s, border-color .2s;
+}
+.ref-mxd-tab:hover { color: #e9a80c; }
+.ref-mxd-tab.is-active { color: #e9a80c; border-bottom-color: #e9a80c; }
+.ref-mxd-panel { padding: 40px 0 8px; scroll-margin-top: 92px; }
+.ref-mxd-panel h3 { margin: 0 0 16px; font-size: 22px; font-weight: 700; color: var(--ink); }
+.ref-mxd-placeholder { margin: 0; padding: 40px 20px; text-align: center; color: var(--muted); background: #f7f8fa; border: 1px dashed var(--line); border-radius: 4px; }
 @media (max-width: 860px) {
   .ref-mxd-wrap { grid-template-columns: 1fr; gap: 30px; }
   .ref-mxd-title { font-size: 26px; }
+  .ref-mxd-tab { min-width: 50%; font-size: 15px; padding: 13px 8px; }
 }
 
 /* ---------- Parts gallery ---------- */

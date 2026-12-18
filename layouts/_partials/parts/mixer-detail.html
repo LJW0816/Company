@@ -53,6 +53,20 @@
         <a class="ref-mxd-quote" href="{{ if $en }}/en/contact/{{ else }}/contact/{{ end }}">{{ .quote }}</a>
       </div>
     </div>
+
+    {{ with $detail.tabs }}
+    <nav class="ref-mxd-tabs" aria-label="{{ if $en }}Product details{{ else }}产品详情{{ end }}">
+      {{ range . }}
+      <a class="ref-mxd-tab" href="#mxd-{{ .id }}">{{ .label }}</a>
+      {{ end }}
+    </nav>
+    {{ range $detail.tabs }}
+    <section class="ref-mxd-panel" id="mxd-{{ .id }}">
+      <h3>{{ .label }}</h3>
+      <p class="ref-mxd-placeholder">{{ $detail.tabPlaceholder }}</p>
+    </section>
+    {{ end }}
+    {{ end }}
     {{ end }}
   </div>
 </section>
