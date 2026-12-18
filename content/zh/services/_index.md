@@ -1,19 +1,18 @@
 ---
-title: "产品与服务"
-description: "砖机销售、安装服务、售后耗材与生产线解决方案，由一支服务团队覆盖设备全生命周期。"
-eyebrow: "我们做什么"
-lead: "四类能力组成一套完整的服务链。你可以只采购一台设备，也可以把整条产线的配置交给我们。"
-sections:
-  - type: process
-    eyebrow: "服务流程"
-    title: "不管哪一种合作，流程都一样"
-    lead: "阶段边界是改动成本最低的时刻。我们把需求、配置、交付和保障逐项写清楚。"
-    tone: muted
-  - type: faq
-    eyebrow: "常见问题"
-    title: "合作是怎样组织的"
-    group: process
-  - type: cta
+title: "产品中心"
+description: "全自动机械与半自动机械两大系列产品，满足不同产能与场地的制砖需求。"
+eyebrow: "产品中心"
+lead: "按产能与场地，选择全自动整线或半单机型。两大系列均提供配置建议、交付安装与操作培训。"
+layout: "product-hub"
+productCategories:
+  - title: "全自动机械"
+    desc: "自动上板、振动成型到成品码垛，整条产线连续运转，适合大批量、连续化制砖生产。"
+    image: "images/brick-machine.png"
+    url: "/services/automatic-machines/"
+    linkText: "查看详情"
+  - title: "半自动机械"
+    desc: "投资门槛低、操作简单、占地小，适合中小砖厂、试产阶段与场地受限的项目。"
+    image: "images/concrete-mixer.png"
+    url: "/services/semi-automatic-machines/"
+    linkText: "查看详情"
 ---
-
-每一台设备进场前，我们都会问同一个问题：这段工况里，什么情况会让工期停下来？答案往往不只涉及机型，也涉及耗材、操作手和响应时间。这就是为什么我们不把"卖机器"和"修机器"分成两家公司。

@@ -1,0 +1,25 @@
+{{ define "main" }}
+  {{ partial "page-header.html" . }}
+
+  <section class="ref-section ref-hub">
+    <div class="ref-container">
+      <div class="ref-hub-grid">
+        {{ range .Params.productCategories }}
+        <article class="ref-hub-card">
+          <a class="ref-hub-card-img" href="{{ .url }}">
+            {{ $img := resources.Get .image }}
+            <img src="{{ $img.RelPermalink }}" alt="{{ .title }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" decoding="async" />
+          </a>
+          <div class="ref-hub-card-body">
+            <h2><a href="{{ .url }}">{{ .title }}</a></h2>
+            <p>{{ .desc }}</p>
+            <a class="ref-hub-card-more" href="{{ .url }}">{{ .linkText }} →</a>
+          </div>
+        </article>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+
+  {{ partial "cta.html" . }}
+{{ end }}

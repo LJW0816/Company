@@ -1,18 +1,18 @@
 ---
-title: "Products & Services"
-description: "Brick machine sales, installation, maintenance and production line solutions from one service team."
-eyebrow: "What we do"
-lead: "Four capabilities form one service chain. Rent a single machine or hand us the equipment plan for an entire job."
-sections:
-  - type: process
-    eyebrow: "How we work"
-    title: "The same four stages, whichever service you choose"
-    tone: muted
-  - type: faq
-    eyebrow: "Questions"
-    title: "How engagements are organised"
-    group: process
-  - type: cta
+title: "Product Center"
+description: "Two product lines — fully automatic and semi-automatic machines — for different capacities and site conditions."
+eyebrow: "Product Center"
+lead: "Choose a full automatic line or a semi-automatic machine based on your capacity and site. Both lines include configuration advice, delivery, installation and operator training."
+layout: "product-hub"
+productCategories:
+  - title: "Fully Automatic Machines"
+    desc: "From automatic board feeding and vibration forming to finished-block stacking, the whole line runs continuously for large-scale, non-stop brick production."
+    image: "images/brick-machine.png"
+    url: "/en/services/automatic-machines/"
+    linkText: "View details"
+  - title: "Semi-automatic Machines"
+    desc: "Low investment, easy operation and a small footprint — ideal for small and medium brick plants, trial production and sites with limited space."
+    image: "images/concrete-mixer.png"
+    url: "/en/services/semi-automatic-machines/"
+    linkText: "View details"
 ---
-
-Before any machine arrives, we ask the same question: what would stop this job? The answer usually involves more than a model number — it involves consumables, operators and response time. That is why we do not run sales and service as separate businesses.
