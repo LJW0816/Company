@@ -53,16 +53,18 @@
 </section>
 
 <section class="ref-section ref-gallery-full" id="gallery">
+  {{ with $t.gallery.title }}
   <div class="ref-container">
     <div class="ref-section-head">
       {{ with $t.gallery.kicker }}<span class="ref-kicker">{{ . }}</span>{{ end }}
-      <h2>{{ $t.gallery.title }}</h2>
+      <h2>{{ . }}</h2>
       <div class="ref-rule"></div>
       {{ with $t.gallery.lead }}
       <p>{{ . }}</p>
       {{ end }}
     </div>
   </div>
+  {{ end }}
   <section class="ref-why" id="why">
     <div class="ref-container">
       <div class="ref-section-head">
