@@ -262,6 +262,7 @@ img { max-width: 100%; display: block; }
 .ref-mxd-tab.is-active { color: #e9a80c; border-bottom-color: #e9a80c; }
 .ref-mxd-panel { padding: 40px 0 8px; scroll-margin-top: 92px; }
 .ref-mxd-panel h3 { margin: 0 0 16px; font-size: 22px; font-weight: 700; color: var(--ink); }
+.ref-mxd-panel-text { margin: 0 0 20px; font-size: 15px; line-height: 1.9; color: var(--ink); }
 .ref-mxd-placeholder { margin: 0; padding: 40px 20px; text-align: center; color: var(--muted); background: #f7f8fa; border: 1px dashed var(--line); border-radius: 4px; }
 @media (max-width: 860px) {
   .ref-mxd-wrap { grid-template-columns: 1fr; gap: 30px; }

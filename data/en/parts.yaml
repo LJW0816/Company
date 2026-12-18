@@ -19,6 +19,7 @@ categories:
       tabs:
         - id: "specs"
           label: "Specifications"
+          body: "Vertical concrete pan mixers (also known as forced pan mixers or steel pan mixers) are small and medium-sized concrete mixing machines that integrate loading, mixing and unloading. The name comes from the circular opening of the drum (the rim) and the vertical arrangement of the mixing shaft. Compact in structure, easy to move and offering high mixing uniformity, they are suitable for construction sites, precast component factories, small batching plants and rural infrastructure projects. They can mix plastics, dry-hard materials, lightweight aggregate concrete, mortar and other materials."
         - id: "application"
           label: "Applications"
         - id: "advantages"
