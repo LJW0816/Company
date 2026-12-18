@@ -263,11 +263,16 @@ img { max-width: 100%; display: block; }
 .ref-mxd-panel { padding: 40px 0 8px; scroll-margin-top: 92px; }
 .ref-mxd-panel h3 { margin: 0 0 16px; font-size: 22px; font-weight: 700; color: var(--ink); }
 .ref-mxd-panel-text { margin: 0 0 20px; font-size: 15px; line-height: 1.9; color: var(--ink); }
+.ref-mxd-item-list { list-style: none; margin: 0 0 20px; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px 22px; }
+.ref-mxd-item { padding: 4px 0 4px 16px; border-left: 3px solid #e9a80c; }
+.ref-mxd-item-title { display: block; margin-bottom: 6px; font-size: 16px; font-weight: 700; color: var(--ink); }
+.ref-mxd-item-text { display: block; font-size: 14px; line-height: 1.8; color: var(--muted); }
 .ref-mxd-placeholder { margin: 0; padding: 40px 20px; text-align: center; color: var(--muted); background: #f7f8fa; border: 1px dashed var(--line); border-radius: 4px; }
 @media (max-width: 860px) {
   .ref-mxd-wrap { grid-template-columns: 1fr; gap: 30px; }
   .ref-mxd-title { font-size: 26px; }
   .ref-mxd-tab { min-width: 50%; font-size: 15px; padding: 13px 8px; }
+  .ref-mxd-item-list { grid-template-columns: 1fr; }
 }
 
 /* ---------- Parts gallery ---------- */

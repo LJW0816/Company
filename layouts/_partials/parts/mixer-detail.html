@@ -63,7 +63,15 @@
     {{ range $detail.tabs }}
     <section class="ref-mxd-panel" id="mxd-{{ .id }}">
       <h3>{{ .label }}</h3>
+      {{ with .items }}
+      <ul class="ref-mxd-item-list">
+        {{ range . }}
+        <li class="ref-mxd-item"><strong class="ref-mxd-item-title">{{ .title }}</strong><span class="ref-mxd-item-text">{{ .text }}</span></li>
+        {{ end }}
+      </ul>
+      {{ else }}
       {{ with .body }}<p class="ref-mxd-panel-text">{{ . }}</p>{{ end }}
+      {{ end }}
       <p class="ref-mxd-placeholder">{{ $detail.tabPlaceholder }}</p>
     </section>
     {{ end }}
