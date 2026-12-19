@@ -78,6 +78,20 @@
       </ul>
       {{ else }}
       {{ with .body }}<p class="ref-mxd-panel-text">{{ . }}</p>{{ end }}
+      {{ with .specTable }}
+      <div class="ref-mxd-spec-table-wrap">
+        <table class="ref-mxd-spec-table">
+          <thead>
+            <tr>{{ range .headers }}<th>{{ . }}</th>{{ end }}</tr>
+          </thead>
+          <tbody>
+            {{ range .rows }}
+            <tr>{{ range . }}<td>{{ . }}</td>{{ end }}</tr>
+            {{ end }}
+          </tbody>
+        </table>
+      </div>
+      {{ end }}
       {{ end }}
     </section>
     {{ end }}

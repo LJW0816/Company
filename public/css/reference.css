@@ -269,6 +269,12 @@ img { max-width: 100%; display: block; }
 .ref-mxd-item { padding: 4px 0 4px 16px; border-left: 3px solid #e9a80c; }
 .ref-mxd-item-title { display: block; margin-bottom: 6px; font-size: 16px; font-weight: 700; color: var(--ink); }
 .ref-mxd-item-text { display: block; font-size: 14px; line-height: 1.8; color: var(--muted); }
+.ref-mxd-spec-table-wrap { width: 100%; overflow-x: auto; margin: 4px 0 24px; -webkit-overflow-scrolling: touch; }
+.ref-mxd-spec-table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 780px; }
+.ref-mxd-spec-table th, .ref-mxd-spec-table td { border: 1px solid var(--line); padding: 11px 12px; text-align: center; line-height: 1.5; color: var(--ink); }
+.ref-mxd-spec-table th { background: #f7f8fb; font-weight: 700; white-space: nowrap; }
+.ref-mxd-spec-table thead tr th:first-child, .ref-mxd-spec-table tbody tr td:first-child { text-align: left; font-weight: 600; white-space: nowrap; }
+.ref-mxd-spec-table tbody tr:nth-child(even) { background: #fafbfd; }
 @media (max-width: 860px) {
   .ref-mxd-wrap { grid-template-columns: 1fr; gap: 30px; }
   .ref-mxd-title { font-size: 26px; }

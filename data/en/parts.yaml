@@ -20,6 +20,15 @@ categories:
         - id: "specs"
           label: "Specifications"
           body: "Vertical concrete pan mixers (also known as forced pan mixers or steel pan mixers) are small and medium-sized concrete mixing machines that integrate loading, mixing and unloading. The name comes from the circular opening of the drum (the rim) and the vertical arrangement of the mixing shaft. Compact in structure, easy to move and offering high mixing uniformity, they are suitable for construction sites, precast component factories, small batching plants and rural infrastructure projects. They can mix plastics, dry-hard materials, lightweight aggregate concrete, mortar and other materials."
+          specTable:
+            headers: ["Model", "JW350", "JW400", "JW500", "JW700", "JW1000", "JW1200"]
+            rows:
+              - ["Capacity", "500", "600", "750", "900", "1200", "1500"]
+              - ["Discharge per batch", "350", "400", "500", "750", "1000", "1200"]
+              - ["Mixer speed (r/min)", "21", "21", "40", "40", "45", "45"]
+              - ["Motor power", "5.5KW", "7.5KW", "7.5KW", "11KW", "15KW", "18.5KW"]
+              - ["Overall dimensions", "1.25M*1.25M*1.2M", "1.5M*1.5M*1.35M", "1.6M*1.6M*1.4M", "1.8M*1.8M*1.5M", "2M*2M*1.5M", "2.2M*2.2M*1.65M"]
+              - ["Machine weight", "400KG", "600KG", "750KG", "950KG", "1200KG", "1500KG"]
         - id: "application"
           label: "Applications"
           items:
