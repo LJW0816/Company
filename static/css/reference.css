@@ -537,10 +537,10 @@ img { max-width: 100%; display: block; }
 .ref-pallet-panel-2 { left: 30%; top: 14%; height: 72%; }
 .ref-pallet-right {
   position: relative;
-  clip-path: polygon(18% 0, 100% 0, 100% 100%, 0 100%);
+  clip-path: polygon(12% 0, 100% 0, 100% 100%, 0 100%);
   background: #1a7ab8;
   display: flex; align-items: center;
-  padding: 46px 5% 46px 14%;
+  padding: 46px 5% 46px 21%;
 }
 .ref-pallet-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .ref-pallet-content { position: relative; z-index: 1; width: 100%; max-width: 760px; }
