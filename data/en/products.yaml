@@ -27,6 +27,9 @@ categories:
       - slug: "qt4-15s"
         name: "QT4-15S Automatic Cement Hydraulic Brick Making Machine"
         url: "/en/services/automatic-machines/qt4-15s/"
+      - slug: "qt4-25"
+        name: "QT4-25 Fully Automatic Cement Hydraulic Brick Making Machine"
+        url: "/en/services/automatic-machines/qt4-25/"
   - id: semi
     title: "Semi-automatic Machines"
     url: "/en/services/semi-automatic-machines/"
