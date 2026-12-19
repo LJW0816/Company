@@ -1,10 +1,14 @@
-slides:
-  - img: "images/brick-production-line.jpg"
-    kicker: "DINGSHENGDA · BRICK MACHINERY"
-    title: "Every brick starts with a stable line"
-    text: "Production and sales of brick machines, mixers and brick packing machines, with installation and consumables from one team."
-    url: "/en/services/"
-    button: "Learn more"
+showcase:
+  kicker: "DINGSHENGDA MACHINERY"
+  title: "Dingshengda Brick"
+  title2: "Making Machine"
+  text: "Our main products include: fully automatic hydraulic brick making machines, semi-automatic brick making machines, concrete mixers, GMT pallets, as well as complete batching, conveying and stacking production lines and other supporting equipment."
+  cards:
+    - "images/showcase/card-press.webp"
+    - "images/showcase/card-line.webp"
+    - "images/showcase/card-plant.webp"
+  main: "images/showcase/main-machine.webp"
+  bg: "images/showcase/blue-workshop.jpg"
 pallet:
   title: "RESISTANT TO PRESSURE AND IMPACT, WEAR-RESISTANT AND CORROSION-RESISTANT, LONG SERVICE LIFE, AND HIGH STRENGTH."
   button: "View Products"

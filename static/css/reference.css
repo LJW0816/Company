@@ -589,6 +589,122 @@ img { max-width: 100%; display: block; }
   .ref-pallet-circle { flex-basis: 30%; box-shadow: 0 0 0 3px rgba(255,255,255,.18); }
 }
 
+/* ---------- 首页展示 banner（参考版式：蓝色斜切 + 斜卡 + 主机大图） ---------- */
+.ref-showcase {
+  position: relative;
+  height: 560px;
+  overflow: hidden;
+  background: #fdfdfd;
+}
+.ref-showcase::after {
+  content: "";
+  position: absolute; right: -10%; bottom: -62%;
+  width: 72%; height: 128%;
+  border: 2px solid rgba(0,0,0,.045);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.ref-showcase-blue {
+  position: absolute; inset: 0 auto 0 0;
+  width: 70%;
+  clip-path: polygon(0 0, 72% 0, 94% 100%, 0 100%);
+  background: #0a74bc;
+  overflow: hidden;
+  z-index: 1;
+}
+.ref-showcase-bg { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.ref-showcase-copy {
+  position: absolute; z-index: 5;
+  left: 5%; top: 50%; transform: translateY(-50%);
+  width: 40%;
+  color: #fff;
+}
+.ref-showcase-kicker {
+  display: block; font-size: 12px; font-weight: 700;
+  letter-spacing: 2.6px; color: rgba(255,255,255,.78);
+  margin-bottom: 14px;
+}
+.ref-showcase-copy h1 {
+  margin: 0;
+  color: #ffb400;
+  font-size: clamp(28px, 3.5vw, 52px);
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: .5px;
+  text-shadow: 0 2px 12px rgba(0,0,0,.15);
+}
+.ref-showcase-rule {
+  display: block; width: 62px; height: 3px;
+  background: rgba(255,255,255,.85);
+  margin: 22px 0 18px;
+}
+.ref-showcase-copy p {
+  margin: 0 0 26px;
+  font-size: clamp(13px, 1.15vw, 16px);
+  line-height: 1.85;
+  color: #fff;
+  max-width: 92%;
+  text-shadow: 0 1px 6px rgba(0,0,0,.25);
+}
+.ref-showcase-icons { display: flex; gap: 12px; }
+.ref-showcase-icon {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 46px; height: 46px;
+  border: 1px solid rgba(255,255,255,.75);
+  color: #fff;
+  font-size: 11px; font-weight: 700; letter-spacing: 1px;
+}
+.ref-showcase-icon svg { width: 22px; height: 22px; }
+.ref-showcase-cards { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
+.ref-showcase-slot { position: absolute; width: 17%; aspect-ratio: 1.42; }
+.ref-showcase-slot-0 { left: 39%; top: 7%; }
+.ref-showcase-slot-1 { left: 44%; top: 39%; }
+.ref-showcase-slot-2 { left: 49%; top: 68%; }
+.ref-showcase-card-shade,
+.ref-showcase-card {
+  position: absolute; inset: 0;
+  clip-path: polygon(14% 0, 100% 0, 86% 100%, 0 100%);
+}
+.ref-showcase-card-shade { background: #0b9ae0; transform: translate(10px, 12px); }
+.ref-showcase-card {
+  background: #fff;
+  display: flex; align-items: center; justify-content: center;
+}
+.ref-showcase-card img {
+  width: 100%; height: 100%;
+  object-fit: contain;
+  padding: 5%;
+  box-sizing: border-box;
+}
+.ref-showcase-main {
+  position: absolute; z-index: 4;
+  right: 1%; bottom: 0;
+  height: 100%; width: 38%;
+  object-fit: contain; object-position: bottom right;
+}
+
+@media (max-width: 1199px) {
+  .ref-showcase { height: 480px; }
+  .ref-showcase-copy h1 { font-size: clamp(25px, 3.1vw, 40px); }
+  .ref-showcase-card { width: 19%; }
+}
+@media (max-width: 991px) {
+  .ref-showcase { height: 430px; }
+  .ref-showcase-blue { width: 76%; clip-path: polygon(0 0, 78% 0, 96% 100%, 0 100%); }
+  .ref-showcase-copy { left: 5%; width: 46%; }
+  .ref-showcase-copy p { font-size: 12.5px; line-height: 1.7; }
+  .ref-showcase-cards { display: none; }
+  .ref-showcase-main { height: 84%; right: 0; }
+}
+@media (max-width: 575px) {
+  .ref-showcase { height: auto; }
+  .ref-showcase::after { display: none; }
+  .ref-showcase-blue { inset: 0; width: 100%; clip-path: none; }
+  .ref-showcase-copy { position: relative; left: auto; top: auto; transform: none; width: auto; padding: 32px 6% 34px; }
+  .ref-showcase-copy p { font-size: 13px; }
+  .ref-showcase-main { position: relative; right: auto; bottom: auto; display: block; height: auto; width: 72%; margin: 0 auto; }
+}
+
 /* ---------- 交互与无障碍 ---------- */
 a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible {
   outline: 3px solid var(--accent);

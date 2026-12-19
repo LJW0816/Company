@@ -3,33 +3,39 @@
 {{ $p := cond $en "/en" "" }}
 {{ $t := partial "lang-data.html" (dict "name" "home") }}
 
-<section class="ref-hero" aria-label="{{ if $en }}Featured{{ else }}焦点图{{ end }}">
-  <div class="ref-slides">
-    {{ range $i, $s := $t.slides }}
-    {{ $img := resources.Get $s.img }}
-    {{ if gt $i 0 }}{{ $img = $img.Crop (printf "%dx%d bottom" $img.Width (int (mul $img.Height 0.68))) }}{{ end }}
-    <div class="ref-slide{{ if eq $i 0 }} is-active{{ end }}{{ if gt $i 0 }} ref-slide-equipment{{ end }}">
-      <img src="{{ $img.RelPermalink }}" alt="{{ $s.title }}" width="{{ $img.Width }}" height="{{ $img.Height }}" {{ if eq $i 0 }}fetchpriority="high"{{ else }}loading="lazy"{{ end }} />
-      <div class="ref-slide-shade"></div>
-      <div class="ref-container ref-slide-inner">
-        <div class="ref-slide-caption">
-          <span class="ref-slide-kicker">{{ $s.kicker }}</span>
-          <h1>{{ $s.title }}</h1>
-          <p>{{ $s.text }}</p>
-          <a class="ref-btn" href="{{ $s.url }}">{{ $s.button }}</a>
-        </div>
-      </div>
+{{ with $t.showcase }}
+{{ $bg := resources.Get .bg }}
+{{ $main := resources.Get .main }}
+<section class="ref-showcase" aria-label="{{ if $en }}Brick making machines{{ else }}制砖机械{{ end }}">
+  <div class="ref-showcase-blue">
+    <img class="ref-showcase-bg" src="{{ $bg.RelPermalink }}" alt="" fetchpriority="high" decoding="async" />
+  </div>
+
+  <div class="ref-showcase-copy">
+    <span class="ref-showcase-kicker">{{ .kicker }}</span>
+    <h1>{{ .title }}<br />{{ .title2 }}</h1>
+    <span class="ref-showcase-rule"></span>
+    <p>{{ .text }}</p>
+    <div class="ref-showcase-icons" aria-hidden="true">
+      <span class="ref-showcase-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M2 3h9v9H2zM13 3h9v5h-9zM13 10h9v11h-9zM2 14h9v7H2z" /></svg></span>
+      <span class="ref-showcase-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M9 2h6v4l3 4v12H6V10l3-4z" /><path d="M6 14h12" /></svg></span>
+      <span class="ref-showcase-icon ref-showcase-icon-text">ODM</span>
+    </div>
+  </div>
+
+  <div class="ref-showcase-cards">
+    {{ range $i, $c := .cards }}
+    {{ $img := resources.Get $c }}
+    <div class="ref-showcase-slot ref-showcase-slot-{{ $i }}">
+      <i class="ref-showcase-card-shade"></i>
+      <div class="ref-showcase-card"><img src="{{ $img.RelPermalink }}" alt="" decoding="async" /></div>
     </div>
     {{ end }}
   </div>
-  {{ if gt (len $t.slides) 1 }}
-  <div class="ref-slide-indicators">
-    {{ range $i, $s := $t.slides }}<button type="button" data-slide="{{ $i }}" class="{{ if eq $i 0 }}is-active{{ end }}" aria-label="Slide {{ add $i 1 }}"></button>{{ end }}
-  </div>
-  <button class="ref-slide-arrow ref-slide-prev" type="button" aria-label="Previous">‹</button>
-  <button class="ref-slide-arrow ref-slide-next" type="button" aria-label="Next">›</button>
-  {{ end }}
+
+  <img class="ref-showcase-main" src="{{ $main.RelPermalink }}" alt="{{ if $en }}Automatic brick making machine{{ else }}自动水泥液压制砖机{{ end }}" fetchpriority="high" decoding="async" />
 </section>
+{{ end }}
 
 {{ with $t.pallet }}
 {{ $bg := resources.Get .bg }}

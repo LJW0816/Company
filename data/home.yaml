@@ -1,10 +1,14 @@
-slides:
-  - img: "images/brick-production-line.jpg"
-    kicker: "鼎盛达机械 · 制砖机械服务商"
-    title: "让每一块砖，都从稳定的产线上出来"
-    text: "砖机、搅拌机与砖机打包机的生产、销售、安装和配套耗材供应，一支团队负责到底。"
-    url: "/services/"
-    button: "了解详情"
+showcase:
+  kicker: "DINGSHENGDA MACHINERY"
+  title: "鼎盛达制砖机械"
+  title2: "成套设备解决方案"
+  text: "主要产品包括：全自动液压制砖机、半自动制砖机、混凝土搅拌机、GMT 托板，以及配料、输送、码垛等成套生产线与配套设备。"
+  cards:
+    - "images/showcase/card-press.webp"
+    - "images/showcase/card-line.webp"
+    - "images/showcase/card-plant.webp"
+  main: "images/showcase/main-machine.webp"
+  bg: "images/showcase/blue-workshop.jpg"
 pallet:
   title: "耐压强、抗冲击，耐磨耐腐蚀，使用寿命长、强度更高"
   button: "查看产品"
