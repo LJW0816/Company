@@ -4,6 +4,7 @@ lead: "Mixer, GMT pallet and other equipment spare parts"
 categories:
   - id: mixers
     title: "Mixer"
+    bg: "images/parts/mixer-card-bg.jpg"
     types:
       - id: "jw"
         title: "JW Vertical Shaft Concrete Mixer"

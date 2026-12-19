@@ -12,11 +12,14 @@
     </div>
     <div class="ref-pcenter-grid">
       {{ range $i, $c := $parts.categories }}
-      <a class="ref-pcenter-card" href="{{ $base }}{{ $c.id }}/">
-        <span class="ref-pcenter-card__index">{{ printf "%02d" (add $i 1) }}</span>
-        <h3 class="ref-pcenter-card__title">{{ $c.title }}</h3>
-        {{ with $c.intro }}<p class="ref-pcenter-card__intro">{{ . }}</p>{{ end }}
-        <span class="ref-pcenter-card__more">{{ if eq site.Language.Lang "en" }}View parts{{ else }}查看配件{{ end }} →</span>
+      <a class="ref-pcenter-card{{ if $c.bg }} ref-pcenter-card--bg{{ end }}" href="{{ $base }}{{ $c.id }}/">
+        {{ with $c.bg }}{{ $bg := resources.Get . }}{{ if $bg }}<span class="ref-pcenter-card__bg" style="background-image:url('{{ $bg.RelPermalink }}')"></span>{{ end }}{{ end }}
+        <span class="ref-pcenter-card__content">
+          <span class="ref-pcenter-card__index">{{ printf "%02d" (add $i 1) }}</span>
+          <h3 class="ref-pcenter-card__title">{{ $c.title }}</h3>
+          {{ with $c.intro }}<p class="ref-pcenter-card__intro">{{ . }}</p>{{ end }}
+          <span class="ref-pcenter-card__more">{{ if eq site.Language.Lang "en" }}View parts{{ else }}查看配件{{ end }} →</span>
+        </span>
       </a>
       {{ end }}
     </div>

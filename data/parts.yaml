@@ -4,6 +4,7 @@ lead: "提供搅拌机、GMT托板及其他设备配件"
 categories:
   - id: mixers
     title: "搅拌机"
+    bg: "images/parts/mixer-card-bg.jpg"
     types:
       - id: "jw"
         title: "JW立轴混凝土搅拌机"
