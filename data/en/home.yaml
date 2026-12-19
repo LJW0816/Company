@@ -17,6 +17,19 @@ slides:
     text: "Production and sales of brick machines, mixers and brick packing machines, with installation and consumables from one team."
     url: "/en/services/"
     button: "Learn more"
+pallet:
+  title: "RESISTANT TO PRESSURE AND IMPACT, WEAR-RESISTANT AND CORROSION-RESISTANT, LONG SERVICE LIFE, AND HIGH STRENGTH."
+  button: "View Products"
+  url: "/en/services/maintenance-parts/gmt-pallets/"
+  panels:
+    - "images/pallets/panel-dark.jpg"
+    - "images/pallets/panel-bundle.jpg"
+    - "images/pallets/panel-grey.jpg"
+  circles:
+    - "images/pallets/circle-dark.jpg"
+    - "images/pallets/circle-bundle.jpg"
+    - "images/pallets/circle-top.jpg"
+  bg: "images/pallets/pallet-bg.jpg"
 about:
   kicker: "ABOUT US"
   title: "About Dingshengda"

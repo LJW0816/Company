@@ -29,6 +29,35 @@
   <button class="ref-slide-arrow ref-slide-next" type="button" aria-label="Next">›</button>
 </section>
 
+{{ with $t.pallet }}
+{{ $bg := resources.Get .bg }}
+<section class="ref-pallet-banner" aria-label="{{ if $en }}GMT pallets{{ else }}GMT托板{{ end }}">
+  <div class="ref-pallet-left">
+    <div class="ref-pallet-stack">
+      {{ range $i, $p := .panels }}
+      {{ $img := resources.Get $p }}
+      <img class="ref-pallet-panel ref-pallet-panel-{{ $i }}" src="{{ $img.RelPermalink }}" alt="" loading="lazy" decoding="async" />
+      {{ end }}
+    </div>
+  </div>
+  <div class="ref-pallet-right">
+    <img class="ref-pallet-bg" src="{{ $bg.RelPermalink }}" alt="" loading="lazy" decoding="async" />
+    <div class="ref-pallet-content">
+      <h2 class="ref-pallet-title">{{ .title }}</h2>
+      <a class="ref-pallet-btn" href="{{ .url }}">{{ .button }}
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v6l4 2"/></svg>
+      </a>
+      <div class="ref-pallet-circles">
+        {{ range .circles }}
+        {{ $c := resources.Get . }}
+        <span class="ref-pallet-circle"><img src="{{ $c.RelPermalink }}" alt="" loading="lazy" decoding="async" /></span>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}
+
 <section class="ref-section ref-about" id="about">
   <div class="ref-container">
     <div class="ref-section-head">

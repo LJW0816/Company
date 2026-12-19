@@ -17,6 +17,19 @@ slides:
     text: "砖机、搅拌机与砖机打包机的生产、销售、安装和配套耗材供应，一支团队负责到底。"
     url: "/services/"
     button: "了解详情"
+pallet:
+  title: "耐压强、抗冲击，耐磨耐腐蚀，使用寿命长、强度更高"
+  button: "查看产品"
+  url: "/services/maintenance-parts/gmt-pallets/"
+  panels:
+    - "images/pallets/panel-dark.jpg"
+    - "images/pallets/panel-bundle.jpg"
+    - "images/pallets/panel-grey.jpg"
+  circles:
+    - "images/pallets/circle-dark.jpg"
+    - "images/pallets/circle-bundle.jpg"
+    - "images/pallets/circle-top.jpg"
+  bg: "images/pallets/pallet-bg.jpg"
 about:
   kicker: "ABOUT US"
   title: "关于我们"
