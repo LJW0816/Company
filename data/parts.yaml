@@ -136,6 +136,7 @@ categories:
             - "images/mixers/js1000.jpg"
   - id: gmt-pallets
     title: "GMT托板"
+    bg: "images/parts/pallet-card-bg.jpg"
     intro: ""
     products:
       - name: "产品名称"

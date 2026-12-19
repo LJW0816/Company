@@ -136,6 +136,7 @@ categories:
             - "images/mixers/js1000.jpg"
   - id: gmt-pallets
     title: "GMT Pallets"
+    bg: "images/parts/pallet-card-bg.jpg"
     intro: ""
     products:
       - name: "Product name"
