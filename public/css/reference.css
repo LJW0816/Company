@@ -707,10 +707,10 @@ img { max-width: 100%; display: block; }
 }
 .ref-showcase-copy p {
   margin: 0 0 26px;
-  font-size: clamp(13px, 1.15vw, 16px);
-  line-height: 1.85;
+  font-size: clamp(15px, 1.45vw, 20px);
+  line-height: 1.8;
   color: #fff;
-  max-width: 92%;
+  max-width: 94%;
   text-shadow: 0 1px 6px rgba(0,0,0,.25);
 }
 .ref-showcase-icons { display: flex; gap: 12px; }
@@ -759,7 +759,7 @@ img { max-width: 100%; display: block; }
   .ref-showcase { height: 430px; }
   .ref-showcase-blue { width: 76%; clip-path: polygon(0 0, 78% 0, 96% 100%, 0 100%); }
   .ref-showcase-copy { left: 5%; width: 46%; }
-  .ref-showcase-copy p { font-size: 12.5px; line-height: 1.7; }
+  .ref-showcase-copy p { font-size: 14px; line-height: 1.7; }
   .ref-showcase-cards { display: none; }
   .ref-showcase-main { height: 84%; right: 0; }
 }
@@ -768,7 +768,7 @@ img { max-width: 100%; display: block; }
   .ref-showcase::after { display: none; }
   .ref-showcase-blue { inset: 0; width: 100%; clip-path: none; }
   .ref-showcase-copy { position: relative; left: auto; top: auto; transform: none; width: auto; padding: 32px 6% 34px; }
-  .ref-showcase-copy p { font-size: 13px; }
+  .ref-showcase-copy p { font-size: 14px; line-height: 1.75; }
   .ref-showcase-main { position: relative; right: auto; bottom: auto; display: block; height: auto; width: 72%; margin: 0 auto; }
 }
 
