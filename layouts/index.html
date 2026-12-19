@@ -7,12 +7,9 @@
   <div class="ref-slides">
     <div class="ref-slide is-active">
       {{ with $t.line }}
-      {{ $bg := resources.Get .bg }}
       {{ $img := resources.Get .image }}
       <section class="ref-line">
-        <div class="ref-line-blue">
-          <img class="ref-line-bg" src="{{ $bg.RelPermalink }}" alt="" fetchpriority="high" decoding="async" />
-        </div>
+        <div class="ref-line-blue"></div>
         <div class="ref-line-copy">
           <span class="ref-line-kicker">{{ .kicker }}</span>
           <h1>{{ .title }}<br />{{ .title2 }}</h1>
