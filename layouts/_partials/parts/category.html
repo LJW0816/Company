@@ -26,13 +26,14 @@
       <article class="ref-product">
         <div class="ref-product__media">
           {{ if .image }}{{ $img := resources.Get .image }}
-          <img src="{{ $img.RelPermalink }}" alt="{{ .name }}" loading="lazy" decoding="async" />
+          <img src="{{ $img.RelPermalink }}" alt="{{ .name }}" decoding="async" />
           {{ else }}
           <span class="ref-product__placeholder">{{ if eq site.Language.Lang "en" }}Photo to be added{{ else }}图片待添加{{ end }}</span>
           {{ end }}
         </div>
         <div class="ref-product__body">
           <h3 class="ref-product__name">{{ .name }}</h3>
+          {{ with .desc }}<p class="ref-product__desc">{{ . }}</p>{{ end }}
           <dl class="ref-product__meta">
             <div><dt>{{ if eq site.Language.Lang "en" }}Model{{ else }}型号{{ end }}</dt><dd>{{ .model }}</dd></div>
             <div><dt>{{ if eq site.Language.Lang "en" }}Material / spec{{ else }}材质/规格{{ end }}</dt><dd>{{ .spec }}</dd></div>
