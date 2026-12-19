@@ -365,7 +365,7 @@ img { max-width: 100%; display: block; }
 .ref-pcenter-card__bg {
   position: absolute; inset: 0; z-index: 0; pointer-events: none;
   background-repeat: no-repeat; background-position: center right; background-size: auto 118%;
-  opacity: .16;
+  opacity: .38;
 }
 .ref-pcenter-card__content { position: relative; z-index: 1; display: flex; flex-direction: column; flex: 1; }
 .ref-pcenter-card__index { font-size: 30px; font-weight: 700; line-height: 1; color: var(--accent); opacity: .55; }
