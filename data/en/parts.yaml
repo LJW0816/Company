@@ -92,7 +92,10 @@ categories:
                   - ["Discharge height (mm)", "1500", "1500", "1500"]
                   - ["Machine weight (kg)", "3100", "4900", "6500"]
                   - ["Overall dimensions (L×W×H mm)", "4461×1825×2186", "4951×2025×2300", "5600×2200×2400"]
-          images: []
+          images:
+            - "images/mixers/js500.jpg"
+            - "images/mixers/js750.jpg"
+            - "images/mixers/js1000.jpg"
   - id: gmt-pallets
     title: "GMT Pallets"
     intro: ""
