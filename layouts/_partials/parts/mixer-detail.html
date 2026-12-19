@@ -1,4 +1,4 @@
-{{- /* Electric concrete pan mixer product detail (image gallery + specs). */ -}}
+{{- /* Mixer product detail: category switch (JW / JS) + gallery + specs. */ -}}
 {{- $parts := partial "lang-data.html" (dict "name" "parts") -}}
 {{- $cid := .Params.category -}}
 {{- $cat := dict -}}
@@ -17,86 +17,108 @@
       {{ end }}
     </nav>
 
-    {{ $detail := $cat.detail }}
-    {{ with $detail }}
-    <div class="ref-mxd-wrap">
-      <div class="ref-mxd-gallery" data-mixer-gallery>
-        <div class="ref-mxd-stage">
-          {{ range $i, $img := .images }}
-          {{ $res := resources.Get $img }}
-          <img class="ref-mxd-main{{ if eq $i 0 }} is-active{{ end }}" data-mixer-main="{{ $i }}" src="{{ $res.RelPermalink }}" alt="{{ $cat.title }}" {{ if eq $i 0 }}fetchpriority="high"{{ else }}loading="lazy"{{ end }} decoding="async" />
+    <div class="ref-catalog-layout">
+      <aside class="ref-catalog-side">
+        <nav class="ref-cat-nav" aria-label="{{ if $en }}Mixer types{{ else }}搅拌机分类{{ end }}">
+          {{ range $i, $t := $cat.types }}
+          <a class="ref-cat-link{{ if eq $i 0 }} is-active{{ end }}" href="#cat-{{ $t.id }}" data-cat="{{ $t.id }}">{{ $t.title }}</a>
           {{ end }}
-          <button class="ref-mxd-arrow ref-mxd-prev" type="button" data-mixer-prev aria-label="Previous">‹</button>
-          <button class="ref-mxd-arrow ref-mxd-next" type="button" data-mixer-next aria-label="Next">›</button>
-        </div>
-        <div class="ref-mxd-thumbs">
-          {{ range $i, $img := .images }}
-          {{ $res := resources.Get $img }}
-          <button class="ref-mxd-thumb{{ if eq $i 0 }} is-active{{ end }}" type="button" data-mixer-thumb="{{ $i }}" aria-label="Photo {{ add $i 1 }}">
-            <img src="{{ $res.RelPermalink }}" alt="" loading="lazy" decoding="async" />
-          </button>
-          {{ end }}
-        </div>
-      </div>
+        </nav>
+      </aside>
 
-      <div class="ref-mxd-info">
-        <h2 class="ref-mxd-title">{{ .title }}</h2>
-        <div class="ref-mxd-rule"></div>
-        <div class="ref-mxd-features">
-          {{ range .features }}
-          <div class="ref-mxd-feature">
-            <strong>{{ .label }}</strong><span>{{ .text }}</span>
+      <div class="ref-catalog-main">
+        {{ range $i, $t := $cat.types }}
+        {{ $detail := $t.detail }}
+        <div class="ref-cat-panel{{ if eq $i 0 }} is-active{{ end }}" id="cat-{{ $t.id }}" data-panel="{{ $t.id }}">
+          <div class="ref-mxd-wrap">
+            <div class="ref-mxd-gallery" data-mixer-gallery>
+              {{ if $detail.images }}
+              <div class="ref-mxd-stage">
+                {{ range $j, $img := $detail.images }}
+                {{ $res := resources.Get $img }}
+                <img class="ref-mxd-main{{ if eq $j 0 }} is-active{{ end }}" data-mixer-main="{{ $j }}" src="{{ $res.RelPermalink }}" alt="{{ $t.title }}" {{ if eq $j 0 }}fetchpriority="high"{{ else }}loading="lazy"{{ end }} decoding="async" />
+                {{ end }}
+                <button class="ref-mxd-arrow ref-mxd-prev" type="button" data-mixer-prev aria-label="Previous">‹</button>
+                <button class="ref-mxd-arrow ref-mxd-next" type="button" data-mixer-next aria-label="Next">›</button>
+              </div>
+              <div class="ref-mxd-thumbs">
+                {{ range $j, $img := $detail.images }}
+                {{ $res := resources.Get $img }}
+                <button class="ref-mxd-thumb{{ if eq $j 0 }} is-active{{ end }}" type="button" data-mixer-thumb="{{ $j }}" aria-label="Photo {{ add $j 1 }}">
+                  <img src="{{ $res.RelPermalink }}" alt="" loading="lazy" decoding="async" />
+                </button>
+                {{ end }}
+              </div>
+              {{ else }}
+              <div class="ref-mxd-stage">
+                <span class="ref-mxd-ph">{{ if $en }}Photo to be added{{ else }}图片待添加{{ end }}</span>
+              </div>
+              {{ end }}
+            </div>
+
+            <div class="ref-mxd-info">
+              <h2 class="ref-mxd-title">{{ $detail.title }}</h2>
+              <div class="ref-mxd-rule"></div>
+              <div class="ref-mxd-features">
+                {{ range $detail.features }}
+                <div class="ref-mxd-feature">
+                  <strong>{{ .label }}</strong><span>{{ .text }}</span>
+                </div>
+                {{ end }}
+                {{ with $detail.brandLabel }}
+                <div class="ref-mxd-feature ref-mxd-brand">
+                  <strong>{{ . }}</strong><span>{{ $detail.brand }}</span>
+                </div>
+                {{ end }}
+              </div>
+              <a class="ref-mxd-quote" href="{{ if $en }}/en/contact/{{ else }}/contact/{{ end }}">{{ $detail.quote }}</a>
+            </div>
           </div>
+
+          {{ with $detail.tabs }}
+          <nav class="ref-mxd-tabs" aria-label="{{ if $en }}Product details{{ else }}产品详情{{ end }}">
+            {{ range . }}
+            {{ if eq .jump "products" }}
+            <a class="ref-mxd-tab ref-mxd-tab-link" href="{{ $productsURL }}">{{ .label }} →</a>
+            {{ else }}
+            <a class="ref-mxd-tab" href="#mxd-{{ $t.id }}-{{ .id }}">{{ .label }}</a>
+            {{ end }}
+            {{ end }}
+          </nav>
+          {{ range $detail.tabs }}
+          {{ if ne .jump "products" }}
+          <section class="ref-mxd-panel" id="mxd-{{ $t.id }}-{{ .id }}">
+            <h3>{{ .label }}</h3>
+            {{ with .items }}
+            <ul class="ref-mxd-item-list">
+              {{ range . }}
+              <li class="ref-mxd-item"><strong class="ref-mxd-item-title">{{ .title }}</strong><span class="ref-mxd-item-text">{{ .text }}</span></li>
+              {{ end }}
+            </ul>
+            {{ else }}
+            {{ with .body }}<p class="ref-mxd-panel-text">{{ . }}</p>{{ end }}
+            {{ with .specTable }}
+            <div class="ref-mxd-spec-table-wrap">
+              <table class="ref-mxd-spec-table">
+                <thead>
+                  <tr>{{ range .headers }}<th>{{ . }}</th>{{ end }}</tr>
+                </thead>
+                <tbody>
+                  {{ range .rows }}
+                  <tr>{{ range . }}<td>{{ . }}</td>{{ end }}</tr>
+                  {{ end }}
+                </tbody>
+              </table>
+            </div>
+            {{ end }}
+            {{ end }}
+          </section>
           {{ end }}
-          <div class="ref-mxd-feature ref-mxd-brand">
-            <strong>{{ $detail.brandLabel }}</strong><span>{{ $detail.brand }}</span>
-          </div>
+          {{ end }}
+          {{ end }}
         </div>
-        <a class="ref-mxd-quote" href="{{ if $en }}/en/contact/{{ else }}/contact/{{ end }}">{{ .quote }}</a>
+        {{ end }}
       </div>
     </div>
-
-    {{ with $detail.tabs }}
-    <nav class="ref-mxd-tabs" aria-label="{{ if $en }}Product details{{ else }}产品详情{{ end }}">
-      {{ range . }}
-      {{ if eq .jump "products" }}
-      <a class="ref-mxd-tab ref-mxd-tab-link" href="{{ $productsURL }}">{{ .label }} →</a>
-      {{ else }}
-      <a class="ref-mxd-tab" href="#mxd-{{ .id }}">{{ .label }}</a>
-      {{ end }}
-      {{ end }}
-    </nav>
-    {{ range $detail.tabs }}
-    {{ if ne .jump "products" }}
-    <section class="ref-mxd-panel" id="mxd-{{ .id }}">
-      <h3>{{ .label }}</h3>
-      {{ with .items }}
-      <ul class="ref-mxd-item-list">
-        {{ range . }}
-        <li class="ref-mxd-item"><strong class="ref-mxd-item-title">{{ .title }}</strong><span class="ref-mxd-item-text">{{ .text }}</span></li>
-        {{ end }}
-      </ul>
-      {{ else }}
-      {{ with .body }}<p class="ref-mxd-panel-text">{{ . }}</p>{{ end }}
-      {{ with .specTable }}
-      <div class="ref-mxd-spec-table-wrap">
-        <table class="ref-mxd-spec-table">
-          <thead>
-            <tr>{{ range .headers }}<th>{{ . }}</th>{{ end }}</tr>
-          </thead>
-          <tbody>
-            {{ range .rows }}
-            <tr>{{ range . }}<td>{{ . }}</td>{{ end }}</tr>
-            {{ end }}
-          </tbody>
-        </table>
-      </div>
-      {{ end }}
-      {{ end }}
-    </section>
-    {{ end }}
-    {{ end }}
-    {{ end }}
-    {{ end }}
   </div>
 </section>

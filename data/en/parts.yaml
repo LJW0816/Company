@@ -4,67 +4,80 @@ lead: "Mixer, GMT pallet and other equipment spare parts"
 categories:
   - id: mixers
     title: "Mixer"
-    detail:
-      title: "Electric Concrete Pan Mixer"
-      features:
-        - label: "Multi-function block production:"
-          text: "Produces all kinds of building blocks, such as hollow bricks, standard bricks and porous bricks."
-        - label: "Flexible and adaptable:"
-          text: "Ideal for small and medium brick plants, rural housing and urban infrastructure projects."
-        - label: "Low cost, easy installation:"
-          text: "No complex infrastructure required, enabling fast production start-up and stable performance."
-      brandLabel: "Brand:"
-      brand: "Dingshengda Machinery"
-      quote: "Get a quote"
-      tabs:
-        - id: "specs"
-          label: "Specifications"
-          body: "Vertical concrete pan mixers (also known as forced pan mixers or steel pan mixers) are small and medium-sized concrete mixing machines that integrate loading, mixing and unloading. The name comes from the circular opening of the drum (the rim) and the vertical arrangement of the mixing shaft. Compact in structure, easy to move and offering high mixing uniformity, they are suitable for construction sites, precast component factories, small batching plants and rural infrastructure projects. They can mix plastics, dry-hard materials, lightweight aggregate concrete, mortar and other materials."
-          specTable:
-            headers: ["Model", "JW350", "JW400", "JW500", "JW700", "JW1000", "JW1200"]
-            rows:
-              - ["Capacity", "500", "600", "750", "900", "1200", "1500"]
-              - ["Discharge per batch", "350", "400", "500", "750", "1000", "1200"]
-              - ["Mixer speed (r/min)", "21", "21", "40", "40", "45", "45"]
-              - ["Motor power", "5.5KW", "7.5KW", "7.5KW", "11KW", "15KW", "18.5KW"]
-              - ["Overall dimensions", "1.25M*1.25M*1.2M", "1.5M*1.5M*1.35M", "1.6M*1.6M*1.4M", "1.8M*1.8M*1.5M", "2M*2M*1.5M", "2.2M*2.2M*1.65M"]
-              - ["Machine weight", "400KG", "600KG", "750KG", "950KG", "1200KG", "1500KG"]
-        - id: "application"
-          label: "Applications"
-          items:
-            - title: "Small building material plants"
-              text: "Can be paired with a complete block production line for continuous operation, stably mixing dry-hard concrete raw materials with uniform discharge, meeting the demand for continuous batch production and keeping the line running smoothly."
-            - title: "Individual brick plants"
-              text: "A popular supporting device for small and medium brick plants, specially suited to mixing brick-making raw materials. With strong mixing power and uniform blending, it effectively improves the forming quality of green bricks and reduces the waste rate."
-            - title: "On-site brick making at construction sites"
-              text: "Highly mobile, it can be placed directly at the construction site to mix raw materials on the spot and use them immediately, eliminating long-distance material transport and making the schedule more flexible, ideal for on-site block production."
-            - title: "Custom special brick production"
-              text: "Special brick types such as paving bricks, colorful interlocking bricks and irregular landscape bricks demand precise raw material ratios. This mixer blends materials thoroughly to ensure the forming quality of special bricks."
-            - title: "Cement precast component production"
-              text: "Used to produce curbstones, drainage covers, concrete spacers and small precast components. With stable mixing results, it is a commonly used device in cement precast product factories."
-        - id: "advantages"
-          label: "Advantages"
-          items:
-            - title: "Small building material plants: even mixing, stable output"
-              text: "The forced mixing structure with multiple mixing arms blends dry-hard brick-making raw materials thoroughly, resisting caking and keeping an even dry-wet balance. It effectively ensures the forming quality of green bricks and cement precast components, greatly reduces the waste rate, and suits all kinds of block production lines."
-            - title: "Individual brick plants: sturdy, wear-resistant and long-lasting"
-              text: "The frame is thickened and reinforced, while mixing blades and liners are made of wear-resistant materials that resist impact and corrosion. Ideal for long continuous operation in brick plants, it is not prone to damage and offers a longer service life."
-            - title: "On-site brick making: one machine for many uses, wide application"
-              text: "It can be set up directly at the construction site to mix raw materials on the spot and use them immediately, eliminating long-distance material transport. It meets the production needs of standard bricks, paving bricks and various precast components."
-            - title: "Custom special bricks: stable operation, flexible layout"
-              text: "With ample power, it runs with little vibration and low noise. The compact vertical disc structure occupies little space and supplies raw materials steadily, ensuring stable forming of special bricks such as paving bricks and irregular landscape bricks."
-            - title: "Easy maintenance, readily available spare parts"
-              text: "Core components such as the forming cylinder and conveyor motor use mature, well-known brands, with ample spare parts in the market and low procurement costs. The simplified structure makes faults easy to spot and troubleshooting simple and time-saving."
-        - id: "more"
-          label: "More Products"
-          jump: "products"
-      images:
-        - "images/mixers/mixer-main.jpg"
-        - "images/mixers/t1.jpg"
-        - "images/mixers/t2.jpg"
-        - "images/mixers/t3.jpg"
-        - "images/mixers/t4.jpg"
-        - "images/mixers/t5.jpg"
+    types:
+      - id: "jw"
+        title: "JW Vertical Shaft Concrete Mixer"
+        detail:
+          title: "JW Vertical Shaft Concrete Mixer"
+          features:
+            - label: "Multi-function block production:"
+              text: "Produces all kinds of building blocks, such as hollow bricks, standard bricks and porous bricks."
+            - label: "Flexible and adaptable:"
+              text: "Ideal for small and medium brick plants, rural housing and urban infrastructure projects."
+            - label: "Low cost, easy installation:"
+              text: "No complex infrastructure required, enabling fast production start-up and stable performance."
+          brandLabel: "Brand:"
+          brand: "Dingshengda Machinery"
+          quote: "Get a quote"
+          tabs:
+            - id: "specs"
+              label: "Specifications"
+              body: "Vertical concrete pan mixers (also known as forced pan mixers or steel pan mixers) are small and medium-sized concrete mixing machines that integrate loading, mixing and unloading. The name comes from the circular opening of the drum (the rim) and the vertical arrangement of the mixing shaft. Compact in structure, easy to move and offering high mixing uniformity, they are suitable for construction sites, precast component factories, small batching plants and rural infrastructure projects. They can mix plastics, dry-hard materials, lightweight aggregate concrete, mortar and other materials."
+              specTable:
+                headers: ["Model", "JW350", "JW400", "JW500", "JW700", "JW1000", "JW1200"]
+                rows:
+                  - ["Capacity", "500", "600", "750", "900", "1200", "1500"]
+                  - ["Discharge per batch", "350", "400", "500", "750", "1000", "1200"]
+                  - ["Mixer speed (r/min)", "21", "21", "40", "40", "45", "45"]
+                  - ["Motor power", "5.5KW", "7.5KW", "7.5KW", "11KW", "15KW", "18.5KW"]
+                  - ["Overall dimensions", "1.25M*1.25M*1.2M", "1.5M*1.5M*1.35M", "1.6M*1.6M*1.4M", "1.8M*1.8M*1.5M", "2M*2M*1.5M", "2.2M*2.2M*1.65M"]
+                  - ["Machine weight", "400KG", "600KG", "750KG", "950KG", "1200KG", "1500KG"]
+            - id: "application"
+              label: "Applications"
+              items:
+                - title: "Small building material plants"
+                  text: "Can be paired with a complete block production line for continuous operation, stably mixing dry-hard concrete raw materials with uniform discharge, meeting the demand for continuous batch production and keeping the line running smoothly."
+                - title: "Individual brick plants"
+                  text: "A popular supporting device for small and medium brick plants, specially suited to mixing brick-making raw materials. With strong mixing power and uniform blending, it effectively improves the forming quality of green bricks and reduces the waste rate."
+                - title: "On-site brick making at construction sites"
+                  text: "Highly mobile, it can be placed directly at the construction site to mix raw materials on the spot and use them immediately, eliminating long-distance material transport and making the schedule more flexible, ideal for on-site block production."
+                - title: "Custom special brick production"
+                  text: "Special brick types such as paving bricks, colorful interlocking bricks and irregular landscape bricks demand precise raw material ratios. This mixer blends materials thoroughly to ensure the forming quality of special bricks."
+                - title: "Cement precast component production"
+                  text: "Used to produce curbstones, drainage covers, concrete spacers and small precast components. With stable mixing results, it is a commonly used device in cement precast product factories."
+            - id: "advantages"
+              label: "Advantages"
+              items:
+                - title: "Small building material plants: even mixing, stable output"
+                  text: "The forced mixing structure with multiple mixing arms blends dry-hard brick-making raw materials thoroughly, resisting caking and keeping an even dry-wet balance. It effectively ensures the forming quality of green bricks and cement precast components, greatly reduces the waste rate, and suits all kinds of block production lines."
+                - title: "Individual brick plants: sturdy, wear-resistant and long-lasting"
+                  text: "The frame is thickened and reinforced, while mixing blades and liners are made of wear-resistant materials that resist impact and corrosion. Ideal for long continuous operation in brick plants, it is not prone to damage and offers a longer service life."
+                - title: "On-site brick making: one machine for many uses, wide application"
+                  text: "It can be set up directly at the construction site to mix raw materials on the spot and use them immediately, eliminating long-distance material transport. It meets the production needs of standard bricks, paving bricks and various precast components."
+                - title: "Custom special bricks: stable operation, flexible layout"
+                  text: "With ample power, it runs with little vibration and low noise. The compact vertical disc structure occupies little space and supplies raw materials steadily, ensuring stable forming of special bricks such as paving bricks and irregular landscape bricks."
+                - title: "Easy maintenance, readily available spare parts"
+                  text: "Core components such as the forming cylinder and conveyor motor use mature, well-known brands, with ample spare parts in the market and low procurement costs. The simplified structure makes faults easy to spot and troubleshooting simple and time-saving."
+            - id: "more"
+              label: "More Products"
+              jump: "products"
+          images:
+            - "images/mixers/mixer-main.jpg"
+            - "images/mixers/t1.jpg"
+            - "images/mixers/t2.jpg"
+            - "images/mixers/t3.jpg"
+            - "images/mixers/t4.jpg"
+            - "images/mixers/t5.jpg"
+      - id: "js"
+        title: "JS Double-shaft Forced Concrete Mixer"
+        detail:
+          title: "JS Double-shaft Forced Concrete Mixer"
+          features: []
+          brandLabel: "Brand:"
+          brand: "Dingshengda Machinery"
+          quote: "Get a quote"
+          tabs: []
+          images: []
   - id: gmt-pallets
     title: "GMT Pallets"
     intro: ""
