@@ -165,6 +165,7 @@ categories:
         image: ""
   - id: others
     title: "其他设备"
+    bg: "images/parts/others-card-bg.jpg"
     intro: ""
     products:
       - name: "产品名称"

@@ -165,6 +165,7 @@ categories:
         image: ""
   - id: others
     title: "Other Equipment"
+    bg: "images/parts/others-card-bg.jpg"
     intro: ""
     products:
       - name: "Product name"
