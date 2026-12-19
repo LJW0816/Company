@@ -82,6 +82,7 @@
     }
     function start() {
       stop();
+      if (slides.length < 2) return;
       timer = window.setInterval(function () { show(current + 1); }, 6000);
     }
     function stop() {

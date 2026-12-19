@@ -22,11 +22,13 @@
     </div>
     {{ end }}
   </div>
+  {{ if gt (len $t.slides) 1 }}
   <div class="ref-slide-indicators">
     {{ range $i, $s := $t.slides }}<button type="button" data-slide="{{ $i }}" class="{{ if eq $i 0 }}is-active{{ end }}" aria-label="Slide {{ add $i 1 }}"></button>{{ end }}
   </div>
   <button class="ref-slide-arrow ref-slide-prev" type="button" aria-label="Previous">‹</button>
   <button class="ref-slide-arrow ref-slide-next" type="button" aria-label="Next">›</button>
+  {{ end }}
 </section>
 
 {{ with $t.pallet }}
