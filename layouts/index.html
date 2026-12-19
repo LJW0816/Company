@@ -3,10 +3,17 @@
 {{ $p := cond $en "/en" "" }}
 {{ $t := partial "lang-data.html" (dict "name" "home") }}
 
+<div class="ref-home-carousel" aria-label="{{ if $en }}Featured{{ else }}焦点图{{ end }}">
+  <div class="ref-slides">
+    {{ $photo := resources.Get $t.heroPhoto }}
+    <div class="ref-slide is-active ref-carousel-photo">
+      <img src="{{ $photo.RelPermalink }}" alt="{{ if $en }}Complete brick production line{{ else }}成套制砖生产线{{ end }}" fetchpriority="high" decoding="async" />
+    </div>
+
 {{ with $t.showcase }}
 {{ $bg := resources.Get .bg }}
 {{ $main := resources.Get .main }}
-<section class="ref-showcase" aria-label="{{ if $en }}Brick making machines{{ else }}制砖机械{{ end }}">
+<div class="ref-slide ref-showcase" aria-label="{{ if $en }}Brick making machines{{ else }}制砖机械{{ end }}">
   <div class="ref-showcase-blue">
     <img class="ref-showcase-bg" src="{{ $bg.RelPermalink }}" alt="" fetchpriority="high" decoding="async" />
   </div>
@@ -34,22 +41,22 @@
   </div>
 
   <img class="ref-showcase-main" src="{{ $main.RelPermalink }}" alt="{{ if $en }}Automatic brick making machine{{ else }}自动水泥液压制砖机{{ end }}" fetchpriority="high" decoding="async" />
-</section>
+</div>
 {{ end }}
 
 {{ with $t.pallet }}
 {{ $bg := resources.Get .bg }}
-<section class="ref-pallet-banner" aria-label="{{ if $en }}GMT pallets{{ else }}GMT托板{{ end }}">
+<div class="ref-slide ref-pallet-banner" aria-label="{{ if $en }}GMT pallets{{ else }}GMT托板{{ end }}">
   <div class="ref-pallet-left">
     <div class="ref-pallet-stack">
       {{ range $i, $p := .panels }}
       {{ $img := resources.Get $p }}
-      <img class="ref-pallet-panel ref-pallet-panel-{{ $i }}" src="{{ $img.RelPermalink }}" alt="" loading="lazy" decoding="async" />
+      <img class="ref-pallet-panel ref-pallet-panel-{{ $i }}" src="{{ $img.RelPermalink }}" alt="" decoding="async" />
       {{ end }}
     </div>
   </div>
   <div class="ref-pallet-right">
-    <img class="ref-pallet-bg" src="{{ $bg.RelPermalink }}" alt="" loading="lazy" decoding="async" />
+    <img class="ref-pallet-bg" src="{{ $bg.RelPermalink }}" alt="" decoding="async" />
     <div class="ref-pallet-content">
       <h2 class="ref-pallet-title">{{ .title }}</h2>
       <a class="ref-pallet-btn" href="{{ .url }}">{{ .button }}
@@ -58,13 +65,23 @@
       <div class="ref-pallet-circles">
         {{ range .circles }}
         {{ $c := resources.Get . }}
-        <span class="ref-pallet-circle"><img src="{{ $c.RelPermalink }}" alt="" loading="lazy" decoding="async" /></span>
+        <span class="ref-pallet-circle"><img src="{{ $c.RelPermalink }}" alt="" decoding="async" /></span>
         {{ end }}
       </div>
     </div>
   </div>
-</section>
+</div>
 {{ end }}
+
+  </div>
+  <div class="ref-slide-indicators">
+    <button type="button" data-slide="0" class="is-active" aria-label="Slide 1"></button>
+    <button type="button" data-slide="1" aria-label="Slide 2"></button>
+    <button type="button" data-slide="2" aria-label="Slide 3"></button>
+  </div>
+  <button class="ref-slide-arrow ref-slide-prev" type="button" aria-label="Previous">‹</button>
+  <button class="ref-slide-arrow ref-slide-next" type="button" aria-label="Next">›</button>
+</div>
 
 <section class="ref-section ref-about" id="about">
   <div class="ref-container">

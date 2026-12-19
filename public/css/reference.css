@@ -87,7 +87,7 @@ img { max-width: 100%; display: block; }
 .ref-slides, .ref-slide { position: absolute; inset: 0; }
 .ref-slide { opacity: 0; transition: opacity .6s ease; }
 .ref-slide.is-active { opacity: 1; }
-.ref-slide > img { width: 100%; height: 100%; object-fit: cover; }
+.ref-hero .ref-slide > img { width: 100%; height: 100%; object-fit: cover; }
 /* Equipment shots: aspect ratio is close to square, contain keeps the whole machine visible and centered. */
 .ref-slide-equipment { background: #fff; }
 .ref-slide-equipment > img { object-fit: cover; object-position: right center; }
@@ -516,12 +516,21 @@ img { max-width: 100%; display: block; }
   .ref-back-top { right: 14px; bottom: 16px; width: 40px; height: 40px; }
 }
 
+/* ---------- 首页三页轮播 ---------- */
+.ref-home-carousel { position: relative; height: 560px; overflow: hidden; background: #fff; }
+.ref-home-carousel .ref-slide { position: absolute; inset: 0; height: 100%; pointer-events: none; }
+.ref-home-carousel .ref-slide.is-active { pointer-events: auto; }
+.ref-carousel-photo { background: #fff; display: flex; align-items: center; justify-content: center; }
+.ref-carousel-photo img { width: 100%; height: 100%; object-fit: contain; }
+.ref-home-carousel .ref-slide-indicators button { box-shadow: 0 0 0 1px rgba(0,0,0,.22); }
+.ref-home-carousel .ref-slide-arrow { text-shadow: 0 1px 5px rgba(0,0,0,.4); }
+
 /* ---------- 首页 GMT 托板 banner ---------- */
 .ref-pallet-banner {
   position: relative;
   display: grid;
   grid-template-columns: 38% 62%;
-  min-height: 470px;
+  height: 100%;
   overflow: hidden;
   background: #fff;
 }
@@ -592,7 +601,7 @@ img { max-width: 100%; display: block; }
 /* ---------- 首页展示 banner（参考版式：蓝色斜切 + 斜卡 + 主机大图） ---------- */
 .ref-showcase {
   position: relative;
-  height: 560px;
+  height: 100%;
   overflow: hidden;
   background: #fdfdfd;
 }
@@ -684,12 +693,20 @@ img { max-width: 100%; display: block; }
 }
 
 @media (max-width: 1199px) {
-  .ref-showcase { height: 480px; }
+  .ref-home-carousel { height: 480px; }
   .ref-showcase-copy h1 { font-size: clamp(25px, 3.1vw, 40px); }
   .ref-showcase-card { width: 19%; }
 }
 @media (max-width: 991px) {
-  .ref-showcase { height: 430px; }
+  /* 小屏退化为三块纵向堆叠，不做轮播 */
+  .ref-home-carousel { height: auto; overflow: visible; }
+  .ref-home-carousel .ref-slides { position: static; }
+  .ref-home-carousel .ref-slide { position: relative; inset: auto; opacity: 1; pointer-events: auto; }
+  .ref-home-carousel .ref-slide-indicators,
+  .ref-home-carousel .ref-slide-arrow { display: none; }
+  .ref-home-carousel .ref-carousel-photo img { height: auto; }
+  .ref-home-carousel .ref-showcase { height: 430px; }
+  .ref-home-carousel .ref-pallet-banner { height: auto; }
   .ref-showcase-blue { width: 76%; clip-path: polygon(0 0, 78% 0, 96% 100%, 0 100%); }
   .ref-showcase-copy { left: 5%; width: 46%; }
   .ref-showcase-copy p { font-size: 12.5px; line-height: 1.7; }
@@ -697,7 +714,7 @@ img { max-width: 100%; display: block; }
   .ref-showcase-main { height: 84%; right: 0; }
 }
 @media (max-width: 575px) {
-  .ref-showcase { height: auto; }
+  .ref-home-carousel .ref-showcase { height: auto; }
   .ref-showcase::after { display: none; }
   .ref-showcase-blue { inset: 0; width: 100%; clip-path: none; }
   .ref-showcase-copy { position: relative; left: auto; top: auto; transform: none; width: auto; padding: 32px 6% 34px; }
