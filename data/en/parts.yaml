@@ -72,7 +72,15 @@ categories:
         title: "JS Double-shaft Forced Concrete Mixer"
         detail:
           title: "JS Double-shaft Forced Concrete Mixer"
-          features: []
+          features:
+            - label: "Two-in-one, station-ready:"
+              text: "This series works both as a standalone unit and, together with a PLD series batching machine, as a simple concrete batching plant — it can serve as the main mixer of a station."
+            - label: "For construction sites and large / medium plants:"
+              text: "JS series mixers are widely used at construction sites and in large and medium concrete product factories, with a capacity of 25 to 50 cubic meters per hour, often serving as the host machine of a batching plant."
+            - label: "Handles all concrete grades:"
+              text: "The JS series mixing host is mainly used to produce concrete of various grades, from dry-hard to low-plasticity concrete."
+            - label: "Leg height by model:"
+              text: "The leg height is designed in different specifications according to the model, adapting to different sites and layout requirements."
           brandLabel: "Brand:"
           brand: "Dingshengda Machinery"
           quote: "Get a quote"
