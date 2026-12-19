@@ -1,4 +1,14 @@
-heroPhoto: "images/showcase/production-line.webp"
+line:
+  kicker: "DINGSHENGDA MACHINERY"
+  title: "Automatic Brick Production Line"
+  title2: "Complete Turnkey Solution"
+  text: "From batching and mixing to conveying, forming and automatic palletizing, the whole line runs in sync with stable output for medium and large brick plants."
+  tags:
+    - "Auto Batching"
+    - "Precise Forming"
+    - "Auto Palletizing"
+  image: "images/showcase/line-machine.webp"
+  bg: "images/showcase/blue-workshop.jpg"
 showcase:
   kicker: "DINGSHENGDA MACHINERY"
   title: "Dingshengda Brick"

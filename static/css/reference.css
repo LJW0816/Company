@@ -83,27 +83,16 @@ img { max-width: 100%; display: block; }
 .ref-nav-toggle span { display: block; height: 2px; background: var(--ink); margin: 5px 0; }
 
 /* ---------- Hero carousel ---------- */
-.ref-hero { position: relative; height: 560px; overflow: hidden; background: #1c2333; }
-.ref-slides, .ref-slide { position: absolute; inset: 0; }
-.ref-slide { opacity: 0; transition: opacity .6s ease; }
-.ref-slide.is-active { opacity: 1; }
-.ref-hero .ref-slide > img { width: 100%; height: 100%; object-fit: cover; }
-/* Equipment shots: aspect ratio is close to square, contain keeps the whole machine visible and centered. */
-.ref-slide-equipment { background: #fff; }
-.ref-slide-equipment > img { object-fit: cover; object-position: right center; }
-.ref-slide-equipment .ref-slide-shade { background: linear-gradient(90deg, rgba(14,20,38,.66) 0%, rgba(14,20,38,.32) 42%, rgba(14,20,38,.04) 70%); }
-.ref-slide-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14,20,38,.78) 0%, rgba(14,20,38,.45) 48%, rgba(14,20,38,.08) 100%); }
-.ref-slide-inner { position: absolute; inset: 0; display: flex; align-items: center; }
-.ref-slide-caption { max-width: 620px; width: 100%; color: #fff; padding: 40px 0; }
-.ref-slide-kicker { display: inline-block; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #cfd8ff; margin-bottom: 12px; }
-.ref-slide-caption h1 { font-size: 44px; line-height: 1.3; font-weight: 800; margin: 0 0 18px; color: #fff; }
-.ref-slide-caption p { font-size: 18px; line-height: 1.8; color: #e6e6e6; margin: 0 0 28px; }
-.ref-slide-indicators { position: absolute; left: 50%; bottom: 26px; transform: translateX(-50%); display: flex; gap: 9px; z-index: 3; }
-.ref-slide-indicators button { width: 10px; height: 10px; border-radius: 50%; border: 2px solid #fff; background: transparent; padding: 0; cursor: pointer; }
+.ref-hero { position: relative; overflow: hidden; background: #fff; }
+.ref-slides { position: relative; }
+.ref-slide { display: none; }
+.ref-slide.is-active { display: block; }
+.ref-slide-indicators { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; gap: 9px; z-index: 6; }
+.ref-slide-indicators button { width: 11px; height: 11px; border-radius: 50%; border: 2px solid rgba(0,0,0,.35); background: rgba(255,255,255,.6); padding: 0; cursor: pointer; }
 .ref-slide-indicators button.is-active { background: var(--accent); border-color: var(--accent); }
 .ref-slide-arrow {
-  position: absolute; top: 45%; z-index: 3; width: 46px; height: 46px;
-  border: 1px solid rgba(255,255,255,.7); background: rgba(0,0,0,.18); color: #fff;
+  position: absolute; top: 45%; z-index: 6; width: 46px; height: 46px;
+  border: 1px solid rgba(0,0,0,.22); background: rgba(255,255,255,.75); color: #333;
   font-size: 30px; line-height: 1; cursor: pointer;
 }
 .ref-slide-arrow:hover { background: var(--accent); border-color: var(--accent); }
@@ -491,12 +480,6 @@ img { max-width: 100%; display: block; }
   .ref-lang-switch select { padding: 8px 8px; font-size: 14px; }
   .ref-search-btn { font-size: 23px; }
   .ref-nav { max-height: calc(100vh - 66px); }
-  .ref-hero { height: 440px; }
-  .ref-slide-caption { padding: 26px 0; }
-  .ref-slide-caption h1, .ref-slide-caption p { text-shadow: 0 1px 6px rgba(0,0,0,.35); }
-  .ref-slide-kicker { font-size: 11px; letter-spacing: 1.4px; }
-  .ref-slide-caption h1 { font-size: 23px; line-height: 1.4; }
-  .ref-slide-caption p { font-size: 13.5px; line-height: 1.7; }
   .ref-slide-arrow { display: none; }
   .ref-slide-indicators { bottom: 16px; }
   .ref-section { padding: 52px 0; }
@@ -516,21 +499,12 @@ img { max-width: 100%; display: block; }
   .ref-back-top { right: 14px; bottom: 16px; width: 40px; height: 40px; }
 }
 
-/* ---------- 首页三页轮播 ---------- */
-.ref-home-carousel { position: relative; height: 560px; overflow: hidden; background: #fff; }
-.ref-home-carousel .ref-slide { position: absolute; inset: 0; height: 100%; pointer-events: none; }
-.ref-home-carousel .ref-slide.is-active { pointer-events: auto; }
-.ref-carousel-photo { background: #fff; display: flex; align-items: center; justify-content: center; }
-.ref-carousel-photo img { width: 100%; height: 100%; object-fit: contain; }
-.ref-home-carousel .ref-slide-indicators button { box-shadow: 0 0 0 1px rgba(0,0,0,.22); }
-.ref-home-carousel .ref-slide-arrow { text-shadow: 0 1px 5px rgba(0,0,0,.4); }
-
 /* ---------- 首页 GMT 托板 banner ---------- */
 .ref-pallet-banner {
   position: relative;
   display: grid;
   grid-template-columns: 38% 62%;
-  height: 100%;
+  min-height: 470px;
   overflow: hidden;
   background: #fff;
 }
@@ -598,10 +572,87 @@ img { max-width: 100%; display: block; }
   .ref-pallet-circle { flex-basis: 30%; box-shadow: 0 0 0 3px rgba(255,255,255,.18); }
 }
 
+/* ---------- 首页轮播第 1 页：全自动生产线 ---------- */
+.ref-line {
+  position: relative;
+  height: 560px;
+  overflow: hidden;
+  background: #fff;
+}
+.ref-line::after {
+  content: ""; position: absolute; right: -12%; bottom: -68%;
+  width: 70%; height: 130%;
+  border: 2px solid rgba(0,0,0,.045); border-radius: 50%;
+  pointer-events: none;
+}
+.ref-line-blue {
+  position: absolute; inset: 0 auto 0 0; width: 58%;
+  clip-path: polygon(0 0, 66% 0, 92% 100%, 0 100%);
+  background: #0a74bc; overflow: hidden; z-index: 1;
+}
+.ref-line-bg { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.ref-line-copy {
+  position: absolute; z-index: 5;
+  left: 5%; top: 50%; transform: translateY(-50%);
+  width: 34%; color: #fff;
+}
+.ref-line-kicker {
+  display: block; font-size: 12px; font-weight: 700;
+  letter-spacing: 2.6px; color: rgba(255,255,255,.78); margin-bottom: 14px;
+}
+.ref-line-copy h1 {
+  margin: 0; color: #ffb400;
+  font-size: clamp(26px, 3vw, 44px);
+  font-weight: 800; line-height: 1.22; letter-spacing: .5px;
+  text-shadow: 0 2px 12px rgba(0,0,0,.15);
+}
+.ref-line-rule {
+  display: block; width: 62px; height: 3px;
+  background: rgba(255,255,255,.85); margin: 22px 0 18px;
+}
+.ref-line-copy p {
+  margin: 0 0 24px;
+  font-size: clamp(13px, 1.1vw, 16px); line-height: 1.85;
+  color: #fff; max-width: 96%;
+  text-shadow: 0 1px 6px rgba(0,0,0,.25);
+}
+.ref-line-tags { display: flex; flex-wrap: wrap; gap: 9px; }
+.ref-line-tags span {
+  display: inline-block; padding: 7px 13px;
+  font-size: 12px; font-weight: 700; letter-spacing: .5px;
+  color: #fff; border: 1px solid rgba(255,255,255,.75); border-radius: 2px;
+}
+.ref-line-stage {
+  position: absolute; z-index: 4;
+  right: 1%; top: 47%; transform: translateY(-50%);
+  width: 62%;
+}
+.ref-line-machine { display: block; width: 100%; height: auto; }
+
+@media (max-width: 1199px) {
+  .ref-line { height: 480px; }
+  .ref-line-copy h1 { font-size: clamp(24px, 2.9vw, 36px); }
+  .ref-line-stage { width: 60%; }
+}
+@media (max-width: 991px) {
+  .ref-line { height: 520px; }
+  .ref-line-blue { width: 76%; clip-path: polygon(0 0, 78% 0, 96% 100%, 0 100%); }
+  .ref-line-copy { width: 44%; }
+  .ref-line-copy p { font-size: 12.5px; line-height: 1.7; }
+  .ref-line-stage { right: 1%; top: 62%; width: 82%; }
+}
+@media (max-width: 575px) {
+  .ref-line { height: auto; }
+  .ref-line::after { display: none; }
+  .ref-line-blue { inset: 0; width: 100%; clip-path: none; }
+  .ref-line-copy { position: relative; left: auto; top: auto; transform: none; width: auto; padding: 32px 6% 20px; }
+  .ref-line-stage { position: relative; right: auto; top: auto; transform: none; width: 90%; margin: 0 auto 30px; }
+}
+
 /* ---------- 首页展示 banner（参考版式：蓝色斜切 + 斜卡 + 主机大图） ---------- */
 .ref-showcase {
   position: relative;
-  height: 100%;
+  height: 560px;
   overflow: hidden;
   background: #fdfdfd;
 }
@@ -693,20 +744,12 @@ img { max-width: 100%; display: block; }
 }
 
 @media (max-width: 1199px) {
-  .ref-home-carousel { height: 480px; }
+  .ref-showcase { height: 480px; }
   .ref-showcase-copy h1 { font-size: clamp(25px, 3.1vw, 40px); }
   .ref-showcase-card { width: 19%; }
 }
 @media (max-width: 991px) {
-  /* 小屏退化为三块纵向堆叠，不做轮播 */
-  .ref-home-carousel { height: auto; overflow: visible; }
-  .ref-home-carousel .ref-slides { position: static; }
-  .ref-home-carousel .ref-slide { position: relative; inset: auto; opacity: 1; pointer-events: auto; }
-  .ref-home-carousel .ref-slide-indicators,
-  .ref-home-carousel .ref-slide-arrow { display: none; }
-  .ref-home-carousel .ref-carousel-photo img { height: auto; }
-  .ref-home-carousel .ref-showcase { height: 430px; }
-  .ref-home-carousel .ref-pallet-banner { height: auto; }
+  .ref-showcase { height: 430px; }
   .ref-showcase-blue { width: 76%; clip-path: polygon(0 0, 78% 0, 96% 100%, 0 100%); }
   .ref-showcase-copy { left: 5%; width: 46%; }
   .ref-showcase-copy p { font-size: 12.5px; line-height: 1.7; }
@@ -714,13 +757,19 @@ img { max-width: 100%; display: block; }
   .ref-showcase-main { height: 84%; right: 0; }
 }
 @media (max-width: 575px) {
-  .ref-home-carousel .ref-showcase { height: auto; }
+  .ref-showcase { height: auto; }
   .ref-showcase::after { display: none; }
   .ref-showcase-blue { inset: 0; width: 100%; clip-path: none; }
   .ref-showcase-copy { position: relative; left: auto; top: auto; transform: none; width: auto; padding: 32px 6% 34px; }
   .ref-showcase-copy p { font-size: 13px; }
   .ref-showcase-main { position: relative; right: auto; bottom: auto; display: block; height: auto; width: 72%; margin: 0 auto; }
 }
+
+/* 轮播三页高度对齐，切换时不跳动 */
+.ref-slide .ref-pallet-banner { min-height: 560px; }
+@media (max-width: 1199px) { .ref-slide .ref-pallet-banner { min-height: 480px; } }
+@media (max-width: 991px) { .ref-slide .ref-pallet-banner { min-height: 520px; } }
+@media (max-width: 575px) { .ref-slide .ref-pallet-banner { min-height: 0; } }
 
 /* ---------- 交互与无障碍 ---------- */
 a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible {

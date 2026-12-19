@@ -69,7 +69,7 @@
   // ---------- 首页轮播 ----------
   var slides = Array.prototype.slice.call(document.querySelectorAll('.ref-slide'));
   var dots = Array.prototype.slice.call(document.querySelectorAll('.ref-slide-indicators button'));
-  var hero = document.querySelector('.ref-hero, .ref-home-carousel');
+  var hero = document.querySelector('.ref-hero');
 
   if (slides.length) {
     var current = 0;

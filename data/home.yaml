@@ -1,4 +1,14 @@
-heroPhoto: "images/showcase/production-line.webp"
+line:
+  kicker: "DINGSHENGDA MACHINERY"
+  title: "全自动制砖生产线"
+  title2: "一站式交钥匙方案"
+  text: "从原料配料、搅拌、输送到成型与自动码垛，整线协同运行，产能稳定，适配大中型砖厂。"
+  tags:
+    - "自动配料"
+    - "精准成型"
+    - "自动码垛"
+  image: "images/showcase/line-machine.webp"
+  bg: "images/showcase/blue-workshop.jpg"
 showcase:
   kicker: "DINGSHENGDA MACHINERY"
   title: "鼎盛达制砖机械"
