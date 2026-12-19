@@ -302,6 +302,44 @@ img { max-width: 100%; display: block; }
   .ref-hub-card-body h2 { font-size: 21px; }
 }
 
+/* ---------- Product catalog: category nav + device grid ---------- */
+.ref-catalog-lead { max-width: 960px; margin: 0 auto 36px; }
+.ref-catalog-lead p { margin: 0; font-size: 16px; line-height: 1.9; color: var(--muted); }
+.ref-catalog-layout { display: grid; grid-template-columns: 220px 1fr; gap: 40px; align-items: start; }
+.ref-cat-nav { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
+.ref-cat-link { display: block; padding: 18px 22px; font-size: 16px; font-weight: 600; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); transition: background .2s, color .2s; }
+.ref-cat-link:last-child { border-bottom: 0; }
+.ref-cat-link:hover { background: #faf6ea; color: #b07d05; }
+.ref-cat-link.is-active { color: #e9a80c; background: #fffdf6; border-left: 3px solid #e9a80c; padding-left: 19px; }
+.ref-cat-panel { display: none; }
+.ref-cat-panel.is-active { display: block; }
+.ref-device-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 22px; }
+.ref-device-card { display: block; text-decoration: none; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; transition: transform .25s, box-shadow .25s; }
+.ref-device-card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(0,0,0,.12); }
+.ref-device-media { display: block; width: 100%; aspect-ratio: 4 / 3; background: #f2f4f7; overflow: hidden; }
+.ref-device-ph { display: flex; width: 100%; height: 100%; align-items: center; justify-content: center; color: #9aa2ad; font-size: 14px; }
+.ref-device-name { display: block; padding: 16px 14px 18px; text-align: center; font-size: 15px; font-weight: 600; line-height: 1.5; }
+.ref-device-card:hover .ref-device-name { color: #e9a80c; }
+
+/* ---------- Machine detail page ---------- */
+.ref-mdetail-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: start; margin-top: 30px; }
+.ref-mdetail-media { width: 100%; aspect-ratio: 4 / 3; background: #f2f4f7; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
+.ref-mdetail-ph { display: flex; width: 100%; height: 100%; align-items: center; justify-content: center; color: #9aa2ad; font-size: 16px; }
+.ref-mdetail-title { margin: 0 0 18px; font-size: 30px; font-weight: 800; line-height: 1.3; color: #e9a80c; }
+.ref-mdetail-model { margin: 0 0 16px; font-size: 15px; color: var(--ink); }
+.ref-mdetail-empty { margin: 0 0 28px; font-size: 15px; line-height: 1.9; color: var(--muted); }
+@media (max-width: 900px) {
+  .ref-catalog-layout { grid-template-columns: 1fr; gap: 24px; }
+  .ref-cat-nav { flex-direction: row; flex-wrap: wrap; }
+  .ref-cat-link { flex: 1 1 45%; border-bottom: 0; border-right: 1px solid var(--line); }
+  .ref-cat-link.is-active { padding-left: 22px; border-left: 0; border-bottom: 3px solid #e9a80c; }
+  .ref-device-grid { grid-template-columns: repeat(2, 1fr); }
+  .ref-mdetail-wrap { grid-template-columns: 1fr; gap: 28px; }
+}
+@media (max-width: 560px) {
+  .ref-device-grid { grid-template-columns: 1fr; }
+}
+
 /* ---------- Parts gallery ---------- */
 .ref-parts-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 0 0 30px; }
 .ref-parts-tab {

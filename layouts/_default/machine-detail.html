@@ -1,0 +1,34 @@
+{{ define "main" }}
+  {{ $en := eq site.Language.Lang "en" }}
+  {{ $products := partial "lang-data.html" (dict "name" "products") }}
+  {{ $catID := .Params.category }}
+  {{ $cat := dict }}
+  {{ range $products.categories }}{{ if eq .id $catID }}{{ $cat = . }}{{ end }}{{ end }}
+  {{ $base := "/services/" }}{{ if $en }}{{ $base = "/en/services/" }}{{ end }}
+
+  <section class="ref-section ref-mdetail">
+    <div class="ref-container">
+      <nav class="ref-pcat-nav" aria-label="{{ if $en }}Machine categories{{ else }}设备分类{{ end }}">
+        <a href="{{ $base }}">{{ if $en }}All products{{ else }}所有产品{{ end }}</a>
+        {{ range $products.categories }}
+        <a href="{{ $base }}#cat-{{ .id }}"{{ if eq .id $catID }} class="is-active"{{ end }}>{{ .title }}</a>
+        {{ end }}
+      </nav>
+
+      <div class="ref-mdetail-wrap">
+        <div class="ref-mdetail-media">
+          <span class="ref-mdetail-ph">{{ if $en }}Photo to be added{{ else }}图片待添加{{ end }}</span>
+        </div>
+        <div class="ref-mdetail-info">
+          <h1 class="ref-mdetail-title">{{ .Title }}</h1>
+          <div class="ref-rule"></div>
+          {{ with .Params.model }}<p class="ref-mdetail-model"><strong>{{ if $en }}Model{{ else }}型号{{ end }}：</strong>{{ . }}</p>{{ end }}
+          <p class="ref-mdetail-empty">{{ if $en }}Product details to be added{{ else }}设备详细内容待添加{{ end }}</p>
+          <a class="ref-mxd-quote" href="{{ if $en }}/en/contact/{{ else }}/contact/{{ end }}">{{ if $en }}Get a quote{{ else }}获取报价{{ end }}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {{ partial "cta.html" . }}
+{{ end }}

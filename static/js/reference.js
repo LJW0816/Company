@@ -192,6 +192,24 @@
     }
   }
 
+  // ---------- 产品目录：左右分类切换 ----------
+  var catLinks = Array.prototype.slice.call(document.querySelectorAll('.ref-cat-link'));
+  var catPanels = Array.prototype.slice.call(document.querySelectorAll('.ref-cat-panel'));
+  function activateCat(id) {
+    catLinks.forEach(function (l) { l.classList.toggle('is-active', l.getAttribute('data-cat') === id); });
+    catPanels.forEach(function (p) { p.classList.toggle('is-active', p.getAttribute('data-panel') === id); });
+  }
+  catLinks.forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      activateCat(link.getAttribute('data-cat'));
+    });
+  });
+  if (catLinks.length) {
+    var catHash = window.location.hash.replace('#cat-', '');
+    if (catHash && catPanels.some(function (p) { return p.getAttribute('data-panel') === catHash; })) activateCat(catHash);
+  }
+
   // ---------- 配件图库：分类切换 ----------
   var partsTabs = Array.prototype.slice.call(document.querySelectorAll('.ref-parts-tab'));
   var partsPanels = Array.prototype.slice.call(document.querySelectorAll('.ref-parts-panel'));
