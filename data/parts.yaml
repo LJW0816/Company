@@ -1,8 +1,9 @@
 kicker: "PARTS CENTER"
 title: "配件中心"
-lead: "提供搅拌机、GMT托板及其他设备配件"
+lead: "提供GMT托板配件"
 categories:
   - id: mixers
+    hidden: true
     title: "搅拌机配件"
     detail:
       title: "电动混凝土平口搅拌机"
@@ -94,6 +95,7 @@ categories:
         spec: "材质/规格"
         image: ""
   - id: others
+    hidden: true
     title: "其他设备配件"
     intro: ""
     products:

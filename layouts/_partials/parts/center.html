@@ -11,9 +11,12 @@
       <p>{{ $parts.lead }}</p>
     </div>
     <div class="ref-pcenter-grid">
-      {{ range $i, $c := $parts.categories }}
+      {{ $n := 0 }}
+      {{ range $c := $parts.categories }}
+      {{- if $c.hidden }}{{ continue }}{{ end }}
+      {{- $n = add $n 1 }}
       <a class="ref-pcenter-card" href="{{ $base }}{{ $c.id }}/">
-        <span class="ref-pcenter-card__index">{{ printf "%02d" (add $i 1) }}</span>
+        <span class="ref-pcenter-card__index">{{ printf "%02d" $n }}</span>
         <h3 class="ref-pcenter-card__title">{{ $c.title }}</h3>
         {{ with $c.intro }}<p class="ref-pcenter-card__intro">{{ . }}</p>{{ end }}
         <span class="ref-pcenter-card__more">{{ if eq site.Language.Lang "en" }}View parts{{ else }}查看配件{{ end }} →</span>
