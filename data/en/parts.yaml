@@ -100,6 +100,35 @@ categories:
                   - ["Discharge height (mm)", "1500", "1500", "1500"]
                   - ["Machine weight (kg)", "3100", "4900", "6500"]
                   - ["Overall dimensions (L×W×H mm)", "4461×1825×2186", "4951×2025×2300", "5600×2200×2400"]
+            - id: "application"
+              label: "Applications"
+              items:
+                - title: "Small and medium batching plants"
+                  text: "Serves as the host mixer of a batching plant, working with a PLD series batching machine and feeding system to supply concrete continuously and stably for batch production."
+                - title: "Precast component factories"
+                  text: "Used to produce precast concrete components such as curbstones, utility trenches and small beams and slabs, with uniform mixing and consistent discharge that ensures molding quality."
+                - title: "Construction sites"
+                  text: "Suitable for concrete mixing at all kinds of building construction sites, with ample capacity to keep up with continuous pouring of main structures."
+                - title: "Municipal and road works"
+                  text: "Supplies concrete for roads, bridges and culverts, with stable mixing quality and support for the various concrete grades required by these projects."
+                - title: "Commercial concrete supply"
+                  text: "Works as the host mixer of a small commercial concrete station, with fast discharge and high efficiency, continuously supplying concrete of various grades to nearby areas."
+            - id: "advantages"
+              label: "Advantages"
+              items:
+                - title: "Double-shaft forced mixing, uniform and efficient"
+                  text: "Two mixing shafts rotate in opposite directions, with blades forcibly turning and shearing the materials, so both dry-hard and plastic concrete are mixed quickly and evenly with high efficiency."
+                - title: "Ample capacity, fast discharge"
+                  text: "Capacity covers 25 to 50 cubic meters per hour, with rapid discharge and little residue, supporting continuous operation for batching plants and large construction demand."
+                - title: "Wear-resistant, durable, stable operation"
+                  text: "Mixing blades and liners are made of wear-resistant materials, impact- and corrosion-resistant, suitable for long continuous operation; the whole machine runs with low vibration and noise."
+                - title: "Two-in-one, flexible configuration"
+                  text: "Works standalone or as part of a batching plant with batching machine and feeding system; leg height is designed differently by model to adapt to different site layouts."
+                - title: "Easy maintenance, accessible parts"
+                  text: "Mature structure with faults that are easy to spot and troubleshoot; parts are readily available on the market at low cost, making daily maintenance quick and easy."
+            - id: "more"
+              label: "More Products"
+              jump: "products"
           images:
             - "images/mixers/js500.jpg"
             - "images/mixers/js750.jpg"
