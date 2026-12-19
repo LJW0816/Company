@@ -1,7 +1,0 @@
----
-title: "QT6-15 半自动制砖机"
-layout: "machine-detail"
-category: "automatic"
-model: "QT6-15"
-weight: 10
----
