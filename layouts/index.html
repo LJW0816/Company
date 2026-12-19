@@ -65,6 +65,7 @@
 {{ $bg := resources.Get .bg }}
 <section class="ref-pallet-banner" aria-label="{{ if $en }}GMT pallets{{ else }}GMT托板{{ end }}">
   <div class="ref-pallet-left">
+    <span class="ref-pallet-deco" aria-hidden="true"></span>
     <div class="ref-pallet-stack">
       {{ range $i, $p := .panels }}
       {{ $img := resources.Get $p }}
