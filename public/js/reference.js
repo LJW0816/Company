@@ -205,10 +205,13 @@
       activateCat(link.getAttribute('data-cat'));
     });
   });
-  if (catLinks.length) {
-    var catHash = window.location.hash.replace('#cat-', '');
-    if (catHash && catPanels.some(function (p) { return p.getAttribute('data-panel') === catHash; })) activateCat(catHash);
+  function syncCatFromHash() {
+    var hash = window.location.hash.replace('#cat-', '');
+    if (hash && catPanels.some(function (p) { return p.getAttribute('data-panel') === hash; })) activateCat(hash);
   }
+  if (catLinks.length) syncCatFromHash();
+  // 导航下拉带 #cat-xxx 进来时，若已在当前页则靠 hashchange 切换分类
+  window.addEventListener('hashchange', syncCatFromHash);
 
   // ---------- 配件图库：分类切换 ----------
   var partsTabs = Array.prototype.slice.call(document.querySelectorAll('.ref-parts-tab'));
