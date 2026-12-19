@@ -11,7 +11,7 @@ sections:
     image: images/about-factory.jpg
     imageAlt: "A brick making machine in the Dingshengda workshop"
     body: |
-      We are a professional manufacturer focused on the R&D and production of concrete block and cement brick making machinery. With years of manufacturing experience, our factory has built a solid reputation in the global brick-making industry through stable machine quality and trustworthy after-sales service.
+      Shandong Brick Making Machinery Co., Ltd. (DSD Machinery) is located in Linyi, near Qingdao Port in China, with convenient export access. We are a professional manufacturer focused on the R&D and production of concrete block and cement brick making machinery. With more than 20 years of manufacturing experience, our factory has built a solid reputation in the global brick-making industry through stable machine quality and trustworthy after-sales service.
 
       Our machines have been exported to Africa, the Middle East, Southeast Asia and Latin America. Many customers have visited our workshop to inspect the equipment, and our brick machines have helped many of them build profitable local brick plants.
     points:
