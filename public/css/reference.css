@@ -325,7 +325,7 @@ img { max-width: 100%; display: block; }
 .ref-pcat__item img { height: 240px; object-fit: contain; background: #f4f5f6; }
 
 /* ---------- Parts center: category entries ---------- */
-.ref-pcenter-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 370px)); gap: 22px; margin-top: 8px; }
+.ref-pcenter-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 8px; }
 .ref-pcenter-card {
   display: flex; flex-direction: column; min-height: 220px; padding: 30px 26px;
   background: #fff; border: 1px solid var(--line); border-radius: 3px;

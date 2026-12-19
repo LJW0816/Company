@@ -13,7 +13,6 @@
     <nav class="ref-pcat-nav" aria-label="{{ if $en }}Parts categories{{ else }}配件分类{{ end }}">
       <a href="{{ $base }}">{{ if $en }}All parts{{ else }}配件中心{{ end }}</a>
       {{ range $parts.categories }}
-      {{- if and .hidden (ne .id $cid) }}{{ continue }}{{ end }}
       <a href="{{ $base }}{{ .id }}/"{{ if eq .id $cid }} class="is-active"{{ end }}>{{ .title }}</a>
       {{ end }}
     </nav>

@@ -1,10 +1,9 @@
 kicker: "PARTS CENTER"
 title: "Parts Center"
-lead: "GMT pallet spare parts"
+lead: "Mixer, GMT pallet and other equipment spare parts"
 categories:
   - id: mixers
-    hidden: true
-    title: "Mixer Parts"
+    title: "Mixer"
     detail:
       title: "Electric Concrete Pan Mixer"
       features:
@@ -95,8 +94,7 @@ categories:
         spec: "Material / specification"
         image: ""
   - id: others
-    hidden: true
-    title: "Other Equipment Parts"
+    title: "Other Equipment"
     intro: ""
     products:
       - name: "Product name"
