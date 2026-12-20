@@ -1,6 +1,6 @@
 ---
 title: "GMT托板"
-layout: "parts-category"
+layout: "parts-mixer-detail"
 category: "gmt-pallets"
 eyebrow: "配件中心"
 ---

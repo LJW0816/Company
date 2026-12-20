@@ -137,32 +137,63 @@ categories:
   - id: gmt-pallets
     title: "GMT Pallets"
     bg: "images/parts/pallet-card-bg.jpg"
-    intro: ""
-    products:
-      - name: "Product name"
-        model: "Model"
-        spec: "Material / specification"
-        image: ""
-      - name: "Product name"
-        model: "Model"
-        spec: "Material / specification"
-        image: ""
-      - name: "Product name"
-        model: "Model"
-        spec: "Material / specification"
-        image: ""
-      - name: "Product name"
-        model: "Model"
-        spec: "Material / specification"
-        image: ""
-      - name: "Product name"
-        model: "Model"
-        spec: "Material / specification"
-        image: ""
-      - name: "Product name"
-        model: "Model"
-        spec: "Material / specification"
-        image: ""
+    types:
+      - id: "gmt-white"
+        title: "White Fiberglass Pallet"
+        detail:
+          title: "White Fiberglass Pallet"
+          features:
+            - label: "High strength & clean look:"
+              text: "Made of GMT glass-fiber composite material, with strong load capacity and a clean, bright white surface."
+            - label: "Easy inspection & stable performance:"
+              text: "The white color allows quick quality checks and offers excellent wear and weather resistance."
+            - label: "Wide use & ideal replacement:"
+              text: "Suitable for stationary and mobile brick machines and steam curing; replaces wood, bamboo and plastic pallets."
+            - label: "Spu:"
+              text: "GMT"
+          brandLabel: "Brand:"
+          brand: "Dingshengda Machinery"
+          quote: "Get a quote"
+          tabs:
+            - id: "specs"
+              label: "Specifications"
+              body: "The white fiberglass brick pallet is a handling platform designed for brick making. Its core is GMT glass-fiber-reinforced thermoplastic composite (long glass-fiber-reinforced polypropylene), formed under high temperature and pressure. It is bright white throughout, with high strength, weather resistance, wear resistance and easy quality inspection. It is especially suited to bricks requiring a better surface finish, and is a high-quality replacement for wood, bamboo and ordinary plastic pallets. It works with stationary and mobile brick machines throughout the steam curing process."
+              specTable:
+                headers: ["Performance", "Strength", "Quality", "Comparison"]
+                rows:
+                  - ["Rigidity", "Elastic modulus 3.7 GPa", "No deformation", "More rigid than solid wood pallets of the same thickness"]
+                  - ["High load capacity", "Max load 2.0 tons, flexural strength 51.0 MPa", "Withstands high pressure and heavy loads without cracking", "Higher capacity than PVC and solid wood pallets of the same thickness"]
+                  - ["Wear resistance", "Rockwell hardness 70", "Long service life", "Better than plywood and bamboo-wood pallets"]
+                  - ["Impact resistance", "Withstands 20 kJ/m² impact", "Vibration-resistant, drop-resistant, no cracking", "Better than plywood and solid wood pallets"]
+            - id: "application"
+              label: "Applications"
+              items:
+                - title: "Large, medium & small brick plants"
+                  text: "Ideal for decentralized brick-making projects, working continuously with all types of brick machine lines."
+                - title: "Large building-material factories"
+                  text: "Suited to batch production of bricks, with stable carrying capacity and high handling efficiency."
+                - title: "Steam curing lines"
+                  text: "Withstands high temperature and humidity, fits steam curing, and resists deformation and aging."
+                - title: "High-altitude / high-temperature areas"
+                  text: "Strong weather resistance; dimensions and performance stay stable from -40℃ to 80℃."
+            - id: "advantages"
+              label: "Advantages"
+              items:
+                - title: "Better material performance"
+                  text: "Reinforced with high-quality alkali-free glass fiber and combined with an aging-resistant, high-strength resin system, formed under high temperature and pressure. Evenly distributed, high fiber content gives far higher bending and compressive strength than wood and ordinary plastic pallets, even exceeding some black fiberglass pallets. It resists cracking, peeling and deformation under the high-pressure impact and frequent handling of brick forming, lasting up to 10 times longer than ordinary wood pallets and greatly reducing replacement costs and downtime."
+                - title: "Strong weather & wear resistance"
+                  text: "The board has excellent chemical stability and withstands long-term erosion from cement slurry, acid and alkali solutions and humid environments. Used outdoors or in hot, humid workshops, it will not rot, mold or rust. It also resists both high and low temperatures, keeping its dimensions and performance stable from -40℃ to 80℃."
+                - title: "Excellent surface performance"
+                  text: "The support board is smooth and flat with good demoulding performance, so bricks do not stick after forming. This effectively avoids chipped corners and edges, improving the qualified rate of finished bricks. The white surface reflects more light than dark pallets, letting workers observe brick forming more easily and spot production defects in time."
+                - title: "Eco-friendly and recyclable"
+                  text: "The production process is pollution-free, with no odor or harmful gas emissions during use, meeting environmental production requirements. Scrapped pallets can be recycled and reprocessed (crushed as filler for other glass-fiber products) without causing solid-waste pollution, in line with green manufacturing."
+                - title: "Flexible and customizable"
+                  text: "Sizes can be customized to the brick machine and brick specifications (e.g. length 200-1300 mm, width 50-500 mm, thickness 20-50 mm). Standard bricks, hollow bricks, paving bricks and irregular shapes can all be matched precisely. The board stays flat and resists deformation over long use, ensuring dimensional accuracy of bricks and meeting the high standards of automated production lines."
+            - id: "more"
+              label: "More products"
+              jump: "products"
+          images:
+            - "images/parts/pallets/white-fiberglass-pallet.jpg"
   - id: others
     title: "Other Equipment"
     bg: "images/parts/others-card-bg.jpg"

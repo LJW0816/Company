@@ -1,6 +1,6 @@
 ---
 title: "GMT Pallets"
-layout: "parts-category"
+layout: "parts-mixer-detail"
 category: "gmt-pallets"
 eyebrow: "Parts Center"
 ---

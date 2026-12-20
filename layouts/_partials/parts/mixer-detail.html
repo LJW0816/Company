@@ -19,7 +19,7 @@
 
     <div class="ref-catalog-layout">
       <aside class="ref-catalog-side">
-        <nav class="ref-cat-nav" aria-label="{{ if $en }}Mixer types{{ else }}搅拌机分类{{ end }}">
+        <nav class="ref-cat-nav" aria-label="{{ $cat.title }}">
           {{ range $i, $t := $cat.types }}
           <a class="ref-cat-link{{ if eq $i 0 }} is-active{{ end }}" href="#cat-{{ $t.id }}" data-cat="{{ $t.id }}">{{ $t.title }}</a>
           {{ end }}
