@@ -306,6 +306,62 @@ categories:
               jump: "products"
           images:
             - "images/parts/pallets/steel-edge-pallet.jpg"
+      - id: "gmt-black-white"
+        title: "Black & White Fiberglass Pallet"
+        detail:
+          title: "Black & White Fiberglass Brick Machine Pallet"
+          features:
+            - label: "Black-and-white mixed material:"
+              text: "Made of black-and-white glass-fiber composite, with a black-and-white mottled surface and a dense, uniform texture."
+            - label: "High strength and wear resistance:"
+              text: "Strong load capacity, wear and weather resistant, suited to long continuous handling on brick machines."
+            - label: "Economical choice:"
+              text: "Cost-effective, replacing wood, bamboo and ordinary plastic pallets to reduce brick-handling costs."
+            - label: "Spu:"
+              text: "Black & white"
+          brandLabel: "Brand:"
+          brand: "Dingshengda Machinery"
+          quote: "Get a quote"
+          tabs:
+            - id: "specs"
+              label: "Specifications"
+              body: "The black-and-white fiberglass brick machine pallet is a load-bearing platform designed for brick making. It is made of glass-fiber-reinforced thermoplastic composite formed under high temperature and pressure, with a natural black-and-white mottled surface. It offers high strength, weather resistance, wear resistance and easy inspection, with stable carrying capacity and resistance to deformation. It is an economical replacement for wood, bamboo and ordinary plastic pallets, suitable for the whole process of brick forming and curing on stationary and mobile brick machines."
+              specTable:
+                headers: ["Performance", "Strength", "Quality", "Comparison"]
+                rows:
+                  - ["Rigidity", "Elastic modulus 3.7 GPa", "No deformation", "More rigid than solid wood pallets of the same thickness"]
+                  - ["High load capacity", "Max load 2.0 tons, flexural strength 51.0 MPa", "Withstands high pressure and heavy loads without cracking", "Higher capacity than PVC and solid wood pallets of the same thickness"]
+                  - ["Wear resistance", "Rockwell hardness 70", "Long service life", "Better than plywood and bamboo-wood pallets"]
+                  - ["Impact resistance", "Withstands 20 kJ/m² impact", "Vibration-resistant, drop-resistant, no cracking", "Better than plywood and solid wood pallets"]
+            - id: "application"
+              label: "Applications"
+              items:
+                - title: "Large, medium & small brick plants"
+                  text: "Ideal for decentralized brick-making projects, working continuously with all types of brick machine lines."
+                - title: "Large building-material factories"
+                  text: "Suited to batch production of bricks, with stable carrying capacity and high handling efficiency."
+                - title: "Steam curing lines"
+                  text: "Withstands high temperature and humidity, fits steam curing, and resists deformation and aging."
+                - title: "High-altitude / high-temperature areas"
+                  text: "Strong weather resistance; dimensions and performance stay stable from -40℃ to 80℃."
+            - id: "advantages"
+              label: "Advantages"
+              items:
+                - title: "Uniform material, stable load"
+                  text: "The glass-fiber composite is formed under high temperature and pressure, giving a dense, uniform material with excellent bending and compressive strength that resists cracking, peeling and deformation under the high-pressure impact and frequent handling of brick forming."
+                - title: "Wear and weather resistant, long life"
+                  text: "The wear-resistant, chemically stable surface withstands long-term erosion from cement slurry, acid and alkali solutions and humid conditions, and will not rot, mold or rust outdoors or in hot, humid workshops."
+                - title: "Smooth demoulding, tidy bricks"
+                  text: "The board is flat and smooth with good demoulding performance, so bricks do not stick after forming, effectively avoiding chipped corners and edges and improving the qualified rate of finished bricks."
+                - title: "Economical, replaces traditional pallets"
+                  text: "Cost-effective and lasting far longer than ordinary wood pallets, it reduces frequent replacement costs and downtime, making it an ideal replacement for wood, bamboo and ordinary plastic pallets."
+                - title: "Customizable specifications"
+                  text: "Sizes can be customized to the brick machine and brick specifications, matching standard bricks, hollow bricks, paving bricks and irregular shapes precisely to meet diverse production needs."
+            - id: "more"
+              label: "More products"
+              jump: "products"
+          images:
+            - "images/parts/pallets/blackwhite-fiberglass-pallet.jpg"
   - id: others
     title: "Other Equipment"
     bg: "images/parts/others-card-bg.jpg"
