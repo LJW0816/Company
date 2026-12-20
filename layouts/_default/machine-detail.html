@@ -95,6 +95,13 @@
         {{ end }}
         {{ end }}
       </nav>
+      {{ with $detail.videoInline }}
+      <div class="ref-mxd-inline-video">
+        <video controls preload="none" playsinline>
+          <source src="{{ . }}" type="video/mp4" />
+        </video>
+      </div>
+      {{ end }}
       {{ range $detail.tabs }}
       {{ if ne .jump "products" }}
       <section class="ref-mxd-panel" id="mxd-{{ $model }}-{{ .id }}">

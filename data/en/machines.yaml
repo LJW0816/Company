@@ -17,6 +17,7 @@ machines:
       images:
         - "images/machines/qt4-15b.jpg"
       video: ""
+      videoInline: "/videos/qt4-15b.mp4"
       tabs:
         - id: "specs"
           label: "Specifications"
