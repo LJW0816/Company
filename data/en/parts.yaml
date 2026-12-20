@@ -194,6 +194,64 @@ categories:
               jump: "products"
           images:
             - "images/parts/pallets/white-fiberglass-pallet.jpg"
+      - id: "gmt-black"
+        title: "Black Fiberglass Pallet"
+        detail:
+          title: "Black Fiberglass Brick Machine Pallet"
+          features:
+            - label: "High strength & durability:"
+              text: "Made of GMT glass-fiber-reinforced thermoplastic, with excellent load capacity and wear resistance."
+            - label: "Weather-resistant & low maintenance:"
+              text: "Performs reliably in harsh working environments and requires minimal maintenance."
+            - label: "Ideal replacement for traditional pallets:"
+              text: "An economical alternative to wood, bamboo and ordinary plastic pallets in large-scale brick production."
+            - label: "Spu:"
+              text: "Black"
+          brandLabel: "Brand:"
+          brand: "Dingshengda Machinery"
+          quote: "Get a quote"
+          tabs:
+            - id: "specs"
+              label: "Specifications"
+              body: "The black fiberglass brick machine pallet is a load-bearing and handling platform designed for brick making. Its core material is glass-fiber-reinforced thermoplastic composite (GMT), formed at high temperature. It is black, with high strength, weather resistance, wear resistance and low maintenance. It is a cost-effective choice for large-scale brick production and replaces wood, bamboo and ordinary plastic pallets under harsh working conditions. It is suitable for the entire process of stationary and mobile brick machines as well as steam curing."
+              specTable:
+                headers: ["Performance", "Strength", "Quality", "Comparison"]
+                rows:
+                  - ["Rigidity", "Elastic modulus 3.7 GPa", "No deformation", "More rigid than solid wood pallets of the same thickness"]
+                  - ["High load capacity", "Max load 2.0 tons, flexural strength 51.0 MPa", "Withstands high pressure and heavy loads without cracking", "Higher capacity than PVC and solid wood pallets of the same thickness"]
+                  - ["Wear resistance", "Rockwell hardness 70", "Long service life", "Better than plywood and bamboo-wood pallets"]
+                  - ["Impact resistance", "Withstands 20 kJ/m² impact", "Vibration-resistant, drop-resistant, no cracking", "Better than plywood and solid wood pallets"]
+            - id: "application"
+              label: "Applications"
+              items:
+                - title: "Large, medium & small brick plants"
+                  text: "Ideal for decentralized brick-making projects, working continuously with all types of brick machine lines."
+                - title: "Large building-material factories"
+                  text: "Suited to batch production of bricks, with stable carrying capacity and high handling efficiency."
+                - title: "Steam curing lines"
+                  text: "Withstands high temperature and humidity, fits steam curing, and resists deformation and aging."
+                - title: "High-altitude / high-temperature areas"
+                  text: "Strong weather resistance; dimensions and performance stay stable from -40℃ to 80℃."
+            - id: "advantages"
+              label: "Advantages"
+              items:
+                - title: "High strength and impact resistance"
+                  text: "Excellent bending and compressive strength withstands high pressure and frequent impact during brick forming, resisting cracking and deformation, with a life far longer than ordinary wood and plastic pallets."
+                - title: "Wear and corrosion resistance"
+                  text: "The smooth surface and stable material resist brick friction, cement slurry erosion and humid conditions during machine operation, and will not scratch, corrode or age easily."
+                - title: "Lightweight and easy to handle"
+                  text: "Lighter than PVC pallets, suitable for manual or mechanical handling, reducing labor intensity and machine load while saving energy."
+                - title: "Dimensional stability"
+                  text: "Minimally affected by temperature and humidity changes, it resists expansion and deformation, ensuring brick dimensional accuracy and avoiding tilting or scratching caused by board deformation."
+                - title: "Specifications and sizes"
+                  text: "Multiple sizes can be customized, with thickness generally between 20 and 50 mm. Made to customer requirements, it suits colored facing bricks, curbstones, tactile paving bricks, hollow bricks and more."
+                - title: "Wide application range"
+                  text: "Widely used in petroleum, chemical, mining and building-material industries, suitable for all types of brick machines, especially non-fired brick machines."
+            - id: "more"
+              label: "More products"
+              jump: "products"
+          images:
+            - "images/parts/pallets/black-fiberglass-pallet.jpg"
   - id: others
     title: "Other Equipment"
     bg: "images/parts/others-card-bg.jpg"
