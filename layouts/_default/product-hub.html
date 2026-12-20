@@ -25,7 +25,12 @@
               {{ range $c.devices }}
               <a class="ref-device-card" href="{{ .url }}">
                 <span class="ref-device-media">
+                  {{ if .image }}
+                  {{ $res := resources.Get .image }}
+                  <img src="{{ $res.RelPermalink }}" alt="{{ .name }}" decoding="async" />
+                  {{ else }}
                   <span class="ref-device-ph">{{ if $en }}Photo to be added{{ else }}图片待添加{{ end }}</span>
+                  {{ end }}
                 </span>
                 <span class="ref-device-name">{{ .name }}</span>
               </a>
