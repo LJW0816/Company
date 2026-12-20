@@ -1,74 +1,71 @@
-"QT4-40":
-  detail:
-    title: "QTJ4-40 Semi-automatic Block Making Machine"
-    features:
-      - label: "Compact and economical:"
-        text: "Designed for micro-enterprises, rural building-material supply and fast on-site production, with a compact structure, low investment and easy operation."
-      - label: "Semi-automatic mould vibration process:"
-        text: "Combines mould vibration and pressure for forming, with manual assistance for pallet loading and unloading — a simple and reliable process."
-      - label: "Flexible and versatile:"
-        text: "Suited to all kinds of block production, small-scale projects and town building-material outlets; change the mould to switch brick types."
-      - label: "Spu:"
-        text: "QTJ4-40"
-    brandLabel: "Brand:"
-    brand: "Dingshengda Machinery"
-    quote: "Get a quote"
-    tabs:
-      - id: "specs"
-        label: "Specifications"
-        body: "The QTJ4-40 semi-automatic block making machine is a compact block machine designed for micro-enterprises, rural building-material supply and fast on-site production. It uses a combined 'mould vibration + pressure' process to complete feeding, forming and demoulding semi-automatically, with manual assistance for pallet handling. With low cost, easy operation and wide adaptability, it is a cost-effective choice for individual entrepreneurs, small building-material businesses in towns and villages, and small-scale projects."
-        specTable:
-          headers: ["Item", "Value"]
-          rows:
-            - ["Type", "Hollow block machine, paving brick machine, interlocking brick machine, curbstone machine"]
-            - ["Raw materials", "Crushed stone, sand, cement, fly ash, cinder, slag, gangue, gravel, perlite and other industrial waste"]
-            - ["Processing", "Brick production line / brick mould machine"]
-            - ["Block sizes", "390×190×190mm, 400×100×200mm, 400×120×200mm, 200×100×60mm, 300×150×100mm, 400×150×200mm, 240×115×90mm, 200×200×60mm, 150×150×100mm, 400×200×200mm, 230×220×115mm"]
-            - ["Origin", "Shandong, China"]
-            - ["Key selling points", "High precision, easy operation, long service life, high safety"]
-            - ["Core components", "Engine, gears, motor, pump, bearings, gearbox"]
-            - ["Weight (KG)", "1500KG"]
-            - ["Voltage", "380V, customizable"]
-            - ["Method", "Mechanical vibration"]
-            - ["Automation", "Semi-automatic"]
-            - ["Dimensions (L×W×H)", "1500×1750×1900mm"]
-            - ["Exciting force", "40KN"]
-            - ["Vibration frequency", "2800 (r/min)"]
-            - ["Main vibration form", "Platform vibration"]
-            - ["Pallet size", "850×450×20mm"]
-            - ["Forming cycle", "About 40 s per mould"]
-            - ["Total power", "9.3kW"]
-      - id: "video"
-        label: "Video"
-        type: "video"
-        video: ""
-      - id: "application"
-        label: "Applications"
-        items:
-          - title: "Rural / county individual brick plants"
-            text: "Ideal for small-scale building-material plants, with low investment and quick returns — a great choice for individual entrepreneurs."
-          - title: "Construction sites"
-            text: "Produce bricks right on site, cutting transport costs and supplying bricks as needed."
-          - title: "On-site and small-batch custom production"
-            text: "Change the mould to make different brick types, flexibly handling small-batch and multi-variety orders."
-          - title: "Solid-waste recycling sites"
-            text: "Uses fly ash, cinder and construction waste for small-scale waste recycling."
-      - id: "advantages"
-        label: "Advantages"
-        items:
-          - title: "Low initial investment"
-            text: "Only a 350 mixer is needed to start production, ideal for entrepreneurs with limited capital."
-          - title: "High forming precision"
-            text: "Four-column guidance + upper mould pressure + vertical table vibration, with four columns vibrating in sync. Block strength can exceed 10.5MPa, dimensional error is under 1.5mm, with sharp edges and fewer burrs."
-          - title: "Balance of efficiency and quality"
-            text: "About 40 seconds per mould, uniform density and weight error within ±3%, meeting the requirements of both load-bearing and non-load-bearing walls."
-          - title: "Environmentally compliant"
-            text: "Suitable for industrial waste such as fly ash, gangue and construction waste, achieving resource recovery, meeting environmental policies, lowering raw-material costs and adding value."
-          - title: "Versatile"
-            text: "Change the mould to make hollow bricks, paving bricks, anti-slip bricks, curb stones and more, with wide product coverage. A mould change takes about 10-15 minutes, with quick switching between small-batch and multi-variety production."
-      - id: "more"
-        label: "More products"
-        jump: "products"
-    images:
-      - "images/machines/qt4-40.jpg"
-    video: ""
+machines:
+  - model: "QT4-40"
+    detail:
+      title: "QTJ4-40 Semi-automatic Brick Making Machine"
+      features:
+        - label: "Compact and economical:"
+          text: "Designed for micro-enterprises, rural building-material supply and fast on-site production."
+        - label: "Semi-automatic mould vibration process:"
+          text: "Combines mould vibration and pressure, with manual assistance for pallet handling."
+        - label: "Flexible and versatile:"
+          text: "Suitable for various block types, small-scale projects and village and town building-material sites."
+        - label: "Spu:"
+          text: "QTJ4-40"
+      brandLabel: "Brand:"
+      brand: "Dingshengda Machinery"
+      quote: "Get a quote"
+      images:
+        - "images/machines/qt4-40.jpg"
+      video: "/videos/qt4-40.mp4"
+      tabs:
+        - id: "specs"
+          label: "Specifications"
+          body: "The QTJ4-40 semi-automatic block machine is a compact block-making device designed for micro-enterprises, rural building-material supply and fast on-site production. It uses a combined 'mould vibration + pressure' process to semi-automatically complete material feeding, forming and demoulding output, with manual assistance for pallet loading and unloading. Thanks to its low cost, easy operation and wide adaptability, it has become a cost-effective choice for individual or husband-and-wife startups, small building-material workshops in villages and towns, and small-scale projects."
+          specTable:
+            headers: ["Item", "Value"]
+            rows:
+              - ["Type", "Hollow block machine, paving brick machine, interlocking brick machine, kerbstone machine"]
+              - ["Raw materials", "Crushed stone, sand, cement, fly ash, cinder, slag, gangue, gravel, perlite and other industrial wastes."]
+              - ["Processing", "Brick production line / brick moulding machine"]
+              - ["Block sizes", "390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*200mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm"]
+              - ["Origin", "Shandong, China"]
+              - ["Key selling points", "High precision, easy operation, long service life and high safety"]
+              - ["Core components", "Engine, gears, motor, pump, bearings, gearbox"]
+              - ["Weight (KG)", "1500KG"]
+              - ["Voltage", "380V customizable"]
+              - ["Method", "Mechanical vibration"]
+              - ["Automatic", "Yes"]
+              - ["Size (L*W*H)", "1500*1750*1900mm"]
+              - ["Exciting force", "40KN"]
+              - ["Vibration frequency", "2800 (r/min)"]
+              - ["Main vibration form", "Platform vibration"]
+              - ["Pallet size", "850*450*20mm"]
+              - ["Forming cycle", "40 seconds"]
+              - ["Overall power", "9.3kW"]
+        - id: "application"
+          label: "Applications"
+          items:
+            - title: "Rural / county individual brick plants, small building-material sites"
+              text: "Ideal for individual startups and rural building-material supply, with a small footprint and quick start-up."
+            - title: "Construction sites"
+              text: "Produce bricks right on site to reduce brick transportation costs."
+            - title: "On-site brick making, small-batch custom block production"
+              text: "Change moulds to produce multiple block types, flexibly handling small-batch orders."
+            - title: "Small-scale solid-waste recycling sites"
+              text: "Use fly ash, cinder and other industrial wastes to make bricks and recover resources."
+        - id: "advantages"
+          label: "Advantages"
+          items:
+            - title: "Low initial investment"
+              text: "Only one 350 mixer is needed to start production, ideal for entrepreneurs with limited funds."
+            - title: "High forming precision"
+              text: "Four-column guidance + upper-mould pressure + vertical table vibration, with four columns vibrating in sync. Block strength can exceed 10.5MPa, geometric error is under 1.5mm, with clear corners and fewer burrs."
+            - title: "Balance of efficiency and quality"
+              text: "Forming cycle is about 40 seconds per mould, with uniform density and weight error of ±3%, meeting the requirements of both load-bearing and non-load-bearing walls."
+            - title: "Environmental compliance"
+              text: "Suitable for industrial wastes such as fly ash, coal gangue and construction waste, achieving resource recovery, complying with environmental policies, lowering raw-material costs and increasing added value."
+            - title: "Versatility"
+              text: "By changing moulds it can make hollow bricks, paving bricks, slope-protection bricks, kerbstones and more, with wide product coverage. Mould changes take about 10-15 minutes, with fast switching between small-batch and multi-variety production."
+        - id: "more"
+          label: "More products"
+          jump: "products"

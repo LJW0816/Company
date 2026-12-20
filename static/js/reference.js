@@ -161,7 +161,10 @@
     var idx = 0;
     function show(i) {
       idx = (i + mains.length) % mains.length;
-      mains.forEach(function (m, n) { m.classList.toggle('is-active', n === idx); });
+      mains.forEach(function (m, n) {
+        m.classList.toggle('is-active', n === idx);
+        if (m.tagName === 'VIDEO' && n !== idx) { try { m.pause(); } catch (e) {} }
+      });
       thumbs.forEach(function (t, n) { t.classList.toggle('is-active', n === idx); });
     }
     thumbs.forEach(function (t) {

@@ -8,9 +8,11 @@
   {{ $base := "/services/" }}{{ if $en }}{{ $base = "/en/services/" }}{{ end }}
   {{ $productsURL := "/services/" }}{{ if $en }}{{ $productsURL = "/en/services/" }}{{ end }}
 
+  {{/* Find machine detail by model */}}
+  {{ $machine := dict }}
   {{ $model := .Params.model }}
-  {{ $detail := dict }}
-  {{ range $key, $m := $machines }}{{ if eq $key $model }}{{ $detail = $m.detail }}{{ end }}{{ end }}
+  {{ range $machines.machines }}{{ if eq .model $model }}{{ $machine = . }}{{ end }}{{ end }}
+  {{ $detail := $machine.detail }}
 
   <section class="ref-section ref-mdetail">
     <div class="ref-container">
@@ -22,25 +24,37 @@
       </nav>
 
       {{ if $detail }}
-      <div class="ref-mxd-wrap">
+      <div class="ref-mxd-wrap" style="margin-top:30px;">
         <div class="ref-mxd-gallery" data-mixer-gallery>
-          {{ if $detail.images }}
+          {{ $imgCount := len $detail.images }}
+          {{ $total := $imgCount }}{{ if $detail.video }}{{ $total = add $imgCount 1 }}{{ end }}
+          {{ if gt $total 0 }}
           <div class="ref-mxd-stage">
             {{ range $j, $img := $detail.images }}
             {{ $res := resources.Get $img }}
             <img class="ref-mxd-main{{ if eq $j 0 }} is-active{{ end }}" data-mixer-main="{{ $j }}" src="{{ $res.RelPermalink }}" alt="{{ $detail.title }}" {{ if eq $j 0 }}fetchpriority="high"{{ else }}loading="lazy"{{ end }} decoding="async" />
             {{ end }}
-            {{ if gt (len $detail.images) 1 }}
+            {{ with $detail.video }}
+            <video class="ref-mxd-main ref-mxd-video-main" data-mixer-main="{{ $imgCount }}" controls preload="none" playsinline>
+              <source src="{{ . }}" type="video/mp4" />
+            </video>
+            {{ end }}
+            {{ if gt $total 1 }}
             <button class="ref-mxd-arrow ref-mxd-prev" type="button" data-mixer-prev aria-label="Previous">‹</button>
             <button class="ref-mxd-arrow ref-mxd-next" type="button" data-mixer-next aria-label="Next">›</button>
             {{ end }}
           </div>
-          {{ if gt (len $detail.images) 1 }}
+          {{ if gt $total 1 }}
           <div class="ref-mxd-thumbs">
             {{ range $j, $img := $detail.images }}
             {{ $res := resources.Get $img }}
             <button class="ref-mxd-thumb{{ if eq $j 0 }} is-active{{ end }}" type="button" data-mixer-thumb="{{ $j }}" aria-label="Photo {{ add $j 1 }}">
               <img src="{{ $res.RelPermalink }}" alt="" loading="lazy" decoding="async" />
+            </button>
+            {{ end }}
+            {{ if $detail.video }}
+            <button class="ref-mxd-thumb ref-mxd-thumb-video" type="button" data-mixer-thumb="{{ $imgCount }}" aria-label="{{ if $en }}Video{{ else }}视频{{ end }}">
+              <span class="ref-mxd-thumb-play">▶</span>
             </button>
             {{ end }}
           </div>
@@ -81,21 +95,10 @@
         {{ end }}
         {{ end }}
       </nav>
-      {{ end }}
-
       {{ range $detail.tabs }}
       {{ if ne .jump "products" }}
       <section class="ref-mxd-panel" id="mxd-{{ $model }}-{{ .id }}">
         <h3>{{ .label }}</h3>
-        {{ if eq .type "video" }}
-        <div class="ref-mxd-video">
-          {{ with .video }}
-          <video controls preload="metadata" playsinline src="{{ . }}">{{ if $en }}Your browser does not support video.{{ else }}您的浏览器不支持视频播放。{{ end }}</video>
-          {{ else }}
-          <span class="ref-mxd-ph">{{ if $en }}Video to be added{{ else }}视频待添加{{ end }}</span>
-          {{ end }}
-        </div>
-        {{ else }}
         {{ with .items }}
         <ul class="ref-mxd-item-list">
           {{ range . }}
@@ -119,8 +122,8 @@
         </div>
         {{ end }}
         {{ end }}
-        {{ end }}
       </section>
+      {{ end }}
       {{ end }}
       {{ end }}
 
