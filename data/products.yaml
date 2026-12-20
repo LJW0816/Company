@@ -37,6 +37,7 @@ categories:
       - slug: "qt4-26"
         name: "QT4-26 半自动机械"
         url: "/services/semi-automatic-machines/qt4-26/"
+        image: "images/machines/qt4-26.jpg"
       - slug: "qt4-35"
         name: "QT4-35 半自动机械"
         url: "/services/semi-automatic-machines/qt4-35/"

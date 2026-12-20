@@ -1,4 +1,69 @@
 machines:
+  - model: "QT4-26"
+    detail:
+      title: "QTJ4-26 Semi-automatic Hollow Cement Brick Making Machine"
+      features:
+        - label: "Flexible and economical design:"
+          text: "Suitable for small and medium-sized production and construction sites."
+        - label: "Semi-automatic electromechanical control:"
+          text: "Manual pallet assistance handles material distribution, forming and block output."
+        - label: "Economical for startups:"
+          text: "Balances efficiency and investment, ideal for startups and engineering support."
+        - label: "Spu:"
+          text: "QTJ4-26"
+      brandLabel: "Brand:"
+      brand: "Dingshengda Machinery"
+      quote: "Get a quote"
+      images:
+        - "images/machines/qt4-26.jpg"
+      video: ""
+      tabs:
+        - id: "specs"
+          label: "Specifications"
+          body: "The semi-automatic 4-26 brick machine is a block-forming machine suitable for small and medium-sized production and construction sites. It uses mechanical/electrical linkage control for semi-automatic operation of material distribution, forming and brick output, with manual assistance for pallet loading and unloading. It combines flexibility and economy, making it an economical choice for startups and engineering projects."
+          specTable:
+            headers: ["Item", "Value"]
+            rows:
+              - ["Type", "Hollow block machine, paving brick machine, interlocking block machine, kerbstone machine"]
+              - ["Raw materials", "Crushed stone, sand, cement, stone dust and coal ash, cinder, slag, gangue, gravel, perlite and other industrial wastes."]
+              - ["Processing", "Brick production line / brick moulding machine"]
+              - ["Block sizes", "390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*200mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm"]
+              - ["Origin", "Shandong, China"]
+              - ["Key selling points", "High precision, easy operation, long service life and high safety"]
+              - ["Weight (KG)", "2200kg"]
+              - ["Voltage", "380V customizable"]
+              - ["Method", "Mechanical vibration"]
+              - ["Automatic", "Yes"]
+              - ["Size (L*W*H)", "2150*1660*2550mm"]
+              - ["Exciting force", "45KN"]
+              - ["Vibration frequency", "4200 (r/min)"]
+              - ["Main vibration form", "Platform vibration"]
+              - ["Pallet size", "850*550*20mm"]
+              - ["Forming cycle", "26"]
+              - ["Overall power", "11.6KW"]
+        - id: "application"
+          label: "Applications"
+          items:
+            - title: "Small building-material plants / individual brick plants"
+              text: "Serves county and rural markets, producing standard bricks and hollow blocks to meet housing and rural infrastructure needs. Suitable for producers with limited capital, moderate capacity and lower site and labour requirements."
+            - title: "On-site brick making at construction sites"
+              text: "Deployed on site to produce concrete bricks and other engineering bricks, reducing transportation costs. Production is on demand and adapts to the construction schedule; construction waste can also be processed into recycled bricks, meeting environmental and efficiency needs."
+            - title: "Custom special bricks"
+              text: "With flexible mould changing, it handles small-batch custom block production that is difficult for fully automatic lines to cover, adapting to special sizes and shapes and making up for the inflexibility of large-scale production."
+        - id: "advantages"
+          label: "Advantages"
+          items:
+            - title: "Cost-effective production capacity"
+              text: "The machine weighs about 2 tonnes and occupies a small area. Paired with a JQ350 mixer and a 6-metre conveyor, it forms a compact production line. Ideal for small brick plants, building-material plants and rural or municipal small projects, with low investment and quick returns."
+            - title: "Integrated structure"
+              text: "The whole machine is compact, using pneumatic mould dragging and semi-automatic feeding, greatly reducing manual work and requiring no complex training. Four-axis guidance (chrome-plated on some models) and dual/four-axis synchronous vibration boxes provide good stability, low failure rates and quick mould changes. Variable-frequency braking reduces energy consumption and mechanical impact; total power is about 12.75-16.55kW, saving 15% to 20% energy versus traditional models, with no steam curing needed."
+            - title: "Finished product quality"
+              text: "Cured blocks can be stacked 3-5 layers high for high-strength block production. The product has clear edges and corners and a neat appearance, with a forming cycle of about 26 seconds. It balances efficiency and quality for continuous stable production. Natural curing is the main method, needing no steam treatment and further reducing energy and environmental costs."
+            - title: "Versatility"
+              text: "By changing moulds it produces blocks of various specifications and shapes, such as hollow bricks, solid bricks, paving bricks and slope-protection bricks."
+        - id: "more"
+          label: "More products"
+          jump: "products"
   - model: "QT4-40"
     detail:
       title: "QTJ4-40 Semi-automatic Brick Making Machine"
