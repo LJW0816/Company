@@ -1,4 +1,73 @@
 machines:
+  - model: "QT4-15B"
+    detail:
+      title: "QT4-15B Fully Automatic Hydraulic Cement Hollow Block Making Machine"
+      features:
+        - label: "Hydraulic-vibration combined forming:"
+          text: "Combines table vibration with hydraulic pressure for stable, high-quality block production."
+        - label: "Wide raw-material adaptability:"
+          text: "Processes concrete, fly ash, slag, coal gangue and recycled construction waste."
+        - label: "Efficient and cost-effective automation:"
+          text: "Fully automatic operation with multi-specification output, ideal for small and medium-sized uncured brick producers."
+        - label: "Spu:"
+          text: "QT4-15B"
+      brandLabel: "Brand:"
+      brand: "Dingshengda Machinery"
+      quote: "Get a quote"
+      images:
+        - "images/machines/qt4-15b.jpg"
+      video: ""
+      tabs:
+        - id: "specs"
+          label: "Specifications"
+          body: "The QT4-15B is a mature and stable fully automatic hydraulic-vibration combined forming machine for uncured bricks. With table vibration and hydraulic pressure at its core, it works with concrete, fly ash, coal gangue, slag and recycled construction aggregate. It efficiently produces building materials in many specifications, such as standard bricks, hollow blocks, paving bricks, kerbstones and slope-protection bricks. Designed for small-scale production, it is widely used in small uncured brick plants, building-material factories, municipal supporting projects and on-site brick making. Balancing brick quality, automation efficiency and overall cost, it is an economical choice for small and medium-sized investors entering the uncured brick sector."
+          specTable:
+            headers: ["Item", "Value"]
+            rows:
+              - ["Type", "Hollow block machine, paving brick machine, interlocking brick machine, kerbstone machine"]
+              - ["Raw materials", "Crushed stone, sand, cement, stone dust and coal ash, slag, gangue, perlite and other industrial wastes."]
+              - ["Processing", "Brick production line / brick moulding machine"]
+              - ["Block sizes", "390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*200mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm"]
+              - ["Origin", "Shandong, China"]
+              - ["Key selling points", "High precision, easy operation, long service life and high safety"]
+              - ["Core components", "PLC, pressure vessel, engine, gears, motor, pump, bearings, gearbox"]
+              - ["Weight (KG)", "4200KG"]
+              - ["Voltage", "380V"]
+              - ["Method", "Hydraulic pressure"]
+              - ["Automatic", "Yes"]
+              - ["Size (L*W*H)", "7310*2500*2810mm"]
+              - ["Rated pressure", "16Mpa"]
+              - ["Exciting force", "55KN"]
+              - ["Vibration frequency", "2800-5100 (r/min)"]
+              - ["Main vibration form", "Platform vibration"]
+              - ["Pallet size", "1020*570*25mm"]
+              - ["Forming cycle", "15-20 seconds"]
+              - ["Overall power", "27.5KW"]
+        - id: "application"
+          label: "Applications"
+          items:
+            - title: "Medium-sized uncured brick plants and building-material plants"
+              text: "Produces standard bricks and hollow blocks for local rural self-built houses, real-estate projects and other construction markets."
+            - title: "Municipal and landscaping projects"
+              text: "Custom kerbstones, coloured paving bricks and slope-protection bricks for roads, squares and river management projects."
+            - title: "On-site brick making"
+              text: "Reduces transportation costs and material losses, and suits short-term projects such as rural self-built houses and municipal supporting facilities."
+        - id: "advantages"
+          label: "Advantages"
+          items:
+            - title: "Hydraulic + high-frequency vibration combined forming"
+              text: "Stable hydraulic pressure of about 21MPa and variable-frequency vertical synchronous vibration (60-75KN) ensure concrete is fully compacted in 2-3 seconds, reaching brick strength MU10-MU15."
+            - title: "Rigid body"
+              text: "Heavy-duty steel structure welding, chrome-plated four-corner guide columns and extra-long guide bearings resist impact and torque, keeping the machine deformation-free over long-term use."
+            - title: "Long-life key components"
+              text: "Independently designed hydraulic station with easy filter and oil replacement; the vibrator is made of wear-resistant materials and the moulds have strong height adaptability."
+            - title: "Stable quality"
+              text: "Bricks have uniform density, meet strength standards and come in neat dimensions, suitable for project acceptance and market circulation."
+            - title: "Recycled aggregate compatible"
+              text: "Compatible with recycled cement, sand, fly ash, slag and construction waste (particle size ≤40-60mm), helping environmental protection, lowering raw-material costs, complying with green building-material policies and boosting project competitiveness."
+        - id: "more"
+          label: "More products"
+          jump: "products"
   - model: "QT12-15"
     detail:
       title: "QT12-15 Fully Automatic Hydraulic Brick Making Machine"

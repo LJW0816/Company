@@ -1,5 +1,5 @@
 ---
-title: "QT4-15B Automatic Cement Hydraulic Brick Making Machine"
+title: "QT4-15B Fully Automatic Hydraulic Cement Hollow Block Making Machine"
 layout: "machine-detail"
 category: "automatic"
 model: "QT4-15B"
