@@ -1,5 +1,5 @@
 ---
-title: "QT5-15 Automatic Cement Hydraulic Brick Making Machine"
+title: "QT5-15 Concrete Brick Making Machine"
 layout: "machine-detail"
 category: "automatic"
 model: "QT5-15"

@@ -1,4 +1,73 @@
 machines:
+  - model: "QT5-15"
+    detail:
+      title: "QT5-15 Concrete Brick Making Machine"
+      features:
+        - label: "Four-column hydraulic vibration forming:"
+          text: "Combines hydraulic pressure with platform vibration to produce high-strength, uniform blocks."
+        - label: "Wide raw-material and product range:"
+          text: "Processes concrete, fly ash, slag, coal gangue and recycled aggregate to produce a variety of block types."
+        - label: "Efficient and cost-effective automation:"
+          text: "Designed for medium-scale production, balancing product quality, output efficiency and investment cost."
+        - label: "Spu:"
+          text: "QT5-15"
+      brandLabel: "Brand:"
+      brand: "Dingshengda Machinery"
+      quote: "Get a quote"
+      images:
+        - "images/machines/qt5-15.jpg"
+      video: ""
+      tabs:
+        - id: "specs"
+          label: "Specifications"
+          body: "The QT5-15 is a fully automatic uncured brick making machine using a four-column hydraulic-vibration composite model. With 'hydraulic pressure + platform vibration' as its core process, it works with concrete, fly ash, coal gangue, slag and recycled construction aggregate. It efficiently produces building materials in many specifications, such as standard bricks, hollow blocks, paving bricks, kerbstones and slope-protection bricks. Focused on medium-scale production, it is widely used in medium-sized uncured brick plants, building-material factories, municipal supporting projects and on-site brick making. Balancing brick quality, automation efficiency and overall cost, it is the preferred equipment for medium-sized investors entering the uncured brick sector."
+          specTable:
+            headers: ["Item", "Value"]
+            rows:
+              - ["Type", "Hollow block machine, paving brick machine, interlocking brick machine, kerbstone machine"]
+              - ["Raw materials", "Crushed stone, sand, cement, stone dust and coal ash, slag, gangue, perlite and other industrial wastes."]
+              - ["Processing", "Brick production line / brick moulding machine"]
+              - ["Block sizes", "390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*200mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm"]
+              - ["Origin", "Shandong, China"]
+              - ["Key selling points", "High precision, easy operation, long service life and high safety"]
+              - ["Core components", "PLC, pressure vessel, engine, gears, motor, pump, bearings, gearbox"]
+              - ["Weight (KG)", "5500KG"]
+              - ["Voltage", "380V"]
+              - ["Method", "Hydraulic pressure"]
+              - ["Automatic", "Yes"]
+              - ["Size (L*W*H)", "7300*2600*2890mm"]
+              - ["Rated pressure", "16Mpa"]
+              - ["Exciting force", "60KN"]
+              - ["Vibration frequency", "2800-5100 (r/min)"]
+              - ["Main vibration form", "Platform vibration"]
+              - ["Pallet size", "1100*570*30mm"]
+              - ["Forming cycle", "15-20 seconds"]
+              - ["Overall power", "32KW"]
+        - id: "application"
+          label: "Applications"
+          items:
+            - title: "Medium-sized uncured brick plants and building-material plants"
+              text: "Produces standard bricks and hollow blocks for local rural self-built houses, small-scale real-estate projects and other construction markets."
+            - title: "Municipal and landscaping projects"
+              text: "Custom kerbstones, coloured paving bricks and slope-protection bricks for roads, squares and river management projects."
+            - title: "On-site brick making"
+              text: "Large construction sites (such as new-village construction and relocation projects) make bricks nearby to reduce long-distance transport costs and losses."
+            - title: "Special building-material production"
+              text: "Fly ash/coal gangue comprehensive utilisation projects, insulation block production and similar applications."
+        - id: "advantages"
+          label: "Advantages"
+          items:
+            - title: "Intelligent control"
+              text: "Equipped with a Siemens high-definition touch screen, supporting one-key start/stop, visual parameter adjustment and automatic/manual dual-mode switching. The entire automated process (automatic loading, material distribution, forming, demoulding and brick output) needs only 1-2 operators per shift, significantly reducing labour costs."
+            - title: "High-efficiency forming"
+              text: "Uses composite forming technology with stable 16-21MPa hydraulic pressure and 60-80KN high-frequency platform vibration. Concrete is fully compacted in 2-3 seconds, reaching brick strength MU10-MU15 for direct stacking. A semi-enclosed storage hopper, forced arch-breaking and online fabric uniform distribution system prevent material bridging and keep weight error ≤2%."
+            - title: "Stable and durable"
+              text: "The body is welded from heavy-duty steel structure with forged four-corner guide columns and wear-resistant bearings, offering excellent impact and torque resistance and staying deformation-free over long-term use. Core components use imported hydraulic proportional valves, vane pumps and wear-resistant vibrators. Moulds are heat-treated and hardened for a service life of ≥120,000 cycles."
+            - title: "Multi-product adaptability"
+              text: "An optional secondary fabric system supports coloured facing bricks, expanding high-value-added categories. It can be connected to palletising machines, curing lines and other equipment, easily upgrading to a fully automatic production line to meet capacity growth."
+        - id: "more"
+          label: "More products"
+          jump: "products"
   - model: "QT4-15B"
     detail:
       title: "QT4-15B Fully Automatic Hydraulic Cement Hollow Block Making Machine"
