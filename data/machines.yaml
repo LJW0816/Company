@@ -1,4 +1,32 @@
 machines:
+  - model: "QT15-15"
+    detail:
+      title: "QT15-15 自动水泥液压制砖机"
+      features: []
+      brandLabel: "品牌："
+      brand: "Dingshengda机械"
+      quote: "获取报价"
+      images: []
+      video: ""
+      videoInline: "/videos/qt15-15.mp4"
+      videoPoster: "/images/qt15-15-video-poster.jpg"
+      tabs:
+        - id: "specs"
+          label: "产品参数"
+          body: "设备详细参数待添加。"
+        - id: "application"
+          label: "应用"
+          items:
+            - title: "应用范围"
+              text: "设备应用场景待添加。"
+        - id: "advantages"
+          label: "优点"
+          items:
+            - title: "设备优点"
+              text: "设备优点内容待添加。"
+        - id: "more"
+          label: "更多产品"
+          jump: "products"
   - model: "QT6-15"
     detail:
       title: "QT6-15 全自动制砖机"

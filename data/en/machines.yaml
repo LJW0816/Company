@@ -1,4 +1,32 @@
 machines:
+  - model: "QT15-15"
+    detail:
+      title: "QT15-15 Automatic Cement Hydraulic Brick Making Machine"
+      features: []
+      brandLabel: "Brand:"
+      brand: "Dingshengda Machinery"
+      quote: "Get a quote"
+      images: []
+      video: ""
+      videoInline: "/videos/qt15-15.mp4"
+      videoPoster: "/images/qt15-15-video-poster.jpg"
+      tabs:
+        - id: "specs"
+          label: "Specifications"
+          body: "Detailed equipment specifications to be added."
+        - id: "application"
+          label: "Applications"
+          items:
+            - title: "Application scope"
+              text: "Equipment application scenarios to be added."
+        - id: "advantages"
+          label: "Advantages"
+          items:
+            - title: "Equipment advantages"
+              text: "Equipment advantages to be added."
+        - id: "more"
+          label: "More products"
+          jump: "products"
   - model: "QT6-15"
     detail:
       title: "QT6-15 Fully Automatic Brick Making Machine"
