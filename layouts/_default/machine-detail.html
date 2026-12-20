@@ -128,9 +128,12 @@
       {{ end }}
 
       {{ else }}
+      {{ $slug := lower $model }}
+      {{ $imgPath := "" }}
+      {{ range $products.categories }}{{ range .devices }}{{ if eq .slug $slug }}{{ $imgPath = .image }}{{ end }}{{ end }}{{ end }}
       <div class="ref-mdetail-wrap">
         <div class="ref-mdetail-media">
-          <span class="ref-mdetail-ph">{{ if $en }}Photo to be added{{ else }}图片待添加{{ end }}</span>
+          {{ if $imgPath }}{{ $res := resources.Get $imgPath }}<img src="{{ $res.RelPermalink }}" alt="{{ .Title }}" />{{ else }}<span class="ref-mdetail-ph">{{ if $en }}Photo to be added{{ else }}图片待添加{{ end }}</span>{{ end }}
         </div>
         <div class="ref-mdetail-info">
           <h1 class="ref-mdetail-title">{{ .Title }}</h1>

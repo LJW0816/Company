@@ -320,6 +320,7 @@ img { max-width: 100%; display: block; }
 /* ---------- Machine detail page ---------- */
 .ref-mdetail-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: start; margin-top: 30px; }
 .ref-mdetail-media { width: 100%; aspect-ratio: 4 / 3; background: #f2f4f7; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
+.ref-mdetail-media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
 .ref-mdetail-ph { display: flex; width: 100%; height: 100%; align-items: center; justify-content: center; color: #9aa2ad; font-size: 16px; }
 .ref-mdetail-title { margin: 0 0 18px; font-size: 30px; font-weight: 800; line-height: 1.3; color: #e9a80c; }
 .ref-mdetail-model { margin: 0 0 16px; font-size: 15px; color: var(--ink); }

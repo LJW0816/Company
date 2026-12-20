@@ -1,4 +1,75 @@
 machines:
+  - model: "QT12-15"
+    detail:
+      title: "QT12-15 Fully Automatic Hydraulic Brick Making Machine"
+      features:
+        - label: "Heavy-duty fully automatic system:"
+          text: "Integrated electromechanical hydraulics, PLC control and vertical directional strong vibration ensure ultra-high forming force and capacity."
+        - label: "Wide material compatibility:"
+          text: "Processes cement-based materials and 30-60% industrial solid waste to produce over 80 types of uncured bricks and blocks."
+        - label: "Core equipment for large-scale production:"
+          text: "Ideal for large brick plants, solid-waste demonstration projects and major infrastructure, meeting the needs of construction, municipal, water conservancy, environmental and landscaping materials."
+        - label: "Spu:"
+          text: "QT12-15"
+      brandLabel: "Brand:"
+      brand: "Dingshengda Machinery"
+      quote: "Get a quote"
+      images:
+        - "images/machines/qt12-15-detail.jpg"
+      video: ""
+      tabs:
+        - id: "specs"
+          label: "Specifications"
+          body: "The QT12-15 is a heavy-duty fully automatic hydraulic block forming machine designed for ultra-large-scale production. With electromechanical-hydraulic integration, PLC intelligent control and vertical directional strong vibration pressure at its core, its forming force and production capacity are significantly higher than the QT10-15. It works with cement-based materials and 30%-60% high-ratio industrial solid waste, producing over 80 types of uncured bricks. It is the core main model for extra-large brick plants, solid-waste recycling demonstration projects and large production infrastructure, widely serving construction, municipal, water conservancy, environmental protection and landscaping material supply scenarios."
+          specTable:
+            headers: ["Item", "Value"]
+            rows:
+              - ["Type", "Hollow block machine, paving brick machine, interlocking brick machine, kerbstone machine"]
+              - ["Raw materials", "Crushed stone, sand, cement, stone dust and coal ash, cinder, slag, gangue, gravel, perlite and other industrial wastes."]
+              - ["Processing", "Brick production line / brick moulding machine"]
+              - ["Block sizes", "390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*200mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm"]
+              - ["Origin", "Shandong, China"]
+              - ["Key selling points", "High precision, easy operation, long service life and high safety"]
+              - ["Core components", "PLC, pressure vessel, engine, gears, motor, pump, bearings, gearbox"]
+              - ["Weight (KG)", "12000KG"]
+              - ["Voltage", "380V"]
+              - ["Method", "Hydraulic pressure"]
+              - ["Automatic", "Yes"]
+              - ["Size (L*W*H)", "9350*3200*2900mm"]
+              - ["Rated pressure", "21Mpa"]
+              - ["Exciting force", "110KN"]
+              - ["Vibration frequency", "2800-5100 (r/min)"]
+              - ["Main vibration form", "Platform vibration"]
+              - ["Pallet size", "1300*900*40mm"]
+              - ["Forming cycle", "15-20 seconds"]
+              - ["Overall power", "67KW"]
+        - id: "application"
+          label: "Applications"
+          items:
+            - title: "Medium-sized uncured brick plants and building-material plants"
+              text: "Produces standard bricks and hollow blocks for self-built houses, real-estate projects and municipal works."
+            - title: "Municipal and landscaping projects"
+              text: "Custom kerbstones, colour bricks and slope-protection bricks for roads, squares and river management."
+            - title: "On-site brick making"
+              text: "Large construction sites can supply bricks nearby, reducing transportation costs and losses."
+            - title: "Special building-material production"
+              text: "Fully utilises fly ash and coal gangue to produce insulation bricks and other special blocks."
+        - id: "advantages"
+          label: "Advantages"
+          items:
+            - title: "High capacity ceiling"
+              text: "One mould produces 12 hollow bricks (400*200*200mm) with a stable forming cycle of 15 seconds per mould. Theoretical output is 3000 hollow bricks per hour, 20% higher than the QT10-15, easily meeting the huge demand for bricks in large projects such as highways and new city construction."
+            - title: "Uninterrupted workflow"
+              text: "From automatic raw-material feeding and precise distribution, through pressure forming and brick conveyance, to automatic palletising and connection with the curing kiln, the whole process runs seamlessly, improving efficiency by 50% over traditional segmented production and avoiding energy loss from manual handling."
+            - title: "Full coverage of brick types"
+              text: "By changing moulds it supports over 30 brick types. Besides traditional standard bricks and hollow blocks, it can produce large slope-protection bricks (e.g. 400x300x150mm), thick permeable bricks (thickness ≤120mm) and various custom blocks."
+            - title: "Safe and reliable"
+              text: "Robust structure and components: the body is integrally welded from Q345 high-strength steel with welded ribs reinforcing key parts, increasing deformation resistance by 40% versus ordinary models. Core hydraulic components (pumps, valves, cylinders) are selected from top international brands, with mean time between failures (MTBF) over 1000 hours and annual failure rate below 1.5%, greatly reducing downtime and maintenance losses."
+            - title: "Intelligent energy saving"
+              text: "Dual reduction of energy use and waste: equipped with variable-frequency energy-saving motors and an energy-saving hydraulic circuit, cutting energy consumption by 22% versus traditional models. The feeding system uses four-stage scraping + high-frequency vibration + negative-pressure adsorption, with raw-material filling error ≤0.8%, utilisation over 99%, and over 100 tonnes of raw-material waste cut per year, achieving dual cost savings in energy and materials."
+        - id: "more"
+          label: "More products"
+          jump: "products"
   - model: "QT4-26"
     detail:
       title: "QTJ4-26 Semi-automatic Hollow Cement Brick Making Machine"
