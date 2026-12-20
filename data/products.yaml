@@ -21,6 +21,7 @@ categories:
       - slug: "qt6-15"
         name: "QT6-15 自动水泥液压制砖机"
         url: "/services/automatic-machines/qt6-15/"
+        image: "images/machines/qt6-15.jpg"
       - slug: "qt5-15"
         name: "QT5-15 自动水泥液压制砖机"
         url: "/services/automatic-machines/qt5-15/"

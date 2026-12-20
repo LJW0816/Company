@@ -1,4 +1,73 @@
 machines:
+  - model: "QT6-15"
+    detail:
+      title: "QT6-15 Fully Automatic Brick Making Machine"
+      features:
+        - label: "High-performance hydraulic vibration forming:"
+          text: "Four-column structure with high-pressure hydraulic high-frequency platform vibration ensures high block density and strength."
+        - label: "Wide material range and product versatility:"
+          text: "Compatible with concrete, fly ash, slag, coal gangue and recycled aggregate, producing a variety of block specifications."
+        - label: "Medium-to-high capacity automation:"
+          text: "Designed for medium and large uncured brick plants, balancing capacity, automation efficiency and overall investment cost."
+        - label: "Spu:"
+          text: "QT6-15"
+      brandLabel: "Brand:"
+      brand: "Dingshengda Machinery"
+      quote: "Get a quote"
+      images:
+        - "images/machines/qt6-15.jpg"
+      video: ""
+      tabs:
+        - id: "specs"
+          label: "Specifications"
+          body: "The QT6-15 is broadly similar to the QT5-15: a four-column hydraulic-vibration composite fully automatic uncured brick making machine. With 'high hydraulic pressure + high-frequency platform vibration' at its core, it works with concrete, fly ash, coal gangue, slag and recycled construction aggregate. It efficiently produces standard bricks, hollow blocks, perforated bricks, paving bricks, kerbstones, slope-protection bricks and other building materials in multiple specifications. Focused on medium-to-high capacity, it suits medium-sized uncured brick plants, building-material factories, municipal supporting projects and large construction sites. Balancing brick quality, automation efficiency and overall cost, it is the preferred model for medium-sized investors planning large-scale uncured brick production."
+          specTable:
+            headers: ["Item", "Value"]
+            rows:
+              - ["Type", "Hollow block machine, paving brick machine, interlocking brick machine, kerbstone machine"]
+              - ["Raw materials", "Crushed stone, sand, cement, stone dust and coal ash, cinder, slag, gangue, gravel, perlite and other industrial wastes."]
+              - ["Processing", "Brick production line / brick moulding machine"]
+              - ["Block sizes", "390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*200mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm"]
+              - ["Origin", "Shandong, China"]
+              - ["Key selling points", "High precision, easy operation, long service life and high safety"]
+              - ["Core components", "PLC, pressure vessel, engine, gears, motor, pump, bearings, gearbox"]
+              - ["Weight (KG)", "6500KG"]
+              - ["Voltage", "380V"]
+              - ["Method", "Hydraulic pressure"]
+              - ["Automatic", "Yes"]
+              - ["Size (L*W*H)", "7450*2450*2900mm"]
+              - ["Rated pressure", "16Mpa"]
+              - ["Exciting force", "65KN"]
+              - ["Vibration frequency", "2800-5100 (r/min)"]
+              - ["Main vibration form", "Platform vibration"]
+              - ["Pallet size", "900*700*25mm"]
+              - ["Forming cycle", "15-20 seconds"]
+              - ["Overall power", "32KW"]
+        - id: "application"
+          label: "Applications"
+          items:
+            - title: "Medium-sized uncured brick plants and building-material plants"
+              text: "Produces standard bricks and hollow blocks for self-built houses, real-estate projects and municipal works."
+            - title: "Municipal and landscaping projects"
+              text: "Custom kerbstones, coloured paving bricks and slope-protection bricks for roads, squares and river management."
+            - title: "On-site brick making"
+              text: "Large construction sites can supply bricks nearby, reducing transportation costs and losses."
+            - title: "Special building-material production"
+              text: "Fully utilises fly ash/coal gangue to produce insulation bricks and similar products."
+        - id: "advantages"
+          label: "Advantages"
+          items:
+            - title: "Intelligent and convenient"
+              text: "Equipped with a PLC control system and touch-screen interface, it supports preset production parameters and real-time monitoring of machine status. Even beginners can get started quickly, reducing manual operation difficulty. Every structure is designed around 'efficiency, stability and easy maintenance', ensuring a coherent production process and controllable product quality."
+            - title: "Forming system"
+              text: "High-strength alloy guide sleeves are precision ground and paired with lubrication sets, keeping the upper mould from shifting during pressing, with error within 0.1mm and uniform thickness for every brick."
+            - title: "Hydraulic system"
+              text: "Dual-pump dual-circuit design provides stable oil supply, fast response and avoids sticking during pressing. The main pump handles high-pressure work such as forming and pressing, with output pressure up to 25MPa; the auxiliary pump handles low-pressure operations such as mould opening/closing and feeding-port rotation, with output pressure of 10MPa. The two pumps work independently to avoid power loss and improve response speed."
+            - title: "Fabric system"
+              text: "A rotary fabric feeder distributes material evenly, with adjustable speed to reduce raw-material waste. It also works with materials of different particle sizes (such as fly ash, sand and cement). Pallet distribution speed is adjusted by a variable-frequency motor (10-30r/min); together with an inclined scraper, material is layered into the mould, avoiding local shortages or stacking. Raw-material filling error is kept within ±1%."
+        - id: "more"
+          label: "More products"
+          jump: "products"
   - model: "QT5-15"
     detail:
       title: "QT5-15 Concrete Brick Making Machine"
