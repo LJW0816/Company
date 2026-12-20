@@ -229,6 +229,8 @@ img { max-width: 100%; display: block; }
 .ref-mxd-features { display: flex; flex-direction: column; gap: 18px; }
 .ref-mxd-feature strong { display: block; font-size: 15px; font-weight: 700; color: var(--ink); margin-bottom: 4px; }
 .ref-mxd-feature span { font-size: 14px; line-height: 1.7; color: var(--muted); }
+.ref-mxd-feature--inline { display: flex; align-items: baseline; gap: 8px; }
+.ref-mxd-feature--inline strong { margin-bottom: 0; }
 .ref-mxd-brand { margin-top: 2px; }
 .ref-mxd-brand strong { display: inline; }
 .ref-mxd-quote {

@@ -60,11 +60,11 @@
               <h2 class="ref-mxd-title">{{ $detail.title }}</h2>
               <div class="ref-mxd-rule"></div>
               <div class="ref-mxd-features">
-                {{ range $detail.features }}
-                <div class="ref-mxd-feature">
-                  <strong>{{ .label }}</strong><span>{{ .text }}</span>
-                </div>
-                {{ end }}
+              {{ range $detail.features }}
+              <div class="ref-mxd-feature{{ if hasPrefix .label "Spu" }} ref-mxd-feature--inline{{ end }}">
+                <strong>{{ .label }}</strong><span>{{ .text }}</span>
+              </div>
+              {{ end }}
                 {{ with $detail.brandLabel }}
                 <div class="ref-mxd-feature ref-mxd-brand">
                   <strong>{{ . }}</strong><span>{{ $detail.brand }}</span>
