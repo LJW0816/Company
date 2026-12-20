@@ -156,6 +156,7 @@ machines:
         - "images/machines/qt4-15b.jpg"
       video: ""
       videoInline: "/videos/qt4-15b.mp4"
+      videoPoster: "/images/qt4-15b-video-poster.jpg"
       tabs:
         - id: "specs"
           label: "产品参数"

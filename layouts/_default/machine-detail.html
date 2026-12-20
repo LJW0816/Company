@@ -97,7 +97,7 @@
       </nav>
       {{ with $detail.videoInline }}
       <div class="ref-mxd-inline-video">
-        <video controls preload="none" playsinline>
+        <video controls preload="metadata" playsinline poster="{{ $detail.videoPoster }}">
           <source src="{{ . }}" type="video/mp4" />
         </video>
       </div>

@@ -258,7 +258,7 @@ img { max-width: 100%; display: block; }
 .ref-mxd-tab-link { color: #e9a80c; }
 .ref-mxd-tab-link:hover { color: #cf9507; }
 .ref-mxd-inline-video { margin: 28px 0 4px; }
-.ref-mxd-inline-video video { display: block; width: 100%; max-width: 960px; margin: 0 auto; background: #000; border-radius: 4px; }
+.ref-mxd-inline-video video { display: block; width: 100%; max-width: 1000px; margin: 0 auto; aspect-ratio: 16 / 9; object-fit: cover; background: #000; border-radius: 4px; }
 .ref-mxd-panel { padding: 40px 0 8px; scroll-margin-top: 92px; }
 .ref-mxd-panel h3 { margin: 0 0 16px; font-size: 22px; font-weight: 700; color: var(--ink); }
 .ref-mxd-panel-text { margin: 0 0 20px; font-size: 15px; line-height: 1.9; color: var(--ink); }
