@@ -252,6 +252,60 @@ categories:
               jump: "products"
           images:
             - "images/parts/pallets/black-fiberglass-pallet.jpg"
+      - id: "gmt-steel-edge"
+        title: "Steel-Edge Fiberglass Pallet"
+        detail:
+          title: "GMT Fiberglass Half-Wrapped Steel-Edge Pallet"
+          features:
+            - label: "Localized steel reinforcement:"
+              text: "High-strength steel plates protect the fork-entry sides and the most worn corners."
+            - label: "Lightweight yet durable structure:"
+              text: "The GMT glass-fiber core boosts overall load capacity while keeping weight low."
+            - label: "Cost-performance balance:"
+              text: "Ideal for medium brick machines and mobile or semi-automated production lines."
+            - label: "Spu:"
+              text: "GMT"
+          brandLabel: "Brand:"
+          brand: "Dingshengda Machinery"
+          quote: "Get a quote"
+          tabs:
+            - id: "specs"
+              label: "Specifications"
+              body: "The half-wrapped steel-edge fiber brick pallet is a locally reinforced load-bearing platform optimized for medium-to-heavy brick making. It uses GMT glass-fiber-reinforced polypropylene as the core material, wrapping high-strength steel plates only around high-wear areas such as the fork-entry sides and corners, formed under high pressure and fixed with bolts. It keeps the lightness of ordinary fiberglass pallets while using targeted steel protection to solve weak points, meeting the needs of small and medium automated lines and mobile brick production — the first choice balancing cost and durability."
+              specTable:
+                headers: ["Performance", "Strength", "Quality", "Comparison"]
+                rows:
+                  - ["Rigidity", "Elastic modulus 3.7 GPa", "No deformation", "More rigid than solid wood pallets of the same thickness"]
+                  - ["High load capacity", "Max load 2.0 tons, flexural strength 51.0 MPa", "Withstands high pressure and heavy loads without cracking", "Higher capacity than PVC and solid wood pallets of the same thickness"]
+                  - ["Wear resistance", "Rockwell hardness 70", "Long service life", "Better than plywood and bamboo-wood pallets"]
+                  - ["Impact resistance", "Withstands 20 kJ/m² impact", "Vibration-resistant, drop-resistant, no cracking", "Better than plywood and solid wood pallets"]
+            - id: "application"
+              label: "Applications"
+              items:
+                - title: "Large, medium & small brick plants"
+                  text: "Ideal for decentralized brick-making projects, working continuously with all types of brick machine lines."
+                - title: "Large building-material factories"
+                  text: "Suited to batch production of bricks, with stable carrying capacity and high handling efficiency."
+                - title: "Steam curing lines"
+                  text: "Withstands high temperature and humidity, fits steam curing, and resists deformation and aging."
+                - title: "High-altitude / high-temperature areas"
+                  text: "Strong weather resistance; dimensions and performance stay stable from -40℃ to 80℃."
+            - id: "advantages"
+              label: "Advantages"
+              items:
+                - title: "Targeted reinforcement"
+                  text: "Half-wrapped steel edges reinforce only the high-stress, impact-prone edges (such as the long sides at the infeed and outfeed), precisely solving edge cracking, separation and wear of pure fiber pallets — the core contact areas of friction between pallet and equipment. During brick pressing and machine handling, steel edge protection extends edge life by 2-3 times, greatly reducing loss from pallet scrapping due to edge damage."
+                - title: "Balanced rigidity"
+                  text: "Combining fiber with steel raises the pallet's overall bending strength by 10%-15%. It resists bending and deformation under heavy loads, meeting production loads while avoiding the heavy and impractical result of over-steeling."
+                - title: "Higher cost performance"
+                  text: "Compared with fully wrapped steel-edge pallets, the half-wrapped version uses only 1/3-1/2 of the steel, with a purchase price between pure fiber and fully wrapped pallets, saving 20%-30% versus fully wrapped ones. After edge reinforcement, the pallet lasts more than twice as long as pure fiber pallets, needing no frequent replacement and reducing downtime and changeover loss. Long-term combined cost is only 60%-70% of pure fiber pallets."
+                - title: "Weather and corrosion resistance"
+                  text: "The fiber core (made of glass fiber and resin) resists slurry erosion and moisture deformation, while steel edges are galvanized or painted for corrosion resistance. Even in outdoor storage, hot humid workshops or coastal high-salt environments, it will not rust, corrode or age, with wide temperature adaptability (-30℃-75℃). Brick plants in different climates can use it stably without extra maintenance."
+            - id: "more"
+              label: "More products"
+              jump: "products"
+          images:
+            - "images/parts/pallets/steel-edge-pallet.jpg"
   - id: others
     title: "Other Equipment"
     bg: "images/parts/others-card-bg.jpg"
