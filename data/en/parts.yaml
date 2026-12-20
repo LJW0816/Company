@@ -166,7 +166,6 @@ categories:
   - id: others
     title: "Other Equipment"
     bg: "images/parts/others-card-bg.jpg"
-    intro: "Auxiliary equipment and custom molds for the brick machine line, covering palletizing, face-feeding and board-feeding to keep the whole line running smoothly."
     products:
       - name: "Palletizer"
         model: "For all brick machine models"

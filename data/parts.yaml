@@ -166,7 +166,6 @@ categories:
   - id: others
     title: "其他设备"
     bg: "images/parts/others-card-bg.jpg"
-    intro: "配套砖机生产线的辅助设备与定制模具，覆盖码垛、面料、送板等工序，让整条线运转更顺畅。"
     products:
       - name: "码垛机"
         model: "配套各型号砖机"
