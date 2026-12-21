@@ -1,29 +1,124 @@
 machines:
-  - model: "QT15-15"
+  - model: "QT8-15"
     detail:
-      title: "QT15-15 Automatic Cement Hydraulic Brick Making Machine"
-      features: []
+      title: "QT8-15 Fully Automatic Concrete Brick Making Machine"
+      features:
+        - label: "Heavy-duty fully automatic system:"
+          text: "Integrated electromechanical hydraulics with PLC intelligent control for stable, continuous production."
+        - label: "Advanced vibration-pressure forming:"
+          text: "Vertical directional vibration ensures high brick density, consistent quality and stable strength."
+        - label: "Large-scale high-efficiency production:"
+          text: "Designed for large-scale production of multiple block types, improving efficiency while supporting energy-saving and environmentally friendly manufacturing."
+        - label: "Spu:"
+          text: "QT8-15"
       brandLabel: "Brand:"
       brand: "Dingshengda Machinery"
       quote: "Get a quote"
-      images: []
+      images:
+        - "images/machines/qt8-15.jpg"
+      video: ""
+      tabs:
+        - id: "specs"
+          label: "Specifications"
+          body: "The fully automatic QT8-15 brick making machine is an electromechanical-hydraulic integrated fully automatic hydraulic block forming machine. It is a heavy-duty brick making system combining efficient production, intelligent control, energy saving and environmental protection. Using PLC intelligent control and vertical directional vibration-pressure forming technology, it is designed for large building-material producers, engineering construction supporting plants and new wall-material processing factories. It enables automated mass production of various products such as uncured bricks, permeable bricks, pavement bricks, hollow blocks and slope-protection bricks. As a core piece of equipment replacing traditional brick-making processes, it improves production efficiency and product quality."
+          specTable:
+            headers: ["Item", "Value"]
+            rows:
+              - ["Type", "Hollow block machine, paving brick machine, interlocking brick machine, kerbstone machine"]
+              - ["Raw materials", "Crushed stone, sand, cement, stone dust and coal ash, cinder, slag, gangue, gravel, perlite and other industrial wastes."]
+              - ["Processing", "Brick production line / brick moulding machine"]
+              - ["Block sizes", "390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*200mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm"]
+              - ["Origin", "Shandong, China"]
+              - ["Key selling points", "High precision, easy operation, long service life and high safety"]
+              - ["Core components", "PLC, pressure vessel, engine, gears, motor, pump, bearings, gearbox"]
+              - ["Weight (KG)", "9800KG"]
+              - ["Voltage", "380V"]
+              - ["Method", "Hydraulic pressure"]
+              - ["Automatic", "Yes"]
+              - ["Size (L*W*H)", "8300*2800*2900mm"]
+              - ["Rated pressure", "21Mpa"]
+              - ["Exciting force", "85KN"]
+              - ["Vibration frequency", "2800-5100 (r/min)"]
+              - ["Main vibration form", "Platform vibration"]
+              - ["Pallet size", "950*900*25mm"]
+              - ["Forming cycle", "15-20 seconds"]
+              - ["Overall power", "51KW"]
+        - id: "application"
+          label: "Applications"
+          items:
+            - title: "Large building-material producers"
+              text: "Automated mass production of uncured bricks, permeable bricks, pavement bricks, hollow blocks and slope-protection bricks."
+            - title: "Engineering construction supporting plants"
+              text: "Supplies paving bricks, kerbstones and slope-protection bricks for roads, squares and municipal projects."
+            - title: "New wall-material processing factories"
+              text: "Uses cinder, slag and gangue to produce new wall materials, supporting environmentally friendly manufacturing."
+        - id: "advantages"
+          label: "Advantages"
+          items:
+            - title: "High-efficiency production"
+              text: "Automated mass production replaces traditional brick-making processes, significantly improving efficiency and product consistency."
+            - title: "Intelligent control"
+              text: "PLC intelligent control combined with vertical directional vibration-pressure forming ensures high brick density and stable quality."
+            - title: "Energy saving and environmental protection"
+              text: "Processes a variety of industrial wastes while balancing energy saving and environmental goals, ideal for new wall-material production."
+        - id: "more"
+          label: "More products"
+          jump: "products"
+  - model: "QT15-15"
+    detail:
+      title: "QT15-15 New Industrial Fully Automatic Hydraulic Brick Making Equipment"
+      features:
+        - label: "Flagship fully automatic system:"
+          text: "Deep integration of mechanical, electrical and hydraulic systems with PLC intelligent control ensures high output and stable production."
+        - label: "High-precision vibration and pressure forming:"
+          text: "Strong vertical vibration combined with high-pressure composite forming produces dense, uniform blocks."
+        - label: "Wide material compatibility and multi-spec output:"
+          text: "Processes cement-based materials and a high proportion of industrial solid waste, producing 90+ types of uncured bricks for building, municipal, water conservancy and environmental projects."
+        - label: "Spu:"
+          text: "QT15-15"
+      brandLabel: "Brand:"
+      brand: "Dingshengda Machinery"
+      quote: "Get a quote"
+      images:
+        - "images/machines/qt15-15.jpg"
       video: ""
       videoInline: "/videos/qt15-15.mp4"
       videoPoster: "/images/qt15-15-video-poster.jpg"
       tabs:
         - id: "specs"
           label: "Specifications"
-          body: "Detailed equipment specifications to be added."
+          body: "The QT15-15 is a flagship fully automatic hydraulic forming machine designed for large-scale production. It integrates mechanical, electrical and hydraulic technology with PLC intelligent control, using vertical directional vibration and high-pressure composite forming as its core process. Its capacity and stability are a significant upgrade over the QT12-15, adapting to cement-based raw materials and a high proportion of industrial solid waste. It produces 90+ types of uncured bricks and is a core machine for large brick plants, national solid waste resource demonstration projects and cross-city infrastructure supporting production. It is widely used for large-scale material supply in building, municipal engineering, water conservancy and environmental protection."
         - id: "application"
           label: "Applications"
           items:
-            - title: "Application scope"
-              text: "Equipment application scenarios to be added."
+            - title: "Medium-sized uncured brick and building-material plants"
+              text: "Produces standard bricks and hollow blocks for self-built housing, real estate projects and municipal works."
+            - title: "Municipal and landscape engineering"
+              text: "Customizes kerbstones, colored paving tiles and wall protection bricks for roads, squares and river management."
+            - title: "On-site brick production"
+              text: "Large construction sites can produce bricks nearby to reduce transportation and cost losses."
+            - title: "Special building-material production"
+              text: "Fully utilizes fly ash and coal gangue to produce insulation bricks and more."
         - id: "advantages"
           label: "Advantages"
           items:
-            - title: "Equipment advantages"
-              text: "Equipment advantages to be added."
+            - title: "Full-process automation without interruption"
+              text: "From automatic raw-material measurement and feeding, multi-stage uniform distribution, high-pressure forming and automatic green-brick transport, to seamless connection with intelligent palletizing and maintenance, the whole process runs continuously without operators. Compared with traditional manual assistance, production efficiency is increased by 60%, while key operating positions are reduced and costs are significantly lowered."
+            - title: "Ultra-high-strength structure and configuration"
+              text: "The body is integrally welded from Q345 high-strength steel plate, with double reinforcing ribs added to key load-bearing parts, increasing deformation resistance by 50% over ordinary models. Core hydraulic components (pump, valves, cylinders) are selected from international top brands, and seals use high-pressure fluororubber. The mean time between failures (MTBF) exceeds 1,200 hours, with an annual failure rate below 1%, greatly reducing economic losses from maintenance downtime."
+            - title: "Upgraded wear resistance and service life"
+              text: "Mould surfaces receive a three-fold oxidation + chromium + nano-coating treatment with hardness above HRC62. Pallets are made of high-chromium wear-resistant cast iron (15% content), and conveyor belts use 18 mm thick, tear-resistant and anti-aging rubber. Under normal use, the replacement cycle of wear parts is extended by 60% over ordinary models, and annual maintenance cost is reduced by 40%."
+            - title: "Optimized energy use and efficiency"
+              text: "Equipped with frequency-regulated motors and energy-saving hydraulic circuits, energy consumption is 25% lower than conventional models. The feeding system uses a four-fold design of five-stage screening + high-frequency vibration + negative-pressure adsorption + automatic feeding, with raw-material filling error within 0.5% and utilization above 99.5%, cutting more than 1,500 tons of raw-material waste per year and achieving dual cost savings in energy and materials to boost core competitiveness."
+        - id: "faq"
+          label: "FAQ"
+          items:
+            - title: "What raw materials does the QT15-15 accept?"
+              text: "It handles cement-based materials and a high proportion of industrial solid waste such as fly ash, coal gangue and slag."
+            - title: "What brick types can it produce?"
+              text: "More than 90 types of uncured bricks, including standard bricks, hollow blocks, kerbstones, colored paving tiles and slope-protection bricks."
+            - title: "How automated is the machine?"
+              text: "Deep mechanical-electrical-hydraulic integration with PLC control enables uninterrupted operation from feeding to palletizing."
         - id: "more"
           label: "More products"
           jump: "products"

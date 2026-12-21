@@ -1,5 +1,5 @@
 ---
-title: "QT15-15 自动水泥液压制砖机"
+title: "QT15-15 新型工业全自动液压制砖设备"
 layout: "machine-detail"
 category: "automatic"
 model: "QT15-15"

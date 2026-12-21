@@ -1,5 +1,5 @@
 ---
-title: "QT8-15 Automatic Cement Hydraulic Brick Making Machine"
+title: "QT8-15 Fully Automatic Concrete Brick Making Machine"
 layout: "machine-detail"
 category: "automatic"
 model: "QT8-15"
