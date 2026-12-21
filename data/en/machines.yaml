@@ -331,6 +331,77 @@ machines:
         - id: "more"
           label: "More products"
           jump: "products"
+  - model: "QT10-15"
+    detail:
+      title: "QT10-15 Custom Brick Making Machine"
+      features:
+        - label: "Medium-to-large fully automatic system:"
+          text: "Mechanical-electrical-hydraulic integration with PLC control delivers stable, high-capacity production."
+        - label: "High-precision hydraulic vibration forming:"
+          text: "Vertical vibration combined with high-pressure forming ensures uniform, high-quality blocks."
+        - label: "Wide material compatibility and output:"
+          text: "Processes cement-based materials, fly ash, construction waste and other industrial solids, producing 60+ types of uncured bricks for building, municipal and infrastructure projects."
+        - label: "Spu:"
+          text: "QT10-15"
+      brandLabel: "Brand:"
+      brand: "Dingshengda Machinery"
+      quote: "Get a quote"
+      images:
+        - "images/machines/qt10-15.jpg"
+      video: ""
+      tabs:
+        - id: "specs"
+          label: "Specifications"
+          body: "The QT10-15 is a medium-to-large fully automatic hydraulic block forming machine designed for large-scale production. It integrates mechanical-electrical-hydraulic technology and PLC intelligent control, with vertical directional vibration and high-pressure composite forming at its core. Focused on high capacity, high precision and wide adaptability, it works with cement-based materials, construction waste, fly ash and other industrial solid waste. It can rapidly produce over 60 types of uncured bricks and is the preferred model for large brick plants, solid-waste recycling projects and infrastructure supporting large-scale production. It widely meets the bulk material supply needs of building, municipal engineering, water conservancy, environmental protection and landscaping."
+          specTable:
+            headers: ["Item", "Value"]
+            rows:
+              - ["Type", "Hollow block machine, paving brick machine, interlocking brick machine, kerbstone machine"]
+              - ["Raw materials", "Crushed stone, sand, cement, stone dust and coal ash, cinder, slag, gangue, gravel, perlite and other industrial wastes."]
+              - ["Processing", "Brick production line / brick moulding machine"]
+              - ["Brick size", "390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*200mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm"]
+              - ["Origin", "Shandong, China"]
+              - ["Key selling points", "High precision, easy operation, long service life, high safety"]
+              - ["Core components", "PLC, pressure vessel, engine, gear, motor, pump, bearing, gearbox"]
+              - ["Weight (KG)", "10000KG"]
+              - ["Voltage", "380V"]
+              - ["Method", "Hydraulic pressure"]
+              - ["Automatic", "Yes"]
+              - ["Size (L*W*H)", "9350*3000*2900mm"]
+              - ["Rated pressure", "21Mpa"]
+              - ["Exciting force", "110KN"]
+              - ["Vibration frequency", "2800-5100 (r/min)"]
+              - ["Main vibration form", "Platform vibration"]
+              - ["Pallet size", "1100*900*35mm"]
+              - ["Forming cycle", "15-20 s"]
+              - ["Total power", "67KW"]
+        - id: "application"
+          label: "Applications"
+          items:
+            - title: "Medium-sized uncured brick and building-material plants"
+              text: "Produces standard bricks and hollow blocks for self-built housing, real estate projects and municipal works."
+            - title: "Municipal and landscape engineering"
+              text: "Customizes kerbstones, colored paving tiles and slope-protection bricks for roads, squares and river management."
+            - title: "On-site brick production"
+              text: "Large construction sites can produce bricks nearby to reduce transportation and cost losses."
+            - title: "Special building-material production"
+              text: "Fully utilizes fly ash and coal gangue to produce insulation bricks and more."
+        - id: "advantages"
+          label: "Advantages"
+          items:
+            - title: "Continuous operation without interruption"
+              text: "The conveying system is precisely matched with the forming host and palletizer, enabling a seamless flow from raw-material distribution and pressure forming to brick transport and automatic palletizing, with no manual handling breaks. Compared with traditional models, actual production efficiency is increased by over 40%."
+            - title: "High production efficiency"
+              text: "Supports mould changes to produce more than 20 brick types, including standard bricks, hollow bricks (max bore 120 mm), permeable bricks (permeability coefficient ≥1.0×10⁻²m/s), kerbstones and slope-protection bricks. Mould change takes only 25 minutes, with flexible switching between building masonry, municipal roads and water resource protection."
+            - title: "Strong raw-material compatibility"
+              text: "Adapts to gravel, fly ash, recycled construction aggregate, slag and other materials. Raw-material particle size is within ≤8 mm, moisture content 8%-18%, and solid-waste mixing ratio up to 60%, reducing raw-material cost while meeting environmental requirements."
+            - title: "High reliability of structure and components"
+              text: "The body is integrally welded from Q345 high-strength steel, increasing deformation resistance by 30% over ordinary steel. Core components such as hydraulic pumps and motors come from international top brands, with mean time between failures (MTBF) over 800 hours and an annual failure rate below 2%, significantly reducing maintenance downtime."
+            - title: "Low energy and raw-material loss"
+              text: "Equipped with an energy-saving drive system, energy consumption is 18% lower than traditional models. The feeding system uses three-stage screening and high-frequency vibration, with raw-material filling error within ±1% and utilization above 98%, effectively reducing energy and material waste in production."
+        - id: "more"
+          label: "More products"
+          jump: "products"
   - model: "QT12-15"
     detail:
       title: "QT12-15 Fully Automatic Hydraulic Brick Making Machine"
