@@ -540,6 +540,72 @@ machines:
         - id: "more"
           label: "More products"
           jump: "products"
+  - model: "QT4-35"
+    detail:
+      title: "QTJ4-35 Semi-automatic Brick Making Machine for Cement Brick Forming"
+      features:
+        - label: "Fully automatic intelligent control:"
+          text: "The PLC system enables fully automatic pallet feeding, material distribution, forming and block output."
+        - label: "Stable hydraulic and vibration forming:"
+          text: "Combines hydraulic drive with vibration technology to ensure stable block quality."
+        - label: "Efficient and user-friendly production:"
+          text: "Designed for small and medium-sized factories, balancing high efficiency with easy operation."
+        - label: "Spu:"
+          text: "QTJ4-35"
+      brandLabel: "Brand:"
+      brand: "Dingshengda Machinery"
+      quote: "Get a quote"
+      images:
+        - "images/machines/qt4-35.jpg"
+      video: ""
+      tabs:
+        - id: "specs"
+          label: "Specifications"
+          body: "The QTJ4-35 semi-automatic brick making machine is an uncured brick device designed for small and medium-sized block plants and building-material processors. It produces various building components such as hollow bricks, standard bricks, perforated bricks and permeable bricks. Whether for rural self-built housing, urban infrastructure material supply or large-scale production by small building-material enterprises, it meets needs with flexible and stable performance, requiring no complex infrastructure investment and starting production quickly."
+          specTable:
+            headers: ["Item", "Value"]
+            rows:
+              - ["Type", "Hollow block machine, paving brick machine, interlocking brick machine, kerbstone machine"]
+              - ["Raw materials", "Crushed stone, sand, cement, stone dust and coal ash, cinder, slag, gangue, gravel, perlite and other industrial wastes."]
+              - ["Processing", "Brick production line / brick moulding machine"]
+              - ["Brick size", "390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*200mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm"]
+              - ["Origin", "Shandong, China"]
+              - ["Key selling points", "High precision, easy operation, long service life, high safety"]
+              - ["Core components", "Control cabinet, pressure vessel, engine, gear, motor, pump, bearing, gearbox"]
+              - ["Weight (KG)", "3200KG"]
+              - ["Voltage", "380V customized"]
+              - ["Method", "Mechanical vibration"]
+              - ["Automatic", "Yes"]
+              - ["Size (L*W*H)", "5600*2240*2400mm"]
+              - ["Exciting force", "50KN"]
+              - ["Vibration frequency", "3500 (r/min)"]
+              - ["Main vibration form", "Platform vibration"]
+              - ["Pallet size", "900*550*22mm"]
+              - ["Forming cycle", "25 s"]
+              - ["Total power", "20.6KW"]
+        - id: "application"
+          label: "Applications"
+          items:
+            - title: "Small building-material plants / individual brick yards"
+              text: "Serves county and rural markets, producing standard bricks and hollow bricks to meet housing and rural infrastructure needs. Suitable for producers with limited capital, moderate capacity and lower site and labor requirements."
+            - title: "On-site brick production at construction sites"
+              text: "Deployed on site to produce concrete bricks and other engineering bricks, reducing transportation costs and adapting to construction schedules. It can also process construction waste into recycled bricks, meeting environmental and efficiency needs."
+            - title: "Custom special bricks"
+              text: "With flexible mould changes, it handles small-scale custom brick production that fully automated lines cannot cover, meeting special specifications and shapes and complementing large-scale production."
+        - id: "advantages"
+          label: "Advantages"
+          items:
+            - title: "Easy operation"
+              text: "Uses semi-automatic control with core operations (pressing and demoulding) completed automatically. Handling of raw materials, fabric and bricks requires manual assistance with no special skills. An ordinary person can work independently after one hour of training, lowering the barrier to physical labor."
+            - title: "Strong cost control"
+              text: "The body is made of economical steel and core components come from mature domestic brands. Overall purchase cost is over 40% lower than fully automatic models, with lower energy consumption."
+            - title: "Flexible adaptation to multiple scenarios"
+              text: "Supports mould changes for standard bricks, hollow bricks, small permeable bricks and more. Mould change takes about 15 minutes, and products can be adjusted flexibly to order needs. With a small footprint (about 15 m²), it suits small factories, village yards and small workshops."
+            - title: "Production adaptability"
+              text: "Each forming cycle takes 25 seconds, with an output of about 3,000 standard bricks per hour and over 22,000 bricks per 8-hour day, a medium-level capacity."
+        - id: "more"
+          label: "More products"
+          jump: "products"
   - model: "QT4-40"
     detail:
       title: "QTJ4-40 Semi-automatic Brick Making Machine"
