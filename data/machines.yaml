@@ -493,6 +493,8 @@ machines:
       images:
         - "images/machines/qt4-26.jpg"
       video: ""
+      videoInline: "/videos/qt4-26.mp4"
+      videoPoster: "/images/qt4-26-video-poster.jpg"
       tabs:
         - id: "specs"
           label: "产品参数"
