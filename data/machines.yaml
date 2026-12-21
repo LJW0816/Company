@@ -486,7 +486,9 @@ machines:
       quote: "获取报价"
       images:
         - "images/machines/qt4-40.jpg"
-      video: "/videos/qt4-40.mp4"
+      video: ""
+      videoInline: "/videos/qt4-40.mp4"
+      videoPoster: "/images/qt4-40-video-poster.jpg"
       tabs:
         - id: "specs"
           label: "产品参数"
