@@ -349,6 +349,8 @@ machines:
       images:
         - "images/machines/qt12-15-detail.jpg"
       video: ""
+      videoInline: "/videos/qt12-15.mp4"
+      videoPoster: "/images/qt12-15-video-poster.jpg"
       tabs:
         - id: "specs"
           label: "产品参数"
