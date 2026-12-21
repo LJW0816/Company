@@ -37,6 +37,7 @@ categories:
       - slug: "qt4-25"
         name: "QT4-25 全自动水泥液压制砖机"
         url: "/services/automatic-machines/qt4-25/"
+        image: "images/machines/qt4-25.jpg"
   - id: semi
     title: "半自动机械"
     url: "/services/semi-automatic-machines/"

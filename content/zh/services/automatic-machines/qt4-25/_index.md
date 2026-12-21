@@ -1,5 +1,5 @@
 ---
-title: "QT4-25 全自动水泥液压制砖机"
+title: "QTJ4-25半自动制砖机，用于水泥砖成型"
 layout: "machine-detail"
 category: "automatic"
 model: "QT4-25"
