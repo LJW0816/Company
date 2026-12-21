@@ -176,25 +176,26 @@
     if (next) next.addEventListener('click', function () { show(idx + 1); });
   });
 
-  // ---------- 搅拌机详情：标签栏锚点跳转 + 选中态 ----------
-  var mxdTabs = Array.prototype.slice.call(document.querySelectorAll('.ref-mxd-tab'));
-  if (mxdTabs.length) {
-    mxdTabs.forEach(function (tab) {
+  // ---------- 搅拌机/设备详情：标签栏锚点跳转 + 选中态（按 panel 独立） ----------
+  document.querySelectorAll('.ref-mxd-tabs').forEach(function (tabsNav) {
+    var tabs = Array.prototype.slice.call(tabsNav.querySelectorAll('.ref-mxd-tab'));
+    // 只处理带锚点的标签，"更多产品"跳转链接不参与选中态
+    var anchorTabs = tabs.filter(function (t) { return (t.getAttribute('href') || '').indexOf('#') === 0; });
+    anchorTabs.forEach(function (tab) {
       tab.addEventListener('click', function () {
-        mxdTabs.forEach(function (t) { t.classList.toggle('is-active', t === tab); });
+        anchorTabs.forEach(function (t) { t.classList.toggle('is-active', t === tab); });
       });
     });
-    var firstTab = mxdTabs[0];
-    firstTab.classList.add('is-active');
+    if (anchorTabs.length) anchorTabs[0].classList.add('is-active');
     var mxdHash = window.location.hash;
     if (mxdHash) {
-      var matched = mxdTabs.querySelector('[href="' + mxdHash + '"]');
+      var matched = tabsNav.querySelector('[href="' + mxdHash + '"]');
       if (matched) {
-        mxdTabs.forEach(function (t) { t.classList.remove('is-active'); });
+        anchorTabs.forEach(function (t) { t.classList.remove('is-active'); });
         matched.classList.add('is-active');
       }
     }
-  }
+  });
 
   // ---------- 产品目录：左右分类切换 ----------
   var catLinks = Array.prototype.slice.call(document.querySelectorAll('.ref-cat-link'));

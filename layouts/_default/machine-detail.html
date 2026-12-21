@@ -5,152 +5,39 @@
   {{ $catID := .Params.category }}
   {{ $cat := dict }}
   {{ range $products.categories }}{{ if eq .id $catID }}{{ $cat = . }}{{ end }}{{ end }}
-  {{ $base := "/services/" }}{{ if $en }}{{ $base = "/en/services/" }}{{ end }}
   {{ $productsURL := "/services/" }}{{ if $en }}{{ $productsURL = "/en/services/" }}{{ end }}
-
-  {{/* Find machine detail by model */}}
-  {{ $machine := dict }}
-  {{ $model := .Params.model }}
-  {{ range $machines.machines }}{{ if eq .model $model }}{{ $machine = . }}{{ end }}{{ end }}
-  {{ $detail := $machine.detail }}
+  {{ $currentModel := .Params.model }}
 
   <section class="ref-section ref-mdetail">
     <div class="ref-container">
       <nav class="ref-pcat-nav" aria-label="{{ if $en }}Machine categories{{ else }}设备分类{{ end }}">
-        <a href="{{ $base }}">{{ if $en }}All products{{ else }}所有产品{{ end }}</a>
+        <a href="{{ $productsURL }}">{{ if $en }}All products{{ else }}所有产品{{ end }}</a>
         {{ range $products.categories }}
-        <a href="{{ $base }}#cat-{{ .id }}"{{ if eq .id $catID }} class="is-active"{{ end }}>{{ .title }}</a>
+        <a href="{{ $productsURL }}#cat-{{ .id }}"{{ if eq .id $catID }} class="is-active"{{ end }}>{{ .title }}</a>
         {{ end }}
       </nav>
 
-      {{ if $detail }}
-      <div class="ref-mxd-wrap" style="margin-top:30px;">
-        <div class="ref-mxd-gallery" data-mixer-gallery>
-          {{ $imgCount := len $detail.images }}
-          {{ $total := $imgCount }}{{ if $detail.video }}{{ $total = add $imgCount 1 }}{{ end }}
-          {{ if gt $total 0 }}
-          <div class="ref-mxd-stage">
-            {{ range $j, $img := $detail.images }}
-            {{ $res := resources.Get $img }}
-            <img class="ref-mxd-main{{ if eq $j 0 }} is-active{{ end }}" data-mixer-main="{{ $j }}" src="{{ $res.RelPermalink }}" alt="{{ $detail.title }}" {{ if eq $j 0 }}fetchpriority="high"{{ else }}loading="lazy"{{ end }} decoding="async" />
+      <div class="ref-catalog-layout">
+        <aside class="ref-catalog-side">
+          <nav class="ref-cat-nav" aria-label="{{ $cat.title }}">
+            {{ range $cat.devices }}
+            <a class="ref-cat-link{{ if eq (upper .slug) $currentModel }} is-active{{ end }}" href="#cat-{{ .slug }}" data-cat="{{ .slug }}">{{ .name }}</a>
             {{ end }}
-            {{ with $detail.video }}
-            <video class="ref-mxd-main ref-mxd-video-main" data-mixer-main="{{ $imgCount }}" controls preload="none" playsinline>
-              <source src="{{ . }}" type="video/mp4" />
-            </video>
-            {{ end }}
-            {{ if gt $total 1 }}
-            <button class="ref-mxd-arrow ref-mxd-prev" type="button" data-mixer-prev aria-label="Previous">‹</button>
-            <button class="ref-mxd-arrow ref-mxd-next" type="button" data-mixer-next aria-label="Next">›</button>
-            {{ end }}
-          </div>
-          {{ if gt $total 1 }}
-          <div class="ref-mxd-thumbs">
-            {{ range $j, $img := $detail.images }}
-            {{ $res := resources.Get $img }}
-            <button class="ref-mxd-thumb{{ if eq $j 0 }} is-active{{ end }}" type="button" data-mixer-thumb="{{ $j }}" aria-label="Photo {{ add $j 1 }}">
-              <img src="{{ $res.RelPermalink }}" alt="" loading="lazy" decoding="async" />
-            </button>
-            {{ end }}
-            {{ if $detail.video }}
-            <button class="ref-mxd-thumb ref-mxd-thumb-video" type="button" data-mixer-thumb="{{ $imgCount }}" aria-label="{{ if $en }}Video{{ else }}视频{{ end }}">
-              <span class="ref-mxd-thumb-play">▶</span>
-            </button>
-            {{ end }}
-          </div>
-          {{ end }}
-          {{ else }}
-          <div class="ref-mxd-stage">
-            <span class="ref-mxd-ph">{{ if $en }}Photo to be added{{ else }}图片待添加{{ end }}</span>
-          </div>
+          </nav>
+        </aside>
+
+        <div class="ref-catalog-main">
+          {{ range $cat.devices }}
+          {{ $devModel := upper .slug }}
+          {{ $panelID := .slug }}
+          {{ $imgs := slice }}{{ if .image }}{{ $imgs = $imgs | append .image }}{{ end }}
+          {{ $quote := "获取报价" }}{{ if $en }}{{ $quote = "Get a quote" }}{{ end }}
+          {{ $detail := dict "title" .name "images" $imgs "features" (slice) "tabs" (slice) "quote" $quote }}
+          {{ range $machines.machines }}{{ if eq .model $devModel }}{{ $detail = .detail }}{{ end }}{{ end }}
+          {{ partial "machine-detail-panel.html" (dict "model" $devModel "detail" $detail "en" $en "productsURL" $productsURL "panelID" $panelID "active" (eq $devModel $currentModel)) }}
           {{ end }}
         </div>
-
-        <div class="ref-mxd-info">
-          <h1 class="ref-mxd-title">{{ $detail.title }}</h1>
-          <div class="ref-mxd-rule"></div>
-          <div class="ref-mxd-features">
-            {{ range $detail.features }}
-            <div class="ref-mxd-feature{{ if hasPrefix .label "Spu" }} ref-mxd-feature--inline{{ end }}">
-              <strong>{{ .label }}</strong><span>{{ .text }}</span>
-            </div>
-            {{ end }}
-            {{ with $detail.brandLabel }}
-            <div class="ref-mxd-feature ref-mxd-brand">
-              <strong>{{ . }}</strong><span>{{ $detail.brand }}</span>
-            </div>
-            {{ end }}
-          </div>
-          <a class="ref-mxd-quote" href="{{ if $en }}/en/contact/{{ else }}/contact/{{ end }}">{{ $detail.quote }}</a>
-        </div>
       </div>
-
-      {{ with $detail.tabs }}
-      <nav class="ref-mxd-tabs" aria-label="{{ if $en }}Product details{{ else }}产品详情{{ end }}">
-        {{ range . }}
-        {{ if eq .jump "products" }}
-        <a class="ref-mxd-tab ref-mxd-tab-link" href="{{ $productsURL }}">{{ .label }} →</a>
-        {{ else }}
-        <a class="ref-mxd-tab" href="#mxd-{{ $model }}-{{ .id }}">{{ .label }}</a>
-        {{ end }}
-        {{ end }}
-      </nav>
-      {{ with $detail.videoInline }}
-      <div class="ref-mxd-inline-video">
-        <video controls preload="metadata" playsinline poster="{{ $detail.videoPoster }}">
-          <source src="{{ . }}" type="video/mp4" />
-        </video>
-      </div>
-      {{ end }}
-      {{ range $detail.tabs }}
-      {{ if ne .jump "products" }}
-      <section class="ref-mxd-panel" id="mxd-{{ $model }}-{{ .id }}">
-        <h3>{{ .label }}</h3>
-        {{ with .items }}
-        <ul class="ref-mxd-item-list">
-          {{ range . }}
-          <li class="ref-mxd-item"><strong class="ref-mxd-item-title">{{ .title }}</strong><span class="ref-mxd-item-text">{{ .text }}</span></li>
-          {{ end }}
-        </ul>
-        {{ else }}
-        {{ with .body }}<p class="ref-mxd-panel-text">{{ . }}</p>{{ end }}
-        {{ with .specTable }}
-        <div class="ref-mxd-spec-table-wrap">
-          <table class="ref-mxd-spec-table">
-            <thead>
-              <tr>{{ range .headers }}<th>{{ . }}</th>{{ end }}</tr>
-            </thead>
-            <tbody>
-              {{ range .rows }}
-              <tr>{{ range . }}<td>{{ . }}</td>{{ end }}</tr>
-              {{ end }}
-            </tbody>
-          </table>
-        </div>
-        {{ end }}
-        {{ end }}
-      </section>
-      {{ end }}
-      {{ end }}
-      {{ end }}
-
-      {{ else }}
-      {{ $slug := lower $model }}
-      {{ $imgPath := "" }}
-      {{ range $products.categories }}{{ range .devices }}{{ if eq .slug $slug }}{{ $imgPath = .image }}{{ end }}{{ end }}{{ end }}
-      <div class="ref-mdetail-wrap">
-        <div class="ref-mdetail-media">
-          {{ if $imgPath }}{{ $res := resources.Get $imgPath }}<img src="{{ $res.RelPermalink }}" alt="{{ .Title }}" />{{ else }}<span class="ref-mdetail-ph">{{ if $en }}Photo to be added{{ else }}图片待添加{{ end }}</span>{{ end }}
-        </div>
-        <div class="ref-mdetail-info">
-          <h1 class="ref-mdetail-title">{{ .Title }}</h1>
-          <div class="ref-rule"></div>
-          {{ with .Params.model }}<p class="ref-mdetail-model"><strong>{{ if $en }}Model{{ else }}型号{{ end }}：</strong>{{ . }}</p>{{ end }}
-          <p class="ref-mdetail-empty">{{ if $en }}Product details to be added{{ else }}设备详细内容待添加{{ end }}</p>
-          <a class="ref-mxd-quote" href="{{ if $en }}/en/contact/{{ else }}/contact/{{ end }}">{{ if $en }}Get a quote{{ else }}获取报价{{ end }}</a>
-        </div>
-      </div>
-      {{ end }}
     </div>
   </section>
 
