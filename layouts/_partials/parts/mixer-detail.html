@@ -24,7 +24,7 @@
           <a class="ref-cat-link{{ if eq $i 0 }} is-active{{ end }}" href="#cat-{{ $t.id }}" data-cat="{{ $t.id }}">{{ $t.title }}</a>
           {{ end }}
           {{ with $cat.extraLabel }}
-          <span class="ref-cat-extra">{{ . }}</span>
+          <a class="ref-cat-link ref-cat-link--extra" href="#cat-{{ $cat.id }}-video" data-cat="{{ $cat.id }}-video">{{ . }}</a>
           {{ end }}
         </nav>
       </aside>
@@ -119,6 +119,43 @@
           {{ end }}
           {{ end }}
           {{ end }}
+        </div>
+        {{ end }}
+        {{ with $cat.extraLabel }}
+        <div class="ref-cat-panel" id="cat-{{ $cat.id }}-video" data-panel="{{ $cat.id }}-video">
+          <div class="ref-mxd-wrap">
+            <div class="ref-mxd-gallery">
+              <div class="ref-mxd-stage">
+                {{ with $cat.extraVideo }}
+                <video class="ref-mxd-video-main" controls preload="metadata" playsinline{{ with $cat.extraVideoPoster }} poster="{{ . }}"{{ end }}>
+                  <source src="{{ . }}" type="video/mp4" />
+                </video>
+                {{ else }}
+                <div class="ref-mxd-video-drop">
+                  <p class="ref-mxd-video-drop__title">{{ if $en }}No video uploaded yet{{ else }}尚未上传视频{{ end }}</p>
+                  <p class="ref-mxd-video-drop__hint">{{ if $en }}Video will appear here once uploaded.{{ else }}上传后视频将在此显示。{{ end }}</p>
+                </div>
+                {{ end }}
+              </div>
+            </div>
+            <div class="ref-mxd-info">
+              <h2 class="ref-mxd-title">{{ . }}</h2>
+              <div class="ref-mxd-rule"></div>
+              <div class="ref-mxd-features">
+                <div class="ref-mxd-feature">
+                  <strong>{{ if $en }}Quality inspection{{ else }}质量检测{{ end }}</strong>
+                  <span>{{ if $en }}Video of GMT pallet quality inspection, showing material structure, dimensions and load-bearing performance testing.{{ else }}GMT托板质量检测视频，展示托板材质结构、规格尺寸与承载性能检测过程。{{ end }}</span>
+                </div>
+                {{ with $cat.extraVideoUploadHint }}
+                <div class="ref-mxd-feature">
+                  <strong>{{ if $en }}How to upload{{ else }}如何上传{{ end }}</strong>
+                  <span>{{ . }}</span>
+                </div>
+                {{ end }}
+              </div>
+              <a class="ref-mxd-quote" href="{{ if $en }}/en/contact/{{ else }}/contact/ {{ end }}">{{ if $en }}Contact us{{ else }}联系我们{{ end }}</a>
+            </div>
+          </div>
         </div>
         {{ end }}
       </div>
