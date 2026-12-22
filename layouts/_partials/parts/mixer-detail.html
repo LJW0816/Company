@@ -23,6 +23,9 @@
           {{ range $i, $t := $cat.types }}
           <a class="ref-cat-link{{ if eq $i 0 }} is-active{{ end }}" href="#cat-{{ $t.id }}" data-cat="{{ $t.id }}">{{ $t.title }}</a>
           {{ end }}
+          {{ with $cat.extraLabel }}
+          <span class="ref-cat-extra">{{ . }}</span>
+          {{ end }}
         </nav>
       </aside>
 

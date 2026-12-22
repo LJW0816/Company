@@ -308,6 +308,7 @@ img { max-width: 100%; display: block; }
 .ref-cat-link:last-child { border-bottom: 0; }
 .ref-cat-link:hover { background: #faf6ea; color: #b07d05; }
 .ref-cat-link.is-active { color: #e9a80c; background: #fffdf6; border-left: 3px solid #e9a80c; padding-left: 19px; }
+.ref-cat-extra { display: block; padding: 18px 22px; font-size: 16px; font-weight: 600; color: var(--muted); cursor: default; }
 .ref-cat-panel { display: none; }
 .ref-cat-panel.is-active { display: block; }
 .ref-device-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 22px; }

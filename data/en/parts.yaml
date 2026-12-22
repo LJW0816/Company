@@ -137,6 +137,7 @@ categories:
   - id: gmt-pallets
     title: "GMT Pallets"
     bg: "images/parts/pallet-card-bg.jpg"
+    extraLabel: "GMT Pallet Quality Inspection Video"
     types:
       - id: "gmt-white"
         title: "White Fiberglass Pallet"

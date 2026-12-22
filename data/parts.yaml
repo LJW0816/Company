@@ -137,6 +137,7 @@ categories:
   - id: gmt-pallets
     title: "GMT托板"
     bg: "images/parts/pallet-card-bg.jpg"
+    extraLabel: "GMT托板质量检测视频"
     types:
       - id: "gmt-white"
         title: "白色玻璃纤维托板"
