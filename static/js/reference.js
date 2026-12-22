@@ -239,4 +239,27 @@
       });
     });
   }
+
+  // ---------- GMT 托板质量检测视频：缩略图切换 ----------
+  var gmtGalleries = Array.prototype.slice.call(document.querySelectorAll('[data-gmt-video-gallery]'));
+  gmtGalleries.forEach(function (gallery) {
+    var videos = Array.prototype.slice.call(gallery.querySelectorAll('[data-gmt-video]'));
+    var thumbs = Array.prototype.slice.call(gallery.querySelectorAll('[data-gmt-thumb]'));
+    var caption = gallery.querySelector('[data-gmt-video-caption]');
+    function activate(idx) {
+      videos.forEach(function (v) {
+        var active = v.getAttribute('data-gmt-video') === idx;
+        v.classList.toggle('is-active', active);
+        if (!active) { try { v.pause(); } catch (e) {} }
+      });
+      thumbs.forEach(function (t) { t.classList.toggle('is-active', t.getAttribute('data-gmt-thumb') === idx); });
+      if (caption) {
+        var activeThumb = thumbs.filter(function (t) { return t.getAttribute('data-gmt-thumb') === idx; })[0];
+        if (activeThumb) caption.textContent = activeThumb.getAttribute('data-title') || '';
+      }
+    }
+    thumbs.forEach(function (t) {
+      t.addEventListener('click', function () { activate(t.getAttribute('data-gmt-thumb')); });
+    });
+  });
 })();

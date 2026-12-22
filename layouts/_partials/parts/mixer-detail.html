@@ -124,19 +124,31 @@
         {{ with $cat.extraLabel }}
         <div class="ref-cat-panel" id="cat-{{ $cat.id }}-video" data-panel="{{ $cat.id }}-video">
           <div class="ref-mxd-wrap">
-            <div class="ref-mxd-gallery">
+            <div class="ref-mxd-gallery" data-gmt-video-gallery>
+              {{ if $cat.extraVideos }}
               <div class="ref-mxd-stage">
-                {{ with $cat.extraVideo }}
-                <video class="ref-mxd-video-main" controls preload="metadata" playsinline{{ with $cat.extraVideoPoster }} poster="{{ . }}"{{ end }}>
-                  <source src="{{ . }}" type="video/mp4" />
+                {{ range $j, $v := $cat.extraVideos }}
+                <video class="ref-mxd-video-main{{ if eq $j 0 }} is-active{{ end }}" data-gmt-video="{{ $j }}" controls preload="metadata" playsinline poster="{{ $v.poster }}">
+                  <source src="{{ $v.src }}" type="video/mp4" />
                 </video>
-                {{ else }}
+                {{ end }}
+              </div>
+              <div class="ref-mxd-thumbs">
+                {{ range $j, $v := $cat.extraVideos }}
+                <button class="ref-mxd-thumb{{ if eq $j 0 }} is-active{{ end }}" type="button" data-gmt-thumb="{{ $j }}" data-title="{{ $v.title }}" aria-label="Video {{ add $j 1 }}">
+                  <img src="{{ $v.poster }}" alt="" loading="lazy" decoding="async" />
+                </button>
+                {{ end }}
+              </div>
+              <p class="ref-mxd-video-caption" data-gmt-video-caption>{{ (index $cat.extraVideos 0).title }}</p>
+              {{ else }}
+              <div class="ref-mxd-stage">
                 <div class="ref-mxd-video-drop">
                   <p class="ref-mxd-video-drop__title">{{ if $en }}No video uploaded yet{{ else }}尚未上传视频{{ end }}</p>
                   <p class="ref-mxd-video-drop__hint">{{ if $en }}Video will appear here once uploaded.{{ else }}上传后视频将在此显示。{{ end }}</p>
                 </div>
-                {{ end }}
               </div>
+              {{ end }}
             </div>
             <div class="ref-mxd-info">
               <h2 class="ref-mxd-title">{{ . }}</h2>
@@ -144,7 +156,7 @@
               <div class="ref-mxd-features">
                 <div class="ref-mxd-feature">
                   <strong>{{ if $en }}Quality inspection{{ else }}质量检测{{ end }}</strong>
-                  <span>{{ if $en }}Video of GMT pallet quality inspection, showing material structure, dimensions and load-bearing performance testing.{{ else }}GMT托板质量检测视频，展示托板材质结构、规格尺寸与承载性能检测过程。{{ end }}</span>
+                  <span>{{ if $en }}GMT pallet quality inspection videos, showing material structure, stress testing, hammer impact and forklift loading.{{ else }}GMT托板质量检测视频，展示托板材质结构、暴力踩踏、锤击强度与叉车搬运装载测试。{{ end }}</span>
                 </div>
                 {{ with $cat.extraVideoUploadHint }}
                 <div class="ref-mxd-feature">
@@ -153,7 +165,7 @@
                 </div>
                 {{ end }}
               </div>
-              <a class="ref-mxd-quote" href="{{ if $en }}/en/contact/{{ else }}/contact/ {{ end }}">{{ if $en }}Contact us{{ else }}联系我们{{ end }}</a>
+              <a class="ref-mxd-quote" href="{{ if $en }}/en/contact/{{ else }}/contact/{{ end }}">{{ if $en }}Contact us{{ else }}联系我们{{ end }}</a>
             </div>
           </div>
         </div>
