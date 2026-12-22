@@ -151,6 +151,9 @@ categories:
       - src: "/videos/gmt-quality-4.mp4"
         poster: "/images/gmt-quality-4.jpg"
         title: "Forklift Loading Test"
+      - src: "/videos/gmt-quality-5.mp4"
+        poster: "/images/gmt-quality-5.jpg"
+        title: "Pallet Load-bearing Test"
     types:
       - id: "gmt-white"
         title: "White Fiberglass Pallet"

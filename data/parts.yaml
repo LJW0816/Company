@@ -151,6 +151,9 @@ categories:
       - src: "/videos/gmt-quality-4.mp4"
         poster: "/images/gmt-quality-4.jpg"
         title: "叉车搬运装载测试"
+      - src: "/videos/gmt-quality-5.mp4"
+        poster: "/images/gmt-quality-5.jpg"
+        title: "托板承重测试"
     types:
       - id: "gmt-white"
         title: "白色玻璃纤维托板"
