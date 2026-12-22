@@ -38,11 +38,11 @@ img { max-width: 100%; display: block; }
   box-shadow: 0 2px 10px rgba(20, 26, 60, .08);
 }
 .ref-nav-wrap { display: flex; align-items: center; min-height: 76px; gap: 18px; }
-.ref-logo { display: inline-flex; align-items: center; gap: 12px; color: var(--ink); flex: 0 0 auto; }
-.ref-logo:hover { color: var(--ink); }
+.ref-logo { display: inline-flex; align-items: center; gap: 12px; color: #0a5636; flex: 0 0 auto; }
+.ref-logo:hover { color: #0a5636; }
 .ref-logo-img { display: block; width: auto; height: 50px; max-width: 60px; object-fit: contain; }
 .ref-logo-text { font-size: 22px; font-weight: 800; letter-spacing: 1px; line-height: 1; white-space: nowrap; }
-.ref-logo-text span { color: var(--accent); }
+.ref-logo-text span { color: #0a5636; }
 
 .ref-nav { display: flex; align-items: center; margin-left: auto; gap: 4px; }
 .ref-nav-link {
