@@ -90,6 +90,28 @@ machines:
         - id: "specs"
           label: "Specifications"
           body: "The QT15-15 is a flagship fully automatic hydraulic forming machine designed for large-scale production. It integrates mechanical, electrical and hydraulic technology with PLC intelligent control, using vertical directional vibration and high-pressure composite forming as its core process. Its capacity and stability are a significant upgrade over the QT12-15, adapting to cement-based raw materials and a high proportion of industrial solid waste. It produces 90+ types of uncured bricks and is a core machine for large brick plants, national solid waste resource demonstration projects and cross-city infrastructure supporting production. It is widely used for large-scale material supply in building, municipal engineering, water conservancy and environmental protection."
+          specTable:
+            headers: ["Item", "Value"]
+            rows:
+              - ["Type", "Hollow block machine, paving brick machine, interlocking brick machine, kerbstone machine"]
+              - ["Raw materials", "Crushed stone, sand, cement, stone dust and coal ash, cinder, slag, gangue, gravel, perlite and other industrial wastes."]
+              - ["Processing", "Brick production line / brick moulding machine"]
+              - ["Block sizes", "390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*200mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm"]
+              - ["Origin", "Shandong, China"]
+              - ["Key selling points", "High precision, easy operation, long service life and high safety"]
+              - ["Core components", "PLC, pressure vessel, engine, gears, motor, pump, bearings, gearbox"]
+              - ["Weight (KG)", "15000KG"]
+              - ["Voltage", "380V"]
+              - ["Method", "Hydraulic pressure"]
+              - ["Automatic", "Yes"]
+              - ["Size (L*W*H)", "9350*3400*2900mm"]
+              - ["Rated pressure", "21Mpa"]
+              - ["Exciting force", "110KN"]
+              - ["Vibration frequency", "2800-5100 (r/min)"]
+              - ["Main vibration form", "Platform vibration"]
+              - ["Pallet size", "1400*900*40mm"]
+              - ["Forming cycle", "15-20 seconds"]
+              - ["Overall power", "67KW"]
         - id: "application"
           label: "Applications"
           items:
