@@ -4,5 +4,5 @@
 - 设备详情视频统一位置：标签栏下方、产品参数上方，居中、完整显示（`object-fit: contain`，宽约 560px）；配置字段 `videoInline` + `videoPoster`（中英文两份数据文件同步）。
 - 微信收到的视频多为 HEVC（Chrome 不支持），上架前必须转码 H.264/AAC + faststart；封面从新视频抽帧；URL 末尾加 `?v=YYYYMMDD` 防浏览器缓存。
 - **视频编号速查表**：项目根目录 `视频编辑序号.md` 维护 01–09、15–16 设备视频与 10–14 GMT 托板检测视频的序号、文件路径、封面、中英文配置行号与目标页面。序号只增不改；用户说「替换第 X 号视频」时按此表定位，更新后同步维护该表。
-- 模板注意：`layouts/_partials/machine-detail-panel.html` 中 `videoInline` 被 `{{ with $detail.tabs }}` 包裹，机型若无 `tabs` 数据则视频不会渲染；QT4-15S 是在 `data/{,en/}machines.yaml` 末尾补建 detail 后才显示视频的。
+- 模板注意：`layouts/_partials/machine-detail-panel.html` 中 `videoInline` 被 `{{ with $detail.tabs }}` 包裹，机型若无 `tabs` 数据则视频不会渲染；新增机型需同时在 `data/{,en/}machines.yaml` 建 detail 和 tabs。
 - 不要直接编辑 `public/`，它是 Hugo 构建产物；改完 `data/*.yaml` 后运行 `hugo --gc --cleanDestinationDir`（或本地 `hugo server` 自动刷新）。

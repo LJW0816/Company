@@ -778,25 +778,3 @@ machines:
         - id: "more"
           label: "More products"
           jump: "products"
-
-  - model: "QT4-15S"
-    detail:
-      title: "QT4-15S Automatic Cement Hydraulic Brick Making Machine"
-      features:
-        - label: "Spu:"
-          text: "QT4-15S"
-      brandLabel: "Brand:"
-      brand: "Dingshengda Machinery"
-      quote: "Get a quote"
-      images:
-        - "images/machines/qt4-15s.jpg"
-      video: ""
-      videoInline: "/videos/qt4-15s.mp4?v=20261223"
-      videoPoster: "/images/qt4-15s-video-poster.jpg?v=20261223"
-      tabs:
-        - id: "specs"
-          label: "Specifications"
-          body: "QT4-15S Automatic Cement Hydraulic Brick Making Machine. Please contact us for detailed technical specifications and configuration."
-        - id: "more"
-          label: "More products"
-          jump: "products"
