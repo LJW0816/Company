@@ -164,6 +164,8 @@ machines:
       images:
         - "images/machines/qt6-15.jpg"
       video: ""
+      videoInline: "/videos/qt6-15.mp4?v=20261223"
+      videoPoster: "/images/qt6-15-video-poster.jpg?v=20261223"
       tabs:
         - id: "specs"
           label: "Specifications"
@@ -233,6 +235,8 @@ machines:
       images:
         - "images/machines/qt5-15.jpg"
       video: ""
+      videoInline: "/videos/qt5-15.mp4?v=20261223"
+      videoPoster: "/images/qt5-15-video-poster.jpg?v=20261223"
       tabs:
         - id: "specs"
           label: "Specifications"
@@ -771,6 +775,28 @@ machines:
               text: "Supports mould changes to produce standard bricks, hollow bricks, small permeable bricks and more. Mould change takes about 15 minutes, products can be adjusted flexibly to order needs, and the machine occupies a small area (about 15 m²), needing no large factory — suitable for courtyards or small workshops."
             - title: "Production adaptability"
               text: "Each mould cycle takes 25 seconds, with an output of about 3,000 standard bricks per hour and over 22,000 bricks per 8-hour day — a medium level of capacity."
+        - id: "more"
+          label: "More products"
+          jump: "products"
+
+  - model: "QT4-15S"
+    detail:
+      title: "QT4-15S Automatic Cement Hydraulic Brick Making Machine"
+      features:
+        - label: "Spu:"
+          text: "QT4-15S"
+      brandLabel: "Brand:"
+      brand: "Dingshengda Machinery"
+      quote: "Get a quote"
+      images:
+        - "images/machines/qt4-15s.jpg"
+      video: ""
+      videoInline: "/videos/qt4-15s.mp4?v=20261223"
+      videoPoster: "/images/qt4-15s-video-poster.jpg?v=20261223"
+      tabs:
+        - id: "specs"
+          label: "Specifications"
+          body: "QT4-15S Automatic Cement Hydraulic Brick Making Machine. Please contact us for detailed technical specifications and configuration."
         - id: "more"
           label: "More products"
           jump: "products"

@@ -164,6 +164,8 @@ machines:
       images:
         - "images/machines/qt6-15.jpg"
       video: ""
+      videoInline: "/videos/qt6-15.mp4?v=20261223"
+      videoPoster: "/images/qt6-15-video-poster.jpg?v=20261223"
       tabs:
         - id: "specs"
           label: "产品参数"
@@ -233,6 +235,8 @@ machines:
       images:
         - "images/machines/qt5-15.jpg"
       video: ""
+      videoInline: "/videos/qt5-15.mp4?v=20261223"
+      videoPoster: "/images/qt5-15-video-poster.jpg?v=20261223"
       tabs:
         - id: "specs"
           label: "产品参数"
@@ -771,6 +775,28 @@ machines:
               text: "支持模具更换，用于生产标准砖、空心砖、小型透水砖等。模具更换时间约为15分钟，产品可根据订单需求灵活调整；设备占地较小（约15平方米），无需安装大型工厂、乡村庭院或小型车间。"
             - title: "生产适应性"
               text: "每模成型周期为25秒，每小时产量约3000块标准砖，日8小时产能超过22000块砖，属于中等水平。"
+        - id: "more"
+          label: "更多产品"
+          jump: "products"
+
+  - model: "QT4-15S"
+    detail:
+      title: "QT4-15S 自动水泥液压制砖机"
+      features:
+        - label: "Spu："
+          text: "QT4-15S"
+      brandLabel: "品牌："
+      brand: "Dingshengda机械"
+      quote: "获取报价"
+      images:
+        - "images/machines/qt4-15s.jpg"
+      video: ""
+      videoInline: "/videos/qt4-15s.mp4?v=20261223"
+      videoPoster: "/images/qt4-15s-video-poster.jpg?v=20261223"
+      tabs:
+        - id: "specs"
+          label: "产品参数"
+          body: "QT4-15S 自动水泥液压制砖机，详细技术参数与配置请联系我们获取。"
         - id: "more"
           label: "更多产品"
           jump: "products"
