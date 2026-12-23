@@ -17,8 +17,8 @@ machines:
       images:
         - "images/machines/qt8-15.jpg"
       video: ""
-      videoInline: "/videos/qt8-15.mp4"
-      videoPoster: "/images/qt8-15-video-poster.jpg"
+      videoInline: "/videos/qt8-15.mp4?v=20261223"
+      videoPoster: "/images/qt8-15-video-poster.jpg?v=20261223"
       tabs:
         - id: "specs"
           label: "产品参数"
