@@ -822,3 +822,36 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
     transition-duration: .001ms !important;
   }
 }
+
+/* ---------- FormRoute 联系表单：蜜罐与提交状态 ---------- */
+.form-honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.form-honeypot label, .form-honeypot input { opacity: 0; pointer-events: none; }
+
+.form-status {
+  --status-bg: #eaf7ef;
+  --status-border: #bfe3cc;
+  --status-text: #1c6b3a;
+  padding: 14px 18px;
+  margin-bottom: 16px;
+  border: 1px solid var(--status-border);
+  border-radius: 4px;
+  background: var(--status-bg);
+  color: var(--status-text);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.form-status.is-error {
+  --status-bg: #fdf0ef;
+  --status-border: #f2c7c3;
+  --status-text: #9c2f24;
+}
+.form-status a { color: inherit; text-decoration: underline; }
+.form-status[hidden] { display: none; }
+[data-theme="dark"] .form-status { --status-bg: #10291c; --status-border: #245238; --status-text: #9be0b5; }
+[data-theme="dark"] .form-status.is-error { --status-bg: #2e1615; --status-border: #64302c; --status-text: #f3b4ad; }

@@ -190,10 +190,12 @@ capitalizeListTitles = false
     plausibleDomain = ''
     googleAnalyticsID = ''
 
+  # FormRoute 表单服务：后台 https://form.dsdm.cc.cd/dashboard
+  # 提交地址来自后台创建的表单；留空则联系表单保持未启用状态
   [params.contactForm]
-    action = ''
+    action = 'https://form.dsdm.cc.cd/api/submit/9d4250c3-26b8-4d87-9b59-4d0ad5a1ce69'
+    honeypot = '_gotcha'
     method = 'POST'
-    netlify = false
     successMessage = '已收到，设备顾问会在一个工作日内与你联系。'
 
   [[params.social]]
@@ -258,6 +260,8 @@ capitalizeListTitles = false
       [languages.en.params.footer]
         text = 'From brick machine production and sales to installation and consumables supply. Sixteen years focused on one thing: keeping brick lines producing on site.'
         note = ''
+      [languages.en.params.contactForm]
+        successMessage = 'Received. An advisor will get back to you within one working day.'
       [languages.en.params.seo]
         titleSeparator = '·'
         organizationType = 'Corporation'
