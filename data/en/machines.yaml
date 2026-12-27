@@ -646,14 +646,14 @@ machines:
           jump: "products"
   - model: "QT4-35"
     detail:
-      title: "QTJ4-35B Compact Semi-automatic Small Block Forming Machine"
+      title: "QTJ4-35B Compact Semi-automatic Block Making Machine"
       features:
-        - label: "Ultra-compact and low-cost:"
+        - label: "Ultra-compact and low cost:"
           text: "Designed for micro-enterprises and fast on-site production, with minimal investment."
         - label: "Simple semi-automatic forming:"
-          text: "Uses mould box and pressure head resonance forming with manual pallet handling."
+          text: "Uses mould box and pressure head resonance forming, with manual pallet handling."
         - label: "Highly flexible and efficient:"
-          text: "Operated by only two people, ideal for small building-material outlets and construction sites."
+          text: "Requires only two operators, ideal for small building-material outlets and construction sites."
         - label: "Spu:"
           text: "QTJ4-35B"
       brandLabel: "Brand:"
@@ -667,14 +667,14 @@ machines:
       tabs:
         - id: "specs"
           label: "Specifications"
-          body: "The small 4-35B semi-automatic block machine is an ultra-compact block forming device designed for micro-enterprises and fast on-site production. It is characterized by low cost, easy use and great flexibility. It uses resonance pressure forming with a mould box and pressure head, with manual assistance for loading and unloading pallets. Two people can run this production line, making it an economical choice for individual or couples' startups, small rural building-material outlets and on-site brick making."
+          body: "The small 4-35B semi-automatic block machine is an ultra-compact block forming device designed for micro-enterprises and rapid on-site production. It features low cost, easy operation and great flexibility. It adopts mould-box and pressure-head resonance compression forming, with manual assistance for loading and unloading pallets. Two people can run this production line, making it an economical choice for individual or couple startups, rural small building-material outlets and on-site brick making."
           specTable:
             headers: ["Item", "Value"]
             rows:
               - ["Type", "Hollow block machine, paving brick machine, interlocking brick machine, kerbstone machine"]
-              - ["Raw materials", "Crushed stone, sand, stone dust and coal ash, cinder, slag, gangue, gravel, perlite and other industrial wastes."]
+              - ["Raw materials", "Crushed stone, sand, cement, stone dust and coal ash, cinder, slag, gangue, gravel, perlite and other industrial wastes."]
               - ["Processing", "Brick production line / brick moulding machine"]
-              - ["Brick size", "390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm"]
+              - ["Brick size", "390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*100mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm"]
               - ["Origin", "Shandong, China"]
               - ["Key selling points", "High precision, easy operation, long service life, high safety"]
               - ["Core components", "Pressure vessel, engine, gear, motor, pump, bearing, gearbox"]
@@ -686,31 +686,31 @@ machines:
               - ["Exciting force", "30KN"]
               - ["Vibration frequency", "2500 (per minute)"]
               - ["Main vibration form", "Platform vibration"]
-              - ["Pallet size", "850*450*20mm/850*550*20mm"]
+              - ["Pallet size", "850*450*20mm / 850*550*20mm"]
               - ["Forming cycle", "35-40 s"]
               - ["Total power", "6KW"]
         - id: "application"
           label: "Applications"
           items:
-            - title: "1. Rural / county-level individual brick yards / small building-material plants"
+            - title: "Rural / county individual brick yards and small building-material plants"
               text: ""
-            - title: "2. On-site brick making at construction sites"
+            - title: "On-site brick making at construction sites"
               text: ""
-            - title: "3. Small-batch custom block production"
+            - title: "Small-batch custom block production"
               text: ""
-            - title: "4. Small-scale solid-waste recycling and utilisation sites"
+            - title: "Small-scale solid-waste recycling and utilisation sites"
               text: ""
         - id: "advantages"
           label: "Advantages"
           items:
-            - title: "1. Capacity adaptation"
-              text: "Hollow-block output is about 2,400-2,900 pieces per 8 hours, and standard bricks about 16,000 pieces. Suitable for rural self-built housing, small municipal projects and building-material processing points, with low investment and fast payback."
-            - title: "2. Easy operation"
-              text: "Total machine power is about 6.8 kW, weight about 1 ton, compact size; it can be put into production with a JQ350 mixer and a short-distance conveyor. The semi-automatic feeding system needs only 2-3 operators per shift, with no complex training."
-            - title: "3. Structural features"
-              text: "Simple structure and easy operation; suspension and connecting parts are isolated by springs for good shock absorption and reduced mould wear."
-            - title: "4. Cost reduction"
-              text: "Adapts to crushed stone, river sand, fly ash, coal gangue, tailings and construction waste, achieving resource recycling and lower raw-material costs."
+            - title: "Capacity adaptability"
+              text: "8-hour output is about 2,400-2,900 hollow blocks and about 16,000 standard bricks. Suitable for rural self-built housing, small municipal projects and building-material processing points, with low investment and fast payback."
+            - title: "Simple operation"
+              text: "Total machine power is about 6.8 kW, weight about 1 ton and compact size; it can work with a JQ350 mixer and a short-distance conveyor. The semi-automatic feeding system can be operated by 2-3 people per shift with no complex training."
+            - title: "Structural features"
+              text: "Simple structure and easy operation; suspension and connecting parts are spring-isolated for good shock absorption and reduced mould wear."
+            - title: "Cost reduction"
+              text: "Accepts crushed stone, river sand, fly ash, coal gangue, tailings and construction waste for resource recovery and lower raw-material costs."
         - id: "more"
           label: "More products"
           jump: "products"
