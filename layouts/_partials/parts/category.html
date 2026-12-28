@@ -3,12 +3,12 @@
 {{- $cid := .Params.category -}}
 {{- $cat := dict -}}
 {{- range $parts.categories }}{{ if eq .id $cid }}{{ $cat = . }}{{ end }}{{ end -}}
-{{- $base := "/services/maintenance-parts/" -}}
-{{- if eq site.Language.Lang "en" }}{{ $base = "/en/services/maintenance-parts/" }}{{ end -}}
+{{- $p := site.LanguagePrefix -}}
+{{- $base := printf "%s/services/maintenance-parts/" $p -}}
 <section class="ref-section ref-pcat">
   <div class="ref-container">
-    <nav class="ref-pcat-nav" aria-label="{{ if eq site.Language.Lang "en" }}Parts categories{{ else }}配件分类{{ end }}">
-      <a href="{{ $base }}">{{ if eq site.Language.Lang "en" }}All parts{{ else }}配件中心{{ end }}</a>
+    <nav class="ref-pcat-nav" aria-label="{{ T "parts_categories" }}">
+      <a href="{{ $base }}">{{ T "all_parts" }}</a>
       {{ range $parts.categories }}
       <a href="{{ $base }}{{ .id }}/"{{ if eq .id $cid }} class="is-active"{{ end }}>{{ .title }}</a>
       {{ end }}
@@ -28,15 +28,15 @@
           {{ if .image }}{{ $img := resources.Get .image }}
           <img src="{{ $img.RelPermalink }}" alt="{{ .name }}" decoding="async" />
           {{ else }}
-          <span class="ref-product__placeholder">{{ if eq site.Language.Lang "en" }}Photo to be added{{ else }}图片待添加{{ end }}</span>
+          <span class="ref-product__placeholder">{{ T "photo_to_be_added" }}</span>
           {{ end }}
         </div>
         <div class="ref-product__body">
           <h3 class="ref-product__name">{{ .name }}</h3>
           {{ with .desc }}<p class="ref-product__desc">{{ . }}</p>{{ end }}
           <dl class="ref-product__meta">
-            <div><dt>{{ if eq site.Language.Lang "en" }}Model{{ else }}型号{{ end }}</dt><dd>{{ .model }}</dd></div>
-            <div><dt>{{ if eq site.Language.Lang "en" }}Material / spec{{ else }}材质/规格{{ end }}</dt><dd>{{ .spec }}</dd></div>
+            <div><dt>{{ T "model_label" }}</dt><dd>{{ .model }}</dd></div>
+            <div><dt>{{ T "material_spec" }}</dt><dd>{{ .spec }}</dd></div>
           </dl>
         </div>
       </article>

@@ -1,0 +1,69 @@
+categories:
+- id: automatic
+  title: Máquinas totalmente automáticas
+  url: /es/services/automatic-machines/
+  devices:
+  - slug: qt15-15
+    name: QT15-15 Automatic Cement Hydraulic Brick Making Machine
+    url: /es/services/automatic-machines/qt15-15/
+    image: images/machines/qt15-15.jpg
+  - slug: qt12-15
+    name: QT12-15 Automatic Cement Hydraulic Brick Making Machine
+    url: /es/services/automatic-machines/qt12-15/
+    image: images/machines/qt12-15.jpg
+  - slug: qt10-15
+    name: QT10-15 Automatic Cement Hydraulic Brick Making Machine
+    url: /es/services/automatic-machines/qt10-15/
+    image: images/machines/qt10-15.jpg
+  - slug: qt8-15
+    name: QT8-15 Automatic Cement Hydraulic Brick Making Machine
+    url: /es/services/automatic-machines/qt8-15/
+    image: images/machines/qt8-15.jpg
+  - slug: qt6-15
+    name: QT6-15 Automatic Cement Hydraulic Brick Making Machine
+    url: /es/services/automatic-machines/qt6-15/
+    image: images/machines/qt6-15.jpg
+  - slug: qt5-15
+    name: QT5-15 Automatic Cement Hydraulic Brick Making Machine
+    url: /es/services/automatic-machines/qt5-15/
+    image: images/machines/qt5-15.jpg
+  - slug: qt4-15b
+    name: QT4-15B Automatic Cement Hydraulic Brick Making Machine
+    url: /es/services/automatic-machines/qt4-15b/
+    image: images/machines/qt4-15b.jpg
+  - slug: qt4-25
+    name: QT4-25 Fully Automatic Cement Hydraulic Brick Making Machine
+    url: /es/services/automatic-machines/qt4-25/
+    image: images/machines/qt4-25.jpg
+- id: semi
+  title: Máquinas semiautomáticas
+  url: /es/services/semi-automatic-machines/
+  devices:
+  - slug: qt4-26
+    name: QT4-26 Semi-automatic Machine
+    url: /es/services/semi-automatic-machines/qt4-26/
+    image: images/machines/qt4-26.jpg
+  - slug: qt4-35
+    name: QT4-35 Semi-automatic Machine
+    url: /es/services/semi-automatic-machines/qt4-35/
+    image: images/machines/qt4-35.jpg
+  - slug: qt4-40
+    name: QT4-40 Semi-automatic Machine
+    url: /es/services/semi-automatic-machines/qt4-40/
+    image: images/machines/qt4-40.jpg
+- id: parts
+  title: Piezas
+  url: /es/services/maintenance-parts/
+  devices:
+  - slug: mixers
+    name: Mixers
+    url: /es/services/maintenance-parts/mixers/
+    image: images/parts/mixer-card-bg.jpg
+  - slug: gmt-pallets
+    name: GMT Pallets
+    url: /es/services/maintenance-parts/gmt-pallets/
+    image: images/parts/pallet-card-bg.jpg
+  - slug: others
+    name: Other Equipment
+    url: /es/services/maintenance-parts/others/
+    image: images/parts/others-card-bg.jpg

@@ -1,11 +1,15 @@
-{{- /* Return a data file for the current language. English files live in data/en/. */ -}}
+{{- /* Return a data file for the current language.
+      Default (zh-cn): data/<name>.yaml
+      Other languages: data/<lang>/<name>.yaml, falling back to data/en/<name>.yaml */ -}}
 {{- $name := .name -}}
+{{- $lang := site.Language.Lang -}}
 {{- $data := index site.Data $name -}}
-{{- if eq site.Language.Lang "en" -}}
+{{- if ne $lang "zh-cn" -}}
   {{- with index site.Data "en" -}}
-    {{- with index . $name -}}
-      {{- $data = . -}}
-    {{- end -}}
+    {{- with index . $name -}}{{- $data = . -}}{{- end -}}
+  {{- end -}}
+  {{- with index site.Data $lang -}}
+    {{- with index . $name -}}{{- $data = . -}}{{- end -}}
   {{- end -}}
 {{- end -}}
 {{- return $data -}}

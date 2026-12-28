@@ -1,7 +1,7 @@
 {{ define "main" }}
   {{ partial "page-header.html" . }}
   {{ $products := partial "lang-data.html" (dict "name" "products") }}
-  {{ $en := eq site.Language.Lang "en" }}
+  {{ $p := site.LanguagePrefix }}
 
   <section class="ref-section ref-catalog">
     <div class="ref-container">
@@ -11,7 +11,7 @@
 
       <div class="ref-catalog-layout">
         <aside class="ref-catalog-side">
-          <nav class="ref-cat-nav" aria-label="{{ if $en }}Machine categories{{ else }}设备分类{{ end }}">
+          <nav class="ref-cat-nav" aria-label="{{ T "machine_categories" }}">
             {{ range $i, $c := $products.categories }}
             <a class="ref-cat-link{{ if eq $i 0 }} is-active{{ end }}" href="#cat-{{ $c.id }}" data-cat="{{ $c.id }}">{{ $c.title }}</a>
             {{ end }}
@@ -25,7 +25,7 @@
               {{ range $c.devices }}
               <a class="ref-device-card" href="{{ .url }}">
                 <span class="ref-device-media">
-                  {{ if .image }}{{ $res := resources.Get .image }}<img src="{{ $res.RelPermalink }}" alt="{{ .name }}" decoding="async" />{{ else }}<span class="ref-device-ph">{{ if $en }}Photo to be added{{ else }}图片待添加{{ end }}</span>{{ end }}
+                  {{ if .image }}{{ $res := resources.Get .image }}<img src="{{ $res.RelPermalink }}" alt="{{ .name }}" decoding="async" />{{ else }}<span class="ref-device-ph">{{ T "photo_to_be_added" }}</span>{{ end }}
                 </span>
                 <span class="ref-device-name">{{ .name }}</span>
               </a>

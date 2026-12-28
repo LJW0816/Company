@@ -1,0 +1,88 @@
+line:
+  kicker: DINGSHENGDA MACHINERY
+  title: Automatische Ziegelproduktionslinie
+  title2: Komplettlösung schlüsselfertig
+  text: Von Dosierung und Mischung über Förderung, Formung bis zur automatischen Palettierung läuft die gesamte Linie synchron mit stabiler Leistung für mittlere und große Ziegelwerke.
+  tags:
+  - Automatische Dosierung
+  - Präzisionsformung
+  - Automatische Palettierung
+  image: images/showcase/line-machine.webp
+showcase:
+  kicker: DINGSHENGDA MACHINERY
+  title: Dingshengda Ziegel
+  title2: Herstellungsmaschine
+  text: 'Zu unseren Hauptprodukten zählen: vollautomatische hydraulische Ziegelmaschinen, halbautomatische Ziegelmaschinen, Betonmischer, GMT-Paletten sowie vollständige Dosier-, Förder- und Stapellinien
+    und weiteres Zubehör.'
+  cards:
+  - images/showcase/card-press.webp
+  - images/showcase/card-line.webp
+  - images/showcase/card-plant.webp
+  main: images/showcase/main-machine.webp
+  bg: images/showcase/blue-workshop.jpg
+pallet:
+  title: DRUCK- UND SCHLAGFEST, VERSCHLEIß- UND KORROSIONSBESTÄNDIG, LANGE LEBENSDAUER UND HOHE FESTIGKEIT.
+  button: Produkte ansehen
+  url: /de/services/maintenance-parts/gmt-pallets/
+  panels:
+  - images/pallets/panel-dark.jpg
+  - images/pallets/panel-bundle.jpg
+  - images/pallets/panel-grey.jpg
+  circles:
+  - images/pallets/circle-dark.jpg
+  - images/pallets/circle-bundle.jpg
+  - images/pallets/circle-top.jpg
+  bg: images/pallets/pallet-bg.jpg
+about:
+  kicker: ÜBER UNS
+  title: Über Dingshengda
+  lead: Schwerpunkt auf Entwicklung und Produktion von Maschinen für Betonblöcke und Zementziegel
+  heading: Stabile Maschinenqualität und zuverlässiger Kundendienst
+  body: Die Shandong Brick Making Machinery Co., Ltd. (DSD Machinery) sitzt in Linyi nahe dem Hafen Qingdao in China mit guter Exportanbindung. Wir sind ein professioneller Hersteller für Entwicklung und
+    Produktion von Maschinen für Betonblöcke und Zementziegel. Mit über 20 Jahren Erfahrung hat unser Werk durch gleichbleibende Maschinenqualität und verlässlichen Service einen soliden Ruf in der internationalen
+    Ziegelbranche erworben. Unsere Maschinen werden nach Afrika, in den Nahen Osten, nach Südostasien und Lateinamerika exportiert. Viele Kunden haben unser Werk besucht, und unsere Ziegelmaschinen halfen
+    ihnen beim Aufbau rentabler lokaler Ziegelwerke.
+  points:
+  - Schwerpunkt auf Entwicklung und Produktion von Maschinen für Betonblöcke und Zementziegel
+  - Export nach Afrika, in den Nahen Osten, nach Südostasien und Lateinamerika
+  - Besuchen Sie unser Werk zur Besichtigung; unsere Maschinen machen lokale Ziegelwerke rentabel
+  more: Mehr erfahren →
+products:
+  kicker: PRODUKTE & LEISTUNGEN
+  title: Produkte und Leistungen
+  lead: Vier Kompetenzen, ein Team für die gesamte Produktionslinie
+  more: Details ansehen →
+why:
+  kicker: UNSERE VORTEILE
+  title: Warum wir?
+  lead: Unsere Ziegelausrüstung bietet stabilere Produktionseffizienz, geringere Betriebskosten und beste Produktqualität – mit sorgenfreiem grenzüberschreitendem Service während des gesamten Projekts.
+  cards:
+  - icon: cost
+    title: Geringere Kosten, höhere Effizienz
+    body: Mit 26 Jahren Branchenerfahrung senkt unsere neue Konstruktion die Energiekosten je Ziegel um 20 Yuan; der Einkauf der Kernkomponenten liegt 15 % unter dem Marktdurchschnitt.
+  - icon: custom
+    title: Professionelle Individualisierung
+    body: Je nach Standort, Rohstoffen und Kapazität passen wir Ziegelproduktionslinien individuell an und begleiten Sie während des gesamten Prozesses.
+  - icon: service
+    title: Lebenslanger Kundendienst
+    body: Auch nach Ablauf der Garantie bieten wir Reparaturen und Ersatzteile sowie regelmäßige Wartungsberatung zur Verlängerung der Lebensdauer.
+  - icon: response
+    title: 24/7-Support
+    body: Unser mehrsprachiges Technikteam ist rund um die Uhr erreichbar. Partner im Ausland übernehmen Montage und Inbetriebnahme vor Ort. Garantie-Ersatzteile kostenlos und Fernwartung löst 90 % typischer
+      Störungen.
+gallery:
+  kicker: ''
+  title: ''
+  captions:
+  - Ziegelmaschine formt Betonblöcke
+  - Mischer und Dosiersystem versorgen die Linie
+  - Verpackungsmaschine umhüllt fertige Ziegel
+testimonials:
+  kicker: KUNDEN
+  title: Stimmen unserer Kunden
+  lead: Das Urteil eines Produktionsleiters wiegt mehr als eine Broschüre
+cta:
+  kicker: KONTAKT
+  title: Erzählen Sie uns Ihr Produktionsziel
+  text: Modellauswahl, Montagebedingungen oder Verbrauchsmaterial? Ein Gespräch bringt eine klare Antwort.
+  primary: Mit einem Berater sprechen

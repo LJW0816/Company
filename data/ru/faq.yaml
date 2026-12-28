@@ -1,0 +1,38 @@
+- group: general
+  question: Where do you provide service?
+  answer: Our network centres on Shanghai and Chengdu, covering the Yangtze River Delta and Southwestern China, with projects accepted nationwide. Engineers can reach an out-of-town site within 24 hours.
+- group: general
+  question: What machines do you produce?
+  answer: We produce fully automatic hydraulic brick machines, concrete batching mixers, brick packing machines, board feeders and conveying systems. We configure single machines or complete lines around
+    your output and brick type.
+- group: general
+  question: Are used brick machines reliable?
+  answer: Every used machine goes through a 128-point inspection covering the power system, hydraulics, frame and hour record, with a written report. We would not recommend a machine whose report you cannot
+    understand.
+- group: general
+  question: Is operator training included with installation?
+  answer: Yes. After commissioning we train your team on operation, mould changes, daily service and common faults, and leave written guidance and a consumables list on site.
+- group: general
+  question: How quickly can a breakdown be fixed?
+  answer: Within 4 hours in urban areas and 24 hours nationally. If a repair is expected to exceed the agreed time, we provide an alternative solution so your line does not wait.
+- group: pricing
+  question: How is installation priced?
+  answer: Installation is quoted by project. The quotation separates equipment, installation, training and consumables, with scope and response times stated clearly.
+- group: pricing
+  question: Can I pay for a machine in instalments?
+  answer: Yes. Payments can follow project milestones, and the assessed value of an old line can offset the deposit.
+- group: pricing
+  question: Are there hidden fees?
+  answer: No. Installation, commissioning and consumables boundaries are all in the quotation. When a cost cannot be fixed in advance, we give you the formula rather than leaving it blank.
+- group: process
+  question: How long from enquiry to delivery?
+  answer: Standard machines are usually delivered within 2 weeks; custom lines take 6–10 weeks. For special configurations or out-of-town projects we give a firm timetable after the survey.
+- group: process
+  question: Do you visit the site first?
+  answer: For complex projects, always. We measure site dimensions, power capacity, feed access and finished-goods storage — the numbers that decide line configuration more than the machine datasheet.
+- group: contact
+  question: What should I prepare for the first call?
+  answer: Your output target, brick type, site dimensions and a rough budget are enough. If you do not have drawings yet, we can work that out together.
+- group: contact
+  question: Can I inspect a machine before deciding?
+  answer: Yes. We can arrange a workshop visit to see the machine and review its inspection record, and test a used brick machine on site.

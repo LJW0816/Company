@@ -278,3 +278,310 @@ capitalizeListTitles = false
         name = 'RSS'
         icon = 'rss'
         url = '/en/index.xml'
+
+  # -------------------------------------------------------------------------
+  # 西班牙语 Español
+  # -------------------------------------------------------------------------
+  [languages.es]
+    label = 'Español'
+    weight = 3
+    locale = 'es-ES'
+    contentDir = 'content/es'
+    timeZone = 'Asia/Shanghai'
+    [languages.es.params]
+      description = 'Dingshengda Machinery fabrica y vende máquinas para fabricar ladrillos, ofrece servicios de instalación y suministra consumibles para líneas de producción de ladrillos.'
+      companyName = 'Maquinaria Dingshengda'
+      legalName = 'Dingshengda Machinery Co., Ltd.'
+      tagline = 'Equipando cada lugar que crece'
+      openingHours = 'Lun–Sáb 08:00–18:00 (hora de Pekín)'
+      [languages.es.params.address]
+        street = 'Condado de Yinan, Linyi, Shandong'
+        postalCode = '276305'
+        city = 'Linyi'
+        region = 'Shandong'
+        country = 'China'
+        countryCode = 'CN'
+        mapURL = 'https://www.openstreetmap.org/search?query=Yinan%20Shandong'
+      [languages.es.params.navCta]
+        label = 'Solicitar presupuesto'
+        url = '/es/contact/'
+      [languages.es.params.cta]
+        eyebrow = 'Siguiente paso'
+        title = 'Cuéntenos su objetivo de producción'
+        text = '¿Selección de modelo, instalación o consumibles? Una conversación le dará una recomendación clara y un presupuesto por escrito.'
+        primaryLabel = 'Hablar con un asesor'
+        primaryURL = '/es/contact/'
+        secondaryLabel = 'Ver nuestros servicios'
+        secondaryURL = '/es/services/'
+      [languages.es.params.footer]
+        text = 'Desde la fabricación y venta de máquinas de ladrillos hasta la instalación y el suministro de consumibles. Dieciséis años dedicados a un objetivo: mantener las líneas produciendo en obra.'
+      [languages.es.params.contactForm]
+        successMessage = 'Recibido. Un asesor se pondrá en contacto con usted en un día hábil.'
+      [[languages.es.params.social]]
+        name = 'Correo de ventas'
+        icon = 'mail'
+        url = 'mailto:shifengjixie668@gmail.com'
+      [[languages.es.params.social]]
+        name = 'Teléfono'
+        icon = 'phone'
+        url = 'tel:+8615863935779'
+      [[languages.es.params.social]]
+        name = 'RSS'
+        icon = 'rss'
+        url = '/es/index.xml'
+
+  # -------------------------------------------------------------------------
+  # 俄语 Русский
+  # -------------------------------------------------------------------------
+  [languages.ru]
+    label = 'Русский'
+    weight = 4
+    locale = 'ru-RU'
+    contentDir = 'content/ru'
+    timeZone = 'Asia/Shanghai'
+    [languages.ru.params]
+      description = 'Dingshengda Machinery производит и продаёт оборудование для производства кирпича, оказывает услуги монтажа и поставляет расходные материалы для кирпичных линий.'
+      companyName = 'Машины Dingshengda'
+      legalName = 'Dingshengda Machinery Co., Ltd.'
+      tagline = 'Оснащаем каждый растущий участок'
+      openingHours = 'Пн–Сб 08:00–18:00 (пекинское время)'
+      [languages.ru.params.address]
+        street = 'Уезд Инань, Линьи, Шаньдун'
+        postalCode = '276305'
+        city = 'Линьи'
+        region = 'Шаньдун'
+        country = 'Китай'
+        countryCode = 'CN'
+        mapURL = 'https://www.openstreetmap.org/search?query=Yinan%20Shandong'
+      [languages.ru.params.navCta]
+        label = 'Запросить цену'
+        url = '/ru/contact/'
+      [languages.ru.params.cta]
+        eyebrow = 'Следующий шаг'
+        title = 'Расскажите о целях по производству'
+        text = 'Подбор модели, монтаж или расходные материалы? Один разговор даст понятную рекомендацию и письменное коммерческое предложение.'
+        primaryLabel = 'Связаться с консультантом'
+        primaryURL = '/ru/contact/'
+        secondaryLabel = 'Посмотреть услуги'
+        secondaryURL = '/ru/services/'
+      [languages.ru.params.footer]
+        text = 'От производства и продажи Brick-оборудования до монтажа и поставки расходников. Шестнадцать лет мы делаем одно: поддерживаем стабильную работу линий на площадке.'
+      [languages.ru.params.contactForm]
+        successMessage = 'Заявка получена. Консультант свяжется с вами в течение одного рабочего дня.'
+      [[languages.ru.params.social]]
+        name = 'Эл. почта отдела продаж'
+        icon = 'mail'
+        url = 'mailto:shifengjixie668@gmail.com'
+      [[languages.ru.params.social]]
+        name = 'Телефон'
+        icon = 'phone'
+        url = 'tel:+8615863935779'
+      [[languages.ru.params.social]]
+        name = 'RSS'
+        icon = 'rss'
+        url = '/ru/index.xml'
+
+  # -------------------------------------------------------------------------
+  # 法语 Français
+  # -------------------------------------------------------------------------
+  [languages.fr]
+    label = 'Français'
+    weight = 5
+    locale = 'fr-FR'
+    contentDir = 'content/fr'
+    timeZone = 'Asia/Shanghai'
+    [languages.fr.params]
+      description = 'Dingshengda Machinery fabrique et vend des machines à briques, assure l’installation et fournit les consommables des lignes de production de briques.'
+      companyName = 'Machines Dingshengda'
+      legalName = 'Dingshengda Machinery Co., Ltd.'
+      tagline = 'Équiper chaque lieu en développement'
+      openingHours = 'Lun–Sam 08:00–18:00 (heure de Pékin)'
+      [languages.fr.params.address]
+        street = 'Comté de Yinan, Linyi, Shandong'
+        postalCode = '276305'
+        city = 'Linyi'
+        region = 'Shandong'
+        country = 'Chine'
+        countryCode = 'CN'
+        mapURL = 'https://www.openstreetmap.org/search?query=Yinan%20Shandong'
+      [languages.fr.params.navCta]
+        label = 'Demander un devis'
+        url = '/fr/contact/'
+      [languages.fr.params.cta]
+        eyebrow = 'Prochaine étape'
+        title = 'Parlez-nous de votre objectif de production'
+        text = 'Choix du modèle, installation ou consommables ? Un échange suffit pour obtenir une recommandation claire et un devis écrit.'
+        primaryLabel = 'Contacter un conseiller'
+        primaryURL = '/fr/contact/'
+        secondaryLabel = 'Voir nos services'
+        secondaryURL = '/fr/services/'
+      [languages.fr.params.footer]
+        text = 'De la fabrication et la vente de machines à briques à l’installation et à la fourniture de consommables. Seize ans concentrés sur un seul objectif : garder vos lignes en production sur site.'
+      [languages.fr.params.contactForm]
+        successMessage = 'Message reçu. Un conseiller vous contactera sous un jour ouvré.'
+      [[languages.fr.params.social]]
+        name = 'E-mail commercial'
+        icon = 'mail'
+        url = 'mailto:shifengjixie668@gmail.com'
+      [[languages.fr.params.social]]
+        name = 'Téléphone'
+        icon = 'phone'
+        url = 'tel:+8615863935779'
+      [[languages.fr.params.social]]
+        name = 'RSS'
+        icon = 'rss'
+        url = '/fr/index.xml'
+
+  # -------------------------------------------------------------------------
+  # 阿拉伯语 العربية (RTL)
+  # -------------------------------------------------------------------------
+  [languages.ar]
+    label = 'العربية'
+    weight = 6
+    locale = 'ar-SA'
+    direction = 'rtl'
+    contentDir = 'content/ar'
+    timeZone = 'Asia/Shanghai'
+    [languages.ar.params]
+      description = 'تقوم شركة Dingshengda Machinery بتصنيع وبيع آلات صنع الطوب، وتقديم خدمات التركيب، وتوريد المواد الاستهلاكية لخطوط إنتاج الطوب.'
+      companyName = 'آلات دينغشينغدا'
+      legalName = 'Dingshengda Machinery Co., Ltd.'
+      tagline = 'تجهيز كل مكان ينمو'
+      openingHours = 'الإثنين–السبت 08:00–18:00 (بتوقيت بكين)'
+      [languages.ar.params.address]
+        street = 'مقاطعة يينان، لينيي، شاندونغ'
+        postalCode = '276305'
+        city = 'لينيي'
+        region = 'شاندونغ'
+        country = 'الصين'
+        countryCode = 'CN'
+        mapURL = 'https://www.openstreetmap.org/search?query=Yinan%20Shandong'
+      [languages.ar.params.navCta]
+        label = 'اطلب عرض سعر'
+        url = '/ar/contact/'
+      [languages.ar.params.cta]
+        eyebrow = 'الخطوة التالية'
+        title = 'أخبرنا بهدفك من الإنتاج'
+        text = 'اختيار الماكينة أو التركيب أو المواد الاستهلاكية؟ محادثة واحدة تمنحك توصية واضحة وعرض سعر مكتوب.'
+        primaryLabel = 'تحدث مع مستشار'
+        primaryURL = '/ar/contact/'
+        secondaryLabel = 'اطلع على خدماتنا'
+        secondaryURL = '/ar/services/'
+      [languages.ar.params.footer]
+        text = 'من تصنيع وبيع آلات الطوب إلى التركيب وتوريد المواد الاستهلاكية. ستة عشر عاماً نركز على أمر واحد: إبقاء خطوط الإنتاج تعمل بثبات في الموقع.'
+      [languages.ar.params.contactForm]
+        successMessage = 'تم الاستلام. سيتواصل معك المستشار خلال يوم عمل واحد.'
+      [[languages.ar.params.social]]
+        name = 'بريد المبيعات'
+        icon = 'mail'
+        url = 'mailto:shifengjixie668@gmail.com'
+      [[languages.ar.params.social]]
+        name = 'الهاتف'
+        icon = 'phone'
+        url = 'tel:+8615863935779'
+      [[languages.ar.params.social]]
+        name = 'RSS'
+        icon = 'rss'
+        url = '/ar/index.xml'
+
+  # -------------------------------------------------------------------------
+  # 葡萄牙语 Português
+  # -------------------------------------------------------------------------
+  [languages.pt]
+    label = 'Português'
+    weight = 7
+    locale = 'pt-PT'
+    contentDir = 'content/pt'
+    timeZone = 'Asia/Shanghai'
+    [languages.pt.params]
+      description = 'A Dingshengda Machinery produz e vende máquinas de fabricar tijolos, presta serviços de instalação e fornece consumíveis para linhas de produção de tijolos.'
+      companyName = 'Máquinas Dingshengda'
+      legalName = 'Dingshengda Machinery Co., Ltd.'
+      tagline = 'Equipar cada lugar em crescimento'
+      openingHours = 'Seg–Sáb 08:00–18:00 (hora de Pequim)'
+      [languages.pt.params.address]
+        street = 'Condado de Yinan, Linyi, Shandong'
+        postalCode = '276305'
+        city = 'Linyi'
+        region = 'Shandong'
+        country = 'China'
+        countryCode = 'CN'
+        mapURL = 'https://www.openstreetmap.org/search?query=Yinan%20Shandong'
+      [languages.pt.params.navCta]
+        label = 'Pedir orçamento'
+        url = '/pt/contact/'
+      [languages.pt.params.cta]
+        eyebrow = 'Próximo passo'
+        title = 'Conte-nos o seu objetivo de produção'
+        text = 'Seleção de modelo, instalação ou consumíveis? Uma conversa dá-lhe uma recomendação clara e um orçamento por escrito.'
+        primaryLabel = 'Falar com um consultor'
+        primaryURL = '/pt/contact/'
+        secondaryLabel = 'Ver os nossos serviços'
+        secondaryURL = '/pt/services/'
+      [languages.pt.params.footer]
+        text = 'Da produção e venda de máquinas de tijolos à instalação e fornecimento de consumíveis. Dezasseis anos focados numa só coisa: manter as linhas a produzir no local.'
+      [languages.pt.params.contactForm]
+        successMessage = 'Recebido. Um consultor entrará em contacto consigo num dia útil.'
+      [[languages.pt.params.social]]
+        name = 'E-mail de vendas'
+        icon = 'mail'
+        url = 'mailto:shifengjixie668@gmail.com'
+      [[languages.pt.params.social]]
+        name = 'Telefone'
+        icon = 'phone'
+        url = 'tel:+8615863935779'
+      [[languages.pt.params.social]]
+        name = 'RSS'
+        icon = 'rss'
+        url = '/pt/index.xml'
+
+  # -------------------------------------------------------------------------
+  # 德语 Deutsch
+  # -------------------------------------------------------------------------
+  [languages.de]
+    label = 'Deutsch'
+    weight = 8
+    locale = 'de-DE'
+    contentDir = 'content/de'
+    timeZone = 'Asia/Shanghai'
+    [languages.de.params]
+      description = 'Dingshengda Machinery produziert und vertreibt Ziegelmaschinen, bietet Montagedienstleistungen an und liefert Verbrauchsmaterialien für Ziegelproduktionslinien.'
+      companyName = 'Dingshengda Maschinen'
+      legalName = 'Dingshengda Machinery Co., Ltd.'
+      tagline = 'Ausstattung für jeden wachsenden Standort'
+      openingHours = 'Mo–Sa 08:00–18:00 (Pekinger Zeit)'
+      [languages.de.params.address]
+        street = 'Landkreis Yinan, Linyi, Shandong'
+        postalCode = '276305'
+        city = 'Linyi'
+        region = 'Shandong'
+        country = 'China'
+        countryCode = 'CN'
+        mapURL = 'https://www.openstreetmap.org/search?query=Yinan%20Shandong'
+      [languages.de.params.navCta]
+        label = 'Angebot anfordern'
+        url = '/de/contact/'
+      [languages.de.params.cta]
+        eyebrow = 'Nächster Schritt'
+        title = 'Erzählen Sie uns Ihr Produktionsziel'
+        text = 'Modellauswahl, Montage oder Verbrauchsmaterial? Ein Gespräch bringt eine klare Empfehlung und ein schriftliches Angebot.'
+        primaryLabel = 'Mit einem Berater sprechen'
+        primaryURL = '/de/contact/'
+        secondaryLabel = 'Unsere Leistungen ansehen'
+        secondaryURL = '/de/services/'
+      [languages.de.params.footer]
+        text = 'Von der Herstellung und dem Verkauf von Ziegelmaschinen bis zu Montage und Verbrauchsmaterial. Sechzehn Jahre mit einem Ziel: Produktionslinien vor Ort stabil in Betrieb halten.'
+      [languages.de.params.contactForm]
+        successMessage = 'Eingegangen. Ein Berater meldet sich innerhalb eines Werktags bei Ihnen.'
+      [[languages.de.params.social]]
+        name = 'Vertriebs-E-Mail'
+        icon = 'mail'
+        url = 'mailto:shifengjixie668@gmail.com'
+      [[languages.de.params.social]]
+        name = 'Telefon'
+        icon = 'phone'
+        url = 'tel:+8615863935779'
+      [[languages.de.params.social]]
+        name = 'RSS'
+        icon = 'rss'
+        url = '/de/index.xml'

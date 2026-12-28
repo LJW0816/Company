@@ -17,7 +17,7 @@
           {{ with $g.desc }}<p class="ref-pcat__desc">{{ . }}</p>{{ end }}
         </div>
         {{ with $g.images }}
-        <span class="ref-pcat__count">{{ len . }} {{ if eq site.Language.Lang "en" }}photos{{ else }}张实拍{{ end }}</span>
+        <span class="ref-pcat__count">{{ len . }} {{ T "photo_label" }}</span>
         {{ end }}
       </div>
       {{ with $g.images }}

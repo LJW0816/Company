@@ -1,0 +1,89 @@
+line:
+  kicker: DINGSHENGDA MACHINERY
+  title: Ligne automatique de production de briques
+  title2: Solution complète clé en main
+  text: Du dosage et du mélange au convoyage, au moulage et à la palettisation automatique, toute la ligne fonctionne en synchronisme avec une production stable pour les briqueteries moyennes et grandes.
+  tags:
+  - Dosage automatique
+  - Moulage de précision
+  - Palettisation automatique
+  image: images/showcase/line-machine.webp
+showcase:
+  kicker: DINGSHENGDA MACHINERY
+  title: Briques Dingshengda
+  title2: Machine de fabrication
+  text: 'Nos principaux produits comprennent : machines hydrauliques entièrement automatiques à briques, machines semi-automatiques, malaxeurs à béton, palettes GMT, ainsi que des lignes complètes de dosage,
+    convoyage et empilage et autres équipements associés.'
+  cards:
+  - images/showcase/card-press.webp
+  - images/showcase/card-line.webp
+  - images/showcase/card-plant.webp
+  main: images/showcase/main-machine.webp
+  bg: images/showcase/blue-workshop.jpg
+pallet:
+  title: RÉSISTANCE À LA PRESSION ET AUX CHOCS, À L’USURE ET À LA CORROSION, LONGUE DURÉE DE VIE ET HAUTE RÉSISTANCE.
+  button: Voir les produits
+  url: /fr/services/maintenance-parts/gmt-pallets/
+  panels:
+  - images/pallets/panel-dark.jpg
+  - images/pallets/panel-bundle.jpg
+  - images/pallets/panel-grey.jpg
+  circles:
+  - images/pallets/circle-dark.jpg
+  - images/pallets/circle-bundle.jpg
+  - images/pallets/circle-top.jpg
+  bg: images/pallets/pallet-bg.jpg
+about:
+  kicker: À PROPOS DE NOUS
+  title: À propos de Dingshengda
+  lead: Concentrés sur la R&D et la fabrication de machines pour blocs de béton et briques de ciment
+  heading: Qualité constante des machines et service après-vente fiable
+  body: Shandong Brick Making Machinery Co., Ltd. (DSD Machinery) est située à Linyi, près du port de Qingdao en Chine, avec un accès pratique à l’exportation. Nous sommes un fabricant professionnel spécialisé
+    dans la R&D et la production de machines pour blocs de béton et briques de ciment. Avec plus de 20 ans d’expérience, notre usine s’est bâti une solide réputation mondiale grâce à la qualité stable de
+    ses machines et à un service après-vente fiable. Nos équipements sont exportés en Afrique, au Moyen-Orient, en Asie du Sud-Est et en Amérique latine. De nombreux clients ont visité notre atelier pour
+    inspecter les machines, qui leur ont permis de créer des usines de briques rentables.
+  points:
+  - Concentrés sur la R&D et la fabrication de machines pour blocs de béton et briques de ciment
+  - Machines exportées en Afrique, au Moyen-Orient, en Asie du Sud-Est et en Amérique latine
+  - Vous êtes invités à inspecter nos équipements dans notre atelier ; nos machines aident les usines locales à devenir rentables
+  more: En savoir plus →
+products:
+  kicker: PRODUITS & SERVICES
+  title: Produits et services
+  lead: Quatre compétences, une équipe pour toute la ligne de production
+  more: Voir les détails →
+why:
+  kicker: NOS AVANTAGES
+  title: Pourquoi nous choisir ?
+  lead: Choisir notre équipement vous apporte une efficacité de production plus stable, des coûts d’exploitation réduits et une meilleure qualité de produit. Avec nous, bénéficiez d’un service transfrontalier
+    serein à chaque étape.
+  cards:
+  - icon: cost
+    title: Moins de coûts, plus d’efficacité
+    body: Grâce à 26 ans d’expérience, notre nouvelle conception réduit le coût énergétique par brique de 20 yuans et le coût d’achat des composants clés de 15 % par rapport à la moyenne du marché.
+  - icon: custom
+    title: Personnalisation professionnelle
+    body: Selon votre site, vos matières premières et votre capacité, nous concevons des lignes de production sur mesure et assurons un suivi individuel tout au long du projet.
+  - icon: service
+    title: Service après-vente à vie
+    body: Même après la garantie, nous assurons la réparation et le remplacement des pièces, avec un suivi régulier et des conseils de maintenance pour prolonger la durée de vie de l’équipement.
+  - icon: response
+    title: Réponse 24/7
+    body: Notre équipe technique multilingue est disponible 24 h/24, 7 j/7. Nos partenaires à l’étranger assurent l’installation et la mise en service sur site. Pièces gratuites pendant la garantie et diagnostic
+      à distance pour résoudre 90 % des pannes courantes.
+gallery:
+  kicker: ''
+  title: ''
+  captions:
+  - Machine à briques formant des blocs de béton
+  - Malaxeur et système de dosage alimentant la ligne
+  - Machine d’emballage enveloppant les briques finies
+testimonials:
+  kicker: CLIENTS
+  title: Paroles de clients
+  lead: L’avis d’un responsable de production vaut mieux qu’une brochure
+cta:
+  kicker: CONTACTEZ-NOUS
+  title: Parlez-nous de votre objectif de production
+  text: Choix de la machine, conditions d’installation ou consommables ? Un échange vous donnera une réponse claire.
+  primary: Parler à un conseiller

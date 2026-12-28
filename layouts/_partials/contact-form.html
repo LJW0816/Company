@@ -13,10 +13,7 @@
 {{- $action := $form.action | default "" -}}
 {{- $live := ne $action "" -}}
 {{- $honeypot := $form.honeypot | default "_gotcha" -}}
-{{- $en := eq site.Language.Lang "en" -}}
-{{- $budgets := site.Params.contactBudgets | default (cond $en
-    (slice "Under $25k" "$25k – $60k" "$60k – $120k" "Above $120k" "Not sure yet")
-    (slice "25万以下" "25万 – 60万" "60万 – 120万" "120万以上" "暂不确定")) -}}
+{{- $budgets := site.Params.contactBudgets | default (slice (T "budget_1") (T "budget_2") (T "budget_3") (T "budget_4") (T "budget_5")) -}}
 
 <form
   class="stack"
@@ -78,12 +75,6 @@
         <span class="form-field__hint" id="contact-message-hint">{{ i18n "formMessageHint" }}</span>
       </div>
 
-      <div class="form-grid__full">
-        <label class="form-consent">
-          <input type="checkbox" name="consent" value="yes" required />
-          <span>{{ i18n "formConsent" }}</span>
-        </label>
-      </div>
     </div>
 
     <div class="form-status" role="status" aria-live="polite" hidden></div>

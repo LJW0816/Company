@@ -1,7 +1,7 @@
 {{- /* Single machine detail panel for the left-nav switcher. Params: model, detail, en, productsURL, panelID, active */ -}}
 {{- $model := .model -}}
 {{- $detail := .detail -}}
-{{- $en := .en -}}
+{{- $p := site.LanguagePrefix -}}
 {{- $productsURL := .productsURL -}}
 {{- $panelID := .panelID -}}
 {{- $active := .active -}}
@@ -35,7 +35,7 @@
         </button>
         {{ end }}
         {{ if $detail.video }}
-        <button class="ref-mxd-thumb ref-mxd-thumb-video" type="button" data-mixer-thumb="{{ $imgCount }}" aria-label="{{ if $en }}Video{{ else }}视频{{ end }}">
+        <button class="ref-mxd-thumb ref-mxd-thumb-video" type="button" data-mixer-thumb="{{ $imgCount }}" aria-label="{{ T "video_label" }}">
           <span class="ref-mxd-thumb-play">▶</span>
         </button>
         {{ end }}
@@ -43,7 +43,7 @@
       {{ end }}
       {{ else }}
       <div class="ref-mxd-stage">
-        <span class="ref-mxd-ph">{{ if $en }}Photo to be added{{ else }}图片待添加{{ end }}</span>
+        <span class="ref-mxd-ph">{{ T "photo_to_be_added" }}</span>
       </div>
       {{ end }}
     </div>
@@ -63,12 +63,12 @@
         </div>
         {{ end }}
       </div>
-      <a class="ref-mxd-quote" href="{{ if $en }}/en/contact/{{ else }}/contact/{{ end }}">{{ $detail.quote }}</a>
+      <a class="ref-mxd-quote" href="{{ $p }}/contact/">{{ $detail.quote }}</a>
     </div>
   </div>
 
   {{ with $detail.tabs }}
-  <nav class="ref-mxd-tabs" aria-label="{{ if $en }}Product details{{ else }}产品详情{{ end }}">
+  <nav class="ref-mxd-tabs" aria-label="{{ T "product_details" }}">
     {{ range . }}
     {{ if eq .jump "products" }}
     <a class="ref-mxd-tab ref-mxd-tab-link" href="{{ $productsURL }}">{{ .label }} →</a>

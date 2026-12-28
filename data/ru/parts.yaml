@@ -1,0 +1,674 @@
+kicker: ЦЕНТР ЗАПЧАСТЕЙ
+title: Центр запчастей
+lead: Смесители, поддоны GMT и запчасти другого оборудования
+categories:
+- id: mixers
+  title: Смеситель
+  bg: images/parts/mixer-card-bg.jpg
+  types:
+  - id: jw
+    title: Бетономешалка с вертикальным валом JW
+    detail:
+      title: Бетономешалка с вертикальным валом JW
+      features:
+      - label: 'Multi-function block production:'
+        text: Produces all kinds of building blocks, such as hollow bricks, standard bricks and porous bricks.
+      - label: 'Flexible and adaptable:'
+        text: Ideal for small and medium brick plants, rural housing and urban infrastructure projects.
+      - label: 'Low cost, easy installation:'
+        text: No complex infrastructure required, enabling fast production start-up and stable performance.
+      brandLabel: 'Бренд:'
+      brand: Машины Dingshengda
+      quote: Запросить цену
+      tabs:
+      - id: specs
+        label: Характеристики
+        body: Vertical concrete pan mixers (also known as forced pan mixers or steel pan mixers) are small and medium-sized concrete mixing machines that integrate loading, mixing and unloading. The name
+          comes from the circular opening of the drum (the rim) and the vertical arrangement of the mixing shaft. Compact in structure, easy to move and offering high mixing uniformity, they are suitable
+          for construction sites, precast component factories, small batching plants and rural infrastructure projects. They can mix plastics, dry-hard materials, lightweight aggregate concrete, mortar
+          and other materials.
+        specTable:
+          headers:
+          - Модель
+          - JW350
+          - JW400
+          - JW500
+          - JW700
+          - JW1000
+          - JW1200
+          rows:
+          - - Производительность
+            - '500'
+            - '600'
+            - '750'
+            - '900'
+            - '1200'
+            - '1500'
+          - - Выгрузка за цикл
+            - '350'
+            - '400'
+            - '500'
+            - '750'
+            - '1000'
+            - '1200'
+          - - Частота вращения (об/мин)
+            - '21'
+            - '21'
+            - '40'
+            - '40'
+            - '45'
+            - '45'
+          - - Мощность двигателя
+            - 5.5KW
+            - 7.5KW
+            - 7.5KW
+            - 11KW
+            - 15KW
+            - 18.5KW
+          - - Габариты
+            - 1.25M*1.25M*1.2M
+            - 1.5M*1.5M*1.35M
+            - 1.6M*1.6M*1.4M
+            - 1.8M*1.8M*1.5M
+            - 2M*2M*1.5M
+            - 2.2M*2.2M*1.65M
+          - - Масса машины
+            - 400KG
+            - 600KG
+            - 750KG
+            - 950KG
+            - 1200KG
+            - 1500KG
+      - id: application
+        label: Применение
+        items:
+        - title: Small building material plants
+          text: Can be paired with a complete block production line for continuous operation, stably mixing dry-hard concrete raw materials with uniform discharge, meeting the demand for continuous batch
+            production and keeping the line running smoothly.
+        - title: Individual brick plants
+          text: A popular supporting device for small and medium brick plants, specially suited to mixing brick-making raw materials. With strong mixing power and uniform blending, it effectively improves
+            the forming quality of green bricks and reduces the waste rate.
+        - title: On-site brick making at construction sites
+          text: Highly mobile, it can be placed directly at the construction site to mix raw materials on the spot and use them immediately, eliminating long-distance material transport and making the schedule
+            more flexible, ideal for on-site block production.
+        - title: Custom special brick production
+          text: Special brick types such as paving bricks, colorful interlocking bricks and irregular landscape bricks demand precise raw material ratios. This mixer blends materials thoroughly to ensure
+            the forming quality of special bricks.
+        - title: Cement precast component production
+          text: Used to produce curbstones, drainage covers, concrete spacers and small precast components. With stable mixing results, it is a commonly used device in cement precast product factories.
+      - id: advantages
+        label: Преимущества
+        items:
+        - title: 'Small building material plants: even mixing, stable output'
+          text: The forced mixing structure with multiple mixing arms blends dry-hard brick-making raw materials thoroughly, resisting caking and keeping an even dry-wet balance. It effectively ensures
+            the forming quality of green bricks and cement precast components, greatly reduces the waste rate, and suits all kinds of block production lines.
+        - title: 'Individual brick plants: sturdy, wear-resistant and long-lasting'
+          text: The frame is thickened and reinforced, while mixing blades and liners are made of wear-resistant materials that resist impact and corrosion. Ideal for long continuous operation in brick
+            plants, it is not prone to damage and offers a longer service life.
+        - title: 'On-site brick making: one machine for many uses, wide application'
+          text: It can be set up directly at the construction site to mix raw materials on the spot and use them immediately, eliminating long-distance material transport. It meets the production needs
+            of standard bricks, paving bricks and various precast components.
+        - title: 'Custom special bricks: stable operation, flexible layout'
+          text: With ample power, it runs with little vibration and low noise. The compact vertical disc structure occupies little space and supplies raw materials steadily, ensuring stable forming of special
+            bricks such as paving bricks and irregular landscape bricks.
+        - title: Easy maintenance, readily available spare parts
+          text: Core components such as the forming cylinder and conveyor motor use mature, well-known brands, with ample spare parts in the market and low procurement costs. The simplified structure makes
+            faults easy to spot and troubleshooting simple and time-saving.
+      - id: more
+        label: Другая продукция
+        jump: products
+      images:
+      - images/mixers/mixer-main.jpg
+      - images/mixers/t1.jpg
+      - images/mixers/t2.jpg
+      - images/mixers/t3.jpg
+      - images/mixers/t4.jpg
+      - images/mixers/t5.jpg
+  - id: js
+    title: Принудительная бетономешалка с двумя валами JS
+    detail:
+      title: Принудительная бетономешалка с двумя валами JS
+      features:
+      - label: 'Two-in-one, station-ready:'
+        text: This series works both as a standalone unit and, together with a PLD series batching machine, as a simple concrete batching plant — it can serve as the main mixer of a station.
+      - label: 'For construction sites and large / medium plants:'
+        text: JS series mixers are widely used at construction sites and in large and medium concrete product factories, with a capacity of 25 to 50 cubic meters per hour, often serving as the host machine
+          of a batching plant.
+      - label: 'Handles all concrete grades:'
+        text: The JS series mixing host is mainly used to produce concrete of various grades, from dry-hard to low-plasticity concrete.
+      - label: 'Leg height by model:'
+        text: The leg height is designed in different specifications according to the model, adapting to different sites and layout requirements.
+      brandLabel: 'Бренд:'
+      brand: Машины Dingshengda
+      quote: Запросить цену
+      tabs:
+      - id: specs
+        label: Характеристики
+        body: The JS double-shaft forced concrete mixer is a forced-action mixing machine. Two mixing shafts rotate in opposite directions inside the drum, with blades forcibly turning and shearing the
+          materials for uniform mixing and high efficiency. It is suitable for dry-hard concrete, plastic concrete, lightweight aggregate concrete and mortar. Often combined with a batching plant and feeding
+          system to form a mixing station, it is widely used in small and medium batching plants, precast component factories and various construction sites.
+        specTable:
+          headers:
+          - Модель
+          - JS500
+          - JS750
+          - JS1000
+          rows:
+          - - Discharge capacity (L)
+            - '500'
+            - '750'
+            - '1000'
+          - - Feeding capacity (L)
+            - '800'
+            - '1200'
+            - '1600'
+          - - Productivity (m³/h)
+            - ≥25
+            - ≥35
+            - ≥50
+          - - Mixing motor power (kW)
+            - '18.5'
+            - '30'
+            - '37'
+          - - Winch motor power (kW)
+            - '5.5'
+            - '7.5'
+            - '11'
+          - - Mixing shaft speed (r/min)
+            - '28'
+            - '26'
+            - '24'
+          - - Discharge height (mm)
+            - '1500'
+            - '1500'
+            - '1500'
+          - - Machine weight (kg)
+            - '3100'
+            - '4900'
+            - '6500'
+          - - Overall dimensions (L×W×H mm)
+            - 4461×1825×2186
+            - 4951×2025×2300
+            - 5600×2200×2400
+      - id: application
+        label: Применение
+        items:
+        - title: Small and medium batching plants
+          text: Serves as the host mixer of a batching plant, working with a PLD series batching machine and feeding system to supply concrete continuously and stably for batch production.
+        - title: Precast component factories
+          text: Used to produce precast concrete components such as curbstones, utility trenches and small beams and slabs, with uniform mixing and consistent discharge that ensures molding quality.
+        - title: Construction sites
+          text: Suitable for concrete mixing at all kinds of building construction sites, with ample capacity to keep up with continuous pouring of main structures.
+        - title: Municipal and road works
+          text: Supplies concrete for roads, bridges and culverts, with stable mixing quality and support for the various concrete grades required by these projects.
+        - title: Commercial concrete supply
+          text: Works as the host mixer of a small commercial concrete station, with fast discharge and high efficiency, continuously supplying concrete of various grades to nearby areas.
+      - id: advantages
+        label: Преимущества
+        items:
+        - title: Double-shaft forced mixing, uniform and efficient
+          text: Two mixing shafts rotate in opposite directions, with blades forcibly turning and shearing the materials, so both dry-hard and plastic concrete are mixed quickly and evenly with high efficiency.
+        - title: Ample capacity, fast discharge
+          text: Capacity covers 25 to 50 cubic meters per hour, with rapid discharge and little residue, supporting continuous operation for batching plants and large construction demand.
+        - title: Wear-resistant, durable, stable operation
+          text: Mixing blades and liners are made of wear-resistant materials, impact- and corrosion-resistant, suitable for long continuous operation; the whole machine runs with low vibration and noise.
+        - title: Two-in-one, flexible configuration
+          text: Works standalone or as part of a batching plant with batching machine and feeding system; leg height is designed differently by model to adapt to different site layouts.
+        - title: Easy maintenance, accessible parts
+          text: Mature structure with faults that are easy to spot and troubleshoot; parts are readily available on the market at low cost, making daily maintenance quick and easy.
+      - id: more
+        label: Другая продукция
+        jump: products
+      images:
+      - images/mixers/js500.jpg
+      - images/mixers/js750.jpg
+      - images/mixers/js1000.jpg
+- id: gmt-pallets
+  title: Поддоны GMT
+  bg: images/parts/pallet-card-bg.jpg
+  extraLabel: GMT Pallet Quality Inspection Video
+  extraVideos:
+  - src: /videos/gmt-quality-1.mp4
+    poster: /images/gmt-quality-1.jpg
+    title: White Pallet Handling
+  - src: /videos/gmt-quality-2.mp4
+    poster: /images/gmt-quality-2.jpg
+    title: Black Pallet Stress Test
+  - src: /videos/gmt-quality-3.mp4
+    poster: /images/gmt-quality-3.jpg
+    title: Pallet Hammer Impact Test
+  - src: /videos/gmt-quality-4.mp4
+    poster: /images/gmt-quality-4.jpg
+    title: Forklift Loading Test
+  - src: /videos/gmt-quality-5.mp4
+    poster: /images/gmt-quality-5.jpg
+    title: Pallet Load-bearing Test
+  types:
+  - id: gmt-white
+    title: Белый стеклопластиковый поддон
+    detail:
+      title: Белый стеклопластиковый поддон
+      features:
+      - label: 'High strength & clean look:'
+        text: Made of GMT glass-fiber composite material, with strong load capacity and a clean, bright white surface.
+      - label: 'Easy inspection & stable performance:'
+        text: The white color allows quick quality checks and offers excellent wear and weather resistance.
+      - label: 'Wide use & ideal replacement:'
+        text: Suitable for stationary and mobile brick machines and steam curing; replaces wood, bamboo and plastic pallets.
+      - label: 'Модель:'
+        text: White
+      brandLabel: 'Бренд:'
+      brand: Машины Dingshengda
+      quote: Запросить цену
+      tabs:
+      - id: specs
+        label: Характеристики
+        body: The white fiberglass brick pallet is a handling platform designed for brick making. Its core is GMT glass-fiber-reinforced thermoplastic composite (long glass-fiber-reinforced polypropylene),
+          formed under high temperature and pressure. It is bright white throughout, with high strength, weather resistance, wear resistance and easy quality inspection. It is especially suited to bricks
+          requiring a better surface finish, and is a high-quality replacement for wood, bamboo and ordinary plastic pallets. It works with stationary and mobile brick machines throughout the steam curing
+          process.
+        specTable:
+          headers:
+          - Характеристики
+          - Прочность
+          - Качество
+          - Сравнение
+          rows:
+          - - Жёсткость
+            - Elastic modulus 3.7 GPa
+            - No deformation
+            - More rigid than solid wood pallets of the same thickness
+          - - High load capacity
+            - Max load 2.0 tons, flexural strength 51.0 MPa
+            - Withstands high pressure and heavy loads without cracking
+            - Higher capacity than PVC and solid wood pallets of the same thickness
+          - - Износостойкость
+            - Rockwell hardness 70
+            - Long service life
+            - Better than plywood and bamboo-wood pallets
+          - - Ударопрочность
+            - Withstands 20 kJ/m² impact
+            - Vibration-resistant, drop-resistant, no cracking
+            - Better than plywood and solid wood pallets
+      - id: application
+        label: Применение
+        items:
+        - title: Крупные, средние и малые кирпичные заводы
+          text: Ideal for decentralized brick-making projects, working continuously with all types of brick machine lines.
+        - title: Крупные заводы стройматериалов
+          text: Suited to batch production of bricks, with stable carrying capacity and high handling efficiency.
+        - title: Линии паротермообработки
+          text: Withstands high temperature and humidity, fits steam curing, and resists deformation and aging.
+        - title: Высокогорные и жаркие регионы
+          text: Strong weather resistance; dimensions and performance stay stable from -40℃ to 80℃.
+      - id: advantages
+        label: Преимущества
+        items:
+        - title: Better material performance
+          text: Reinforced with high-quality alkali-free glass fiber and combined with an aging-resistant, high-strength resin system, formed under high temperature and pressure. Evenly distributed, high
+            fiber content gives far higher bending and compressive strength than wood and ordinary plastic pallets, even exceeding some black fiberglass pallets. It resists cracking, peeling and deformation
+            under the high-pressure impact and frequent handling of brick forming, lasting up to 10 times longer than ordinary wood pallets and greatly reducing replacement costs and downtime.
+        - title: Strong weather & wear resistance
+          text: The board has excellent chemical stability and withstands long-term erosion from cement slurry, acid and alkali solutions and humid environments. Used outdoors or in hot, humid workshops,
+            it will not rot, mold or rust. It also resists both high and low temperatures, keeping its dimensions and performance stable from -40℃ to 80℃.
+        - title: Excellent surface performance
+          text: The support board is smooth and flat with good demoulding performance, so bricks do not stick after forming. This effectively avoids chipped corners and edges, improving the qualified rate
+            of finished bricks. The white surface reflects more light than dark pallets, letting workers observe brick forming more easily and spot production defects in time.
+        - title: Eco-friendly and recyclable
+          text: The production process is pollution-free, with no odor or harmful gas emissions during use, meeting environmental production requirements. Scrapped pallets can be recycled and reprocessed
+            (crushed as filler for other glass-fiber products) without causing solid-waste pollution, in line with green manufacturing.
+        - title: Flexible and customizable
+          text: Sizes can be customized to the brick machine and brick specifications (e.g. length 200-1300 mm, width 50-500 mm, thickness 20-50 mm). Standard bricks, hollow bricks, paving bricks and irregular
+            shapes can all be matched precisely. The board stays flat and resists deformation over long use, ensuring dimensional accuracy of bricks and meeting the high standards of automated production
+            lines.
+      - id: more
+        label: Другая продукция
+        jump: products
+      images:
+      - images/parts/pallets/white-fiberglass-pallet.jpg
+  - id: gmt-black
+    title: Black Fiberglass Pallet
+    detail:
+      title: Black Fiberglass Brick Machine Pallet
+      features:
+      - label: 'High strength & durability:'
+        text: Made of GMT glass-fiber-reinforced thermoplastic, with excellent load capacity and wear resistance.
+      - label: 'Weather-resistant & low maintenance:'
+        text: Performs reliably in harsh working environments and requires minimal maintenance.
+      - label: 'Ideal replacement for traditional pallets:'
+        text: An economical alternative to wood, bamboo and ordinary plastic pallets in large-scale brick production.
+      - label: 'Модель:'
+        text: Black
+      brandLabel: 'Бренд:'
+      brand: Машины Dingshengda
+      quote: Запросить цену
+      tabs:
+      - id: specs
+        label: Характеристики
+        body: The black fiberglass brick machine pallet is a load-bearing and handling platform designed for brick making. Its core material is glass-fiber-reinforced thermoplastic composite (GMT), formed
+          at high temperature. It is black, with high strength, weather resistance, wear resistance and low maintenance. It is a cost-effective choice for large-scale brick production and replaces wood,
+          bamboo and ordinary plastic pallets under harsh working conditions. It is suitable for the entire process of stationary and mobile brick machines as well as steam curing.
+        specTable:
+          headers:
+          - Характеристики
+          - Прочность
+          - Качество
+          - Сравнение
+          rows:
+          - - Жёсткость
+            - Elastic modulus 3.7 GPa
+            - No deformation
+            - More rigid than solid wood pallets of the same thickness
+          - - High load capacity
+            - Max load 2.0 tons, flexural strength 51.0 MPa
+            - Withstands high pressure and heavy loads without cracking
+            - Higher capacity than PVC and solid wood pallets of the same thickness
+          - - Износостойкость
+            - Rockwell hardness 70
+            - Long service life
+            - Better than plywood and bamboo-wood pallets
+          - - Ударопрочность
+            - Withstands 20 kJ/m² impact
+            - Vibration-resistant, drop-resistant, no cracking
+            - Better than plywood and solid wood pallets
+      - id: application
+        label: Применение
+        items:
+        - title: Крупные, средние и малые кирпичные заводы
+          text: Ideal for decentralized brick-making projects, working continuously with all types of brick machine lines.
+        - title: Крупные заводы стройматериалов
+          text: Suited to batch production of bricks, with stable carrying capacity and high handling efficiency.
+        - title: Линии паротермообработки
+          text: Withstands high temperature and humidity, fits steam curing, and resists deformation and aging.
+        - title: Высокогорные и жаркие регионы
+          text: Strong weather resistance; dimensions and performance stay stable from -40℃ to 80℃.
+      - id: advantages
+        label: Преимущества
+        items:
+        - title: High strength and impact resistance
+          text: Excellent bending and compressive strength withstands high pressure and frequent impact during brick forming, resisting cracking and deformation, with a life far longer than ordinary wood
+            and plastic pallets.
+        - title: Wear and corrosion resistance
+          text: The smooth surface and stable material resist brick friction, cement slurry erosion and humid conditions during machine operation, and will not scratch, corrode or age easily.
+        - title: Lightweight and easy to handle
+          text: Lighter than PVC pallets, suitable for manual or mechanical handling, reducing labor intensity and machine load while saving energy.
+        - title: Dimensional stability
+          text: Minimally affected by temperature and humidity changes, it resists expansion and deformation, ensuring brick dimensional accuracy and avoiding tilting or scratching caused by board deformation.
+        - title: Specifications and sizes
+          text: Multiple sizes can be customized, with thickness generally between 20 and 50 mm. Made to customer requirements, it suits colored facing bricks, curbstones, tactile paving bricks, hollow
+            bricks and more.
+        - title: Wide application range
+          text: Widely used in petroleum, chemical, mining and building-material industries, suitable for all types of brick machines, especially non-fired brick machines.
+      - id: more
+        label: Другая продукция
+        jump: products
+      images:
+      - images/parts/pallets/black-fiberglass-pallet.jpg
+  - id: gmt-steel-edge
+    title: Steel-Edge Fiberglass Pallet
+    detail:
+      title: GMT Fiberglass Half-Wrapped Steel-Edge Pallet
+      features:
+      - label: 'Localized steel reinforcement:'
+        text: High-strength steel plates protect the fork-entry sides and the most worn corners.
+      - label: 'Lightweight yet durable structure:'
+        text: The GMT glass-fiber core boosts overall load capacity while keeping weight low.
+      - label: 'Cost-performance balance:'
+        text: Ideal for medium brick machines and mobile or semi-automated production lines.
+      - label: 'Модель:'
+        text: GMT
+      brandLabel: 'Бренд:'
+      brand: Машины Dingshengda
+      quote: Запросить цену
+      tabs:
+      - id: specs
+        label: Характеристики
+        body: The half-wrapped steel-edge fiber brick pallet is a locally reinforced load-bearing platform optimized for medium-to-heavy brick making. It uses GMT glass-fiber-reinforced polypropylene as
+          the core material, wrapping high-strength steel plates only around high-wear areas such as the fork-entry sides and corners, formed under high pressure and fixed with bolts. It keeps the lightness
+          of ordinary fiberglass pallets while using targeted steel protection to solve weak points, meeting the needs of small and medium automated lines and mobile brick production — the first choice
+          balancing cost and durability.
+        specTable:
+          headers:
+          - Характеристики
+          - Прочность
+          - Качество
+          - Сравнение
+          rows:
+          - - Жёсткость
+            - Elastic modulus 3.7 GPa
+            - No deformation
+            - More rigid than solid wood pallets of the same thickness
+          - - High load capacity
+            - Max load 2.0 tons, flexural strength 51.0 MPa
+            - Withstands high pressure and heavy loads without cracking
+            - Higher capacity than PVC and solid wood pallets of the same thickness
+          - - Износостойкость
+            - Rockwell hardness 70
+            - Long service life
+            - Better than plywood and bamboo-wood pallets
+          - - Ударопрочность
+            - Withstands 20 kJ/m² impact
+            - Vibration-resistant, drop-resistant, no cracking
+            - Better than plywood and solid wood pallets
+      - id: application
+        label: Применение
+        items:
+        - title: Крупные, средние и малые кирпичные заводы
+          text: Ideal for decentralized brick-making projects, working continuously with all types of brick machine lines.
+        - title: Крупные заводы стройматериалов
+          text: Suited to batch production of bricks, with stable carrying capacity and high handling efficiency.
+        - title: Линии паротермообработки
+          text: Withstands high temperature and humidity, fits steam curing, and resists deformation and aging.
+        - title: Высокогорные и жаркие регионы
+          text: Strong weather resistance; dimensions and performance stay stable from -40℃ to 80℃.
+      - id: advantages
+        label: Преимущества
+        items:
+        - title: Targeted reinforcement
+          text: Half-wrapped steel edges reinforce only the high-stress, impact-prone edges (such as the long sides at the infeed and outfeed), precisely solving edge cracking, separation and wear of pure
+            fiber pallets — the core contact areas of friction between pallet and equipment. During brick pressing and machine handling, steel edge protection extends edge life by 2-3 times, greatly reducing
+            loss from pallet scrapping due to edge damage.
+        - title: Balanced rigidity
+          text: Combining fiber with steel raises the pallet's overall bending strength by 10%-15%. It resists bending and deformation under heavy loads, meeting production loads while avoiding the heavy
+            and impractical result of over-steeling.
+        - title: Higher cost performance
+          text: Compared with fully wrapped steel-edge pallets, the half-wrapped version uses only 1/3-1/2 of the steel, with a purchase price between pure fiber and fully wrapped pallets, saving 20%-30%
+            versus fully wrapped ones. After edge reinforcement, the pallet lasts more than twice as long as pure fiber pallets, needing no frequent replacement and reducing downtime and changeover loss.
+            Long-term combined cost is only 60%-70% of pure fiber pallets.
+        - title: Weather and corrosion resistance
+          text: The fiber core (made of glass fiber and resin) resists slurry erosion and moisture deformation, while steel edges are galvanized or painted for corrosion resistance. Even in outdoor storage,
+            hot humid workshops or coastal high-salt environments, it will not rust, corrode or age, with wide temperature adaptability (-30℃-75℃). Brick plants in different climates can use it stably without
+            extra maintenance.
+      - id: more
+        label: Другая продукция
+        jump: products
+      images:
+      - images/parts/pallets/steel-edge-pallet.jpg
+  - id: gmt-black-white
+    title: Black & White Fiberglass Pallet
+    detail:
+      title: Black & White Fiberglass Brick Machine Pallet
+      features:
+      - label: 'Black-and-white mixed material:'
+        text: Made of black-and-white glass-fiber composite, with a black-and-white mottled surface and a dense, uniform texture.
+      - label: 'High strength and wear resistance:'
+        text: Strong load capacity, wear and weather resistant, suited to long continuous handling on brick machines.
+      - label: 'Economical choice:'
+        text: Cost-effective, replacing wood, bamboo and ordinary plastic pallets to reduce brick-handling costs.
+      - label: 'Модель:'
+        text: Black & white
+      brandLabel: 'Бренд:'
+      brand: Машины Dingshengda
+      quote: Запросить цену
+      tabs:
+      - id: specs
+        label: Характеристики
+        body: The black-and-white fiberglass brick machine pallet is a load-bearing platform designed for brick making. It is made of glass-fiber-reinforced thermoplastic composite formed under high temperature
+          and pressure, with a natural black-and-white mottled surface. It offers high strength, weather resistance, wear resistance and easy inspection, with stable carrying capacity and resistance to
+          deformation. It is an economical replacement for wood, bamboo and ordinary plastic pallets, suitable for the whole process of brick forming and curing on stationary and mobile brick machines.
+        specTable:
+          headers:
+          - Характеристики
+          - Прочность
+          - Качество
+          - Сравнение
+          rows:
+          - - Жёсткость
+            - Elastic modulus 3.7 GPa
+            - No deformation
+            - More rigid than solid wood pallets of the same thickness
+          - - High load capacity
+            - Max load 2.0 tons, flexural strength 51.0 MPa
+            - Withstands high pressure and heavy loads without cracking
+            - Higher capacity than PVC and solid wood pallets of the same thickness
+          - - Износостойкость
+            - Rockwell hardness 70
+            - Long service life
+            - Better than plywood and bamboo-wood pallets
+          - - Ударопрочность
+            - Withstands 20 kJ/m² impact
+            - Vibration-resistant, drop-resistant, no cracking
+            - Better than plywood and solid wood pallets
+      - id: application
+        label: Применение
+        items:
+        - title: Крупные, средние и малые кирпичные заводы
+          text: Ideal for decentralized brick-making projects, working continuously with all types of brick machine lines.
+        - title: Крупные заводы стройматериалов
+          text: Suited to batch production of bricks, with stable carrying capacity and high handling efficiency.
+        - title: Линии паротермообработки
+          text: Withstands high temperature and humidity, fits steam curing, and resists deformation and aging.
+        - title: Высокогорные и жаркие регионы
+          text: Strong weather resistance; dimensions and performance stay stable from -40℃ to 80℃.
+      - id: advantages
+        label: Преимущества
+        items:
+        - title: Uniform material, stable load
+          text: The glass-fiber composite is formed under high temperature and pressure, giving a dense, uniform material with excellent bending and compressive strength that resists cracking, peeling and
+            deformation under the high-pressure impact and frequent handling of brick forming.
+        - title: Wear and weather resistant, long life
+          text: The wear-resistant, chemically stable surface withstands long-term erosion from cement slurry, acid and alkali solutions and humid conditions, and will not rot, mold or rust outdoors or
+            in hot, humid workshops.
+        - title: Smooth demoulding, tidy bricks
+          text: The board is flat and smooth with good demoulding performance, so bricks do not stick after forming, effectively avoiding chipped corners and edges and improving the qualified rate of finished
+            bricks.
+        - title: Economical, replaces traditional pallets
+          text: Cost-effective and lasting far longer than ordinary wood pallets, it reduces frequent replacement costs and downtime, making it an ideal replacement for wood, bamboo and ordinary plastic
+            pallets.
+        - title: Индивидуальные размеры
+          text: Sizes can be customized to the brick machine and brick specifications, matching standard bricks, hollow bricks, paving bricks and irregular shapes precisely to meet diverse production needs.
+      - id: more
+        label: Другая продукция
+        jump: products
+      images:
+      - images/parts/pallets/blackwhite-fiberglass-pallet.jpg
+  - id: gmt-hemp-fiber
+    title: Hemp Fiber Pallet
+    detail:
+      title: Hemp Fiber Brick Machine Pallet
+      features:
+      - label: 'Hemp-fiber reinforced material:'
+        text: Made of hemp fiber and composite base material by pressing, with a dense board surface and light weight — an economical choice that continues the tradition of fiber pallets.
+      - label: 'Light and easy to handle:'
+        text: Low weight makes carrying and stacking easy, suited to daily brick handling and the pace of small and medium brick plants.
+      - label: 'Practical value:'
+        text: Meets the load and demoulding needs of regular brick making, with low purchase cost and easy replacement to keep line investment reasonable.
+      - label: 'Модель:'
+        text: Hemp fiber
+      brandLabel: 'Бренд:'
+      brand: Машины Dingshengda
+      quote: Запросить цену
+      tabs:
+      - id: specs
+        label: Характеристики
+        body: The hemp fiber brick machine pallet is a load-bearing platform for regular brick-making conditions, made of hemp fiber and composite base material by pressing. It has a flat surface, light
+          weight and easy handling, providing stable support for brick forming and curing and meeting the needs of small and medium brick plants and daily production. With economical purchase and running
+          costs, it is a practical replacement for wood pallets and bamboo plywood.
+        specTable:
+          headers:
+          - Характеристики
+          - Прочность
+          - Качество
+          - Сравнение
+          rows:
+          - - Жёсткость
+            - Elastic modulus 2.4 GPa
+            - Resists deformation in regular conditions
+            - Meets daily brick-making load requirements
+          - - Load capacity
+            - Max load 1.2 tons, flexural strength 32.0 MPa
+            - Fits regular brick weight and stacking
+            - Suited to the handling rhythm of small and medium lines
+          - - Износостойкость
+            - Rockwell hardness 55
+            - Surface resists cement slurry
+            - More durable than wood and bamboo plywood pallets
+          - - Ударопрочность
+            - Withstands 12 kJ/m² impact
+            - Vibration-resistant, no cracking
+            - Meets the strength needed for regular forming and handling
+      - id: application
+        label: Применение
+        items:
+        - title: Small & medium brick plants
+          text: Ideal for regular output and decentralized brick-making projects, suited to daily continuous handling.
+        - title: New and trial-run brick plants
+          text: A sensible choice to control initial investment, allowing quick start-up and easy replacement.
+        - title: Mobile brick machines
+          text: Lightweight and easy to carry, suited to mobile brick-making and on-site handling.
+        - title: Natural curing lines at ambient temperature
+          text: Fits regular curing processes and general climate conditions.
+      - id: advantages
+        label: Преимущества
+        items:
+        - title: Lightweight, easy to handle
+          text: The hemp-fiber composite is light, making manual carrying and board stacking easier, reducing labour intensity and improving on-site handling efficiency.
+        - title: Meets regular brick-making needs
+          text: The flat surface gives stable support and smooth demoulding, fitting standard bricks, hollow bricks and other common types to keep daily product quality consistent.
+        - title: Economical, controls cost
+          text: Lower purchase investment and easy replacement effectively reduce initial line costs and daily wear expense, ideal for budget-sensitive customers.
+        - title: Moisture resistant, worry-free use
+          text: Does not absorb water, rot or rust, and adapts to humid workshops and cement slurry conditions, with simple daily maintenance and stable service life.
+        - title: Индивидуальные размеры
+          text: Sizes can be customized to the brick machine and brick specifications, matching standard bricks, hollow bricks, paving bricks and other common types.
+      - id: more
+        label: Другая продукция
+        jump: products
+      images:
+      - images/parts/pallets/hemp-fiber-pallet.jpg
+- id: others
+  title: Другое оборудование
+  bg: images/parts/others-card-bg.jpg
+  products:
+  - name: Palletizer
+    model: For all brick machine models
+    spec: Auto-palletizing after forming
+    image: images/parts/others/palletizer.jpg
+    desc: The palletizer handles automatic stacking after the bricks are formed. Bricks coming off the machine are conveyed to the palletizer, which stacks them neatly onto pallets in a set pattern, replacing
+      manual handling, reducing labor intensity and improving stacking efficiency. It produces stable, uniform stacks for easy transport and curing, and works with all brick machine models.
+  - name: Secondary Face-Feeder
+    model: For colored bricks
+    spec: Second-layer color facing
+    image: images/parts/others/color-feeder.jpg
+    desc: The secondary face-feeder is a dedicated unit for producing colored paving and decorative bricks. It applies a second layer of material during forming, spreading a colored facing evenly over the
+      brick surface for a clean, consistent finish. Feed volume and thickness are adjustable to save colored raw material while keeping every brick uniformly colored, ideal for batch production of colored
+      bricks.
+  - name: Board Feeder
+    model: For all brick machine models
+    spec: Auto-feeds pallets into the machine
+    image: images/parts/others/board-feeder.jpg
+    desc: The board feeder is installed at the brick machine's board-loading station and automatically feeds pallets into the machine. It delivers pallets one by one to the forming position in sync with
+      the machine cycle, removing the need to place pallets by hand. Stable, accurate feeding reduces misalignment and waiting time, improving continuous operation of the whole line.
+  - name: Brick Machine Mold
+    model: Custom by size and brick type
+    spec: Various shapes available
+    image: images/parts/others/mold.jpg
+    desc: Brick machine molds are forming molds custom-made to the brick type and size you need, producing standard bricks, hollow bricks, paving bricks, grass-paver bricks and more. Made from wear-resistant
+      steel, they offer precise dimensions and smooth demoulding, giving bricks clean edges and a tidy finish. Custom production from drawings or samples is supported to meet different brick types and output
+      requirements.
+  - name: Mobile Palletizer
+    model: Mobile · yard stacking
+    spec: Stacks bricks after curing
+    image: images/parts/others/mobile-palletizer.jpg
+    desc: The mobile palletizer stacks bricks after they have cured in the yard. Mounted on a travelling chassis, it moves freely around the yard and uses a boom and clamp to stack cured bricks, making
+      them easy to store and load for transport. It is especially suited to large sites where bricks need natural curing, cutting manual handling and improving stacking and transfer efficiency.

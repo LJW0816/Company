@@ -1,0 +1,89 @@
+line:
+  kicker: DINGSHENGDA MACHINERY
+  title: Linha automática de produção de tijolos
+  title2: Solução completa chave na mão
+  text: Da dosagem e mistura ao transporte, moldagem e paletização automática, toda a linha funciona sincronizada com produção estável para fábricas médias e grandes.
+  tags:
+  - Dosagem automática
+  - Moldação de precisão
+  - Paletização automática
+  image: images/showcase/line-machine.webp
+showcase:
+  kicker: DINGSHENGDA MACHINERY
+  title: Tijolos Dingshengda
+  title2: Máquina de fabricação
+  text: 'Os nossos principais produtos incluem: máquinas hidráulicas totalmente automáticas de tijolos, máquinas semiautomáticas, misturadoras de betão, paletes GMT, bem como linhas completas de dosagem,
+    transporte e empilhamento e outros equipamentos auxiliares.'
+  cards:
+  - images/showcase/card-press.webp
+  - images/showcase/card-line.webp
+  - images/showcase/card-plant.webp
+  main: images/showcase/main-machine.webp
+  bg: images/showcase/blue-workshop.jpg
+pallet:
+  title: RESISTENTE À PRESSÃO E AOS IMPACTOS, RESISTENTE AO DESGASTE E À CORROSÃO, LONGA VIDA ÚTIL E ALTA RESISTÊNCIA.
+  button: Ver produtos
+  url: /pt/services/maintenance-parts/gmt-pallets/
+  panels:
+  - images/pallets/panel-dark.jpg
+  - images/pallets/panel-bundle.jpg
+  - images/pallets/panel-grey.jpg
+  circles:
+  - images/pallets/circle-dark.jpg
+  - images/pallets/circle-bundle.jpg
+  - images/pallets/circle-top.jpg
+  bg: images/pallets/pallet-bg.jpg
+about:
+  kicker: SOBRE NÓS
+  title: Sobre a Dingshengda
+  lead: Focados no I&D e produção de máquinas para blocos de betão e tijolos de cimento
+  heading: Qualidade estável das máquinas e serviço pós-venda fiável
+  body: A Shandong Brick Making Machinery Co., Ltd. (DSD Machinery) está localizada em Linyi, perto do porto de Qingdao na China, com acesso cómodo à exportação. Somos um fabricante profissional dedicado
+    ao I&D e à produção de máquinas para blocos de betão e tijolos de cimento. Com mais de 20 anos de experiência, a nossa fábrica conquistou uma sólida reputação na indústria mundial do tijolo graças à
+    qualidade estável das máquinas e a um serviço pós-venda fiável. Os nossos equipamentos são exportados para África, Médio Oriente, Sudeste Asiático e América Latina. Muitos clientes visitaram a nossa
+    oficina para inspecionar os equipamentos, e as nossas máquinas ajudaram-nos a construir fábricas de tijolos rentáveis.
+  points:
+  - Focados no I&D e produção de máquinas para blocos de betão e tijolos de cimento
+  - Máquinas exportadas para África, Médio Oriente, Sudeste Asiático e América Latina
+  - Convidamos você a inspecionar os equipamentos na nossa oficina; as nossas máquinas ajudam as fábricas locais a serem rentáveis
+  more: Saber mais →
+products:
+  kicker: PRODUTOS E SERVIÇOS
+  title: Produtos e serviços
+  lead: Quatro competências, uma equipa para toda a linha de produção
+  more: Ver detalhes →
+why:
+  kicker: AS NOSSAS VANTAGENS
+  title: Porquê escolher-nos?
+  lead: Escolher o nosso equipamento oferece maior estabilidade de produção, menores custos operacionais e a melhor qualidade de produto, com um serviço transfronteiriço sem preocupações durante todo o
+    processo.
+  cards:
+  - icon: cost
+    title: Menores custos, maior eficiência
+    body: Com 26 anos de experiência, o nosso novo design reduz o custo energético por tijolo em 20 yuans e o custo de aquisição dos componentes principais é 15% inferior à média do mercado.
+  - icon: custom
+    title: Personalização profissional
+    body: De acordo com o seu local, matérias-primas e requisitos de capacidade, adaptamos soluções de linhas de produção de tijolos e oferecemos acompanhamento individual ao longo de todo o processo.
+  - icon: service
+    title: Serviço pós-venda para sempre
+    body: Mesmo após o período de garantia, continuamos a oferecer reparação e substituição de peças, com acompanhamento regular e conselhos de manutenção para prolongar a vida útil do equipamento.
+  - icon: response
+    title: Resposta 24/7
+    body: A nossa equipa técnica multilingue está online 24 horas por dia, 7 dias por semana. Parceiros no estrangeiro podem realizar instalação e arranque no local. Peças gratuitas durante a garantia e
+      diagnóstico remoto que resolve 90% das avarias comuns.
+gallery:
+  kicker: ''
+  title: ''
+  captions:
+  - Máquina de tijolos a formar blocos de betão
+  - Misturadora e sistema de dosagem a alimentar a linha
+  - Máquina de embalagem a embalar tijolos acabados
+testimonials:
+  kicker: CLIENTES
+  title: Vozes dos clientes
+  lead: A avaliação de um gestor de produção vale mais do que um folheto
+cta:
+  kicker: CONTACTE-NOS
+  title: Conte-nos o seu objetivo de produção
+  text: Seleção de modelo, condições de instalação ou consumíveis? Uma conversa dá-lhe uma resposta clara.
+  primary: Falar com um consultor

@@ -1,21 +1,22 @@
-{{ $en := eq site.Language.Lang "en" }}<!DOCTYPE html>
-<html lang="{{ or site.Language.Lang "zh-CN" }}">
+{{ $p := site.LanguagePrefix }}<!DOCTYPE html>
+{{ $ogLocale := "zh_CN" }}{{ if eq site.Language.Lang "en" }}{{ $ogLocale = "en_US" }}{{ else if eq site.Language.Lang "es" }}{{ $ogLocale = "es_ES" }}{{ else if eq site.Language.Lang "ru" }}{{ $ogLocale = "ru_RU" }}{{ else if eq site.Language.Lang "fr" }}{{ $ogLocale = "fr_FR" }}{{ else if eq site.Language.Lang "ar" }}{{ $ogLocale = "ar_SA" }}{{ else if eq site.Language.Lang "pt" }}{{ $ogLocale = "pt_PT" }}{{ else if eq site.Language.Lang "de" }}{{ $ogLocale = "de_DE" }}{{ end }}
+<html lang="{{ site.Language.Lang }}" dir="{{ site.Language.Direction | default "ltr" }}">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>{{ if .IsHome }}{{ if $en }}{{ site.Params.companyName }}{{ else }}{{ site.Title }}{{ end }}{{ else }}{{ .Title }} · {{ if $en }}{{ site.Params.companyName }}{{ else }}{{ site.Title }}{{ end }}{{ end }}</title>
+    <title>{{ if .IsHome }}{{ site.Params.companyName }}{{ else }}{{ .Title }} · {{ site.Params.companyName }}{{ end }}</title>
     <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}" />
     <meta name="theme-color" content="#5166d8" />
     <link rel="canonical" href="{{ .Permalink }}" />
     <meta name="author" content="{{ site.Params.companyName }}" />
     {{ with site.Params.seo.googleSiteVerification }}<meta name="google-site-verification" content="{{ . }}" />{{ end }}
     {{/* 社交分享 / Open Graph */}}
-    <meta property="og:site_name" content="{{ site.Title }}" />
+    <meta property="og:site_name" content="{{ site.Params.companyName }}" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="{{ if .IsHome }}{{ if $en }}{{ site.Params.companyName }}{{ else }}{{ site.Title }}{{ end }}{{ else }}{{ .Title | plainify }}{{ end }}" />
+    <meta property="og:title" content="{{ if .IsHome }}{{ site.Params.companyName }}{{ else }}{{ .Title | plainify }}{{ end }}" />
     <meta property="og:description" content="{{ with .Description }}{{ . | plainify | chomp }}{{ else }}{{ site.Params.description }}{{ end }}" />
     <meta property="og:url" content="{{ .Permalink }}" />
-    <meta property="og:locale" content="{{ if eq site.Language.Lang "en" }}en_US{{ else }}zh_CN{{ end }}" />
+    <meta property="og:locale" content="{{ $ogLocale }}" />
     <meta property="og:image" content="{{ site.Params.ogImage | relURL }}" />
     <meta name="twitter:card" content="summary_large_image" />
     {{ partial "head/favicon.html" . }}
@@ -26,53 +27,40 @@
   <body class="ref-body">
     <header class="ref-header">
       <div class="ref-container ref-nav-wrap">
-        <a class="ref-logo" href="{{ if $en }}/en/{{ else }}/{{ end }}" aria-label="{{ if $en }}Dingshengda Machinery{{ else }}鼎盛达机械首页{{ end }}">
+        <a class="ref-logo" href="{{ $p }}/" aria-label="{{ site.Params.companyName }}">
           <img class="ref-logo-img" src="/images/logo-mark.png" alt="" />
-          <span class="ref-logo-text">{{ if $en }}Dingshengda<span> Machinery</span>{{ else }}鼎盛达<span>机械</span>{{ end }}</span>
+          <span class="ref-logo-text">{{ if eq site.Language.Lang "zh-cn" }}鼎盛达<span>机械</span>{{ else }}Dingshengda<span> Machinery</span>{{ end }}</span>
         </a>
 
-        <button class="ref-nav-toggle" type="button" aria-label="{{ if $en }}Toggle navigation{{ else }}展开导航{{ end }}" aria-expanded="false">
+        <button class="ref-nav-toggle" type="button" aria-label="{{ T "toggle_navigation" }}" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
 
-        <nav class="ref-nav" aria-label="{{ if $en }}Primary{{ else }}主导航{{ end }}">
-          {{ if $en }}
-          <a class="ref-nav-link{{ if .IsHome }} is-active{{ end }}" href="/en/">Home</a>
-          <a class="ref-nav-link" href="/en/about/">About us</a>
+        <nav class="ref-nav" aria-label="{{ T "primary_navigation" }}">
+          <a class="ref-nav-link{{ if .IsHome }} is-active{{ end }}" href="{{ $p }}/">{{ T "nav_home" }}</a>
+          <a class="ref-nav-link" href="{{ $p }}/about/">{{ T "nav_about" }}</a>
           <div class="ref-nav-item">
-            <a class="ref-nav-link ref-has-dropdown" href="/en/services/" aria-expanded="false">Products <i class="caret"></i></a>
+            <a class="ref-nav-link ref-has-dropdown" href="{{ $p }}/services/" aria-expanded="false">{{ T "nav_products" }} <i class="caret"></i></a>
             <div class="ref-dropdown">
-              <a href="/en/services/#cat-automatic">Fully automatic machines</a>
-              <a href="/en/services/#cat-semi">Semi-automatic machines</a>
-              <a href="/en/services/maintenance-parts/">Consumables</a>
+              <a href="{{ $p }}/services/#cat-automatic">{{ T "nav_dropdown_automatic" }}</a>
+              <a href="{{ $p }}/services/#cat-semi">{{ T "nav_dropdown_semi" }}</a>
+              <a href="{{ $p }}/services/maintenance-parts/">{{ T "nav_dropdown_consumables" }}</a>
             </div>
           </div>
-          <a class="ref-nav-link" href="/en/services/maintenance-parts/">Parts</a>
-          <a class="ref-nav-link" href="/en/contact/">Contact us</a>
-          {{ else }}
-          <a class="ref-nav-link{{ if .IsHome }} is-active{{ end }}" href="/">首页</a>
-          <a class="ref-nav-link" href="/about/">关于我们</a>
-          <div class="ref-nav-item">
-            <a class="ref-nav-link ref-has-dropdown" href="/services/" aria-expanded="false">产品 <i class="caret"></i></a>
-            <div class="ref-dropdown">
-              <a href="/services/#cat-automatic">全自动机械</a>
-              <a href="/services/#cat-semi">半自动机械</a>
-              <a href="/services/maintenance-parts/">配套耗材</a>
-            </div>
-          </div>
-          <a class="ref-nav-link" href="/services/maintenance-parts/">配件</a>
-          <a class="ref-nav-link" href="/contact/">联系我们</a>
-          {{ end }}
+          <a class="ref-nav-link" href="{{ $p }}/services/maintenance-parts/">{{ T "nav_parts" }}</a>
+          <a class="ref-nav-link" href="{{ $p }}/contact/">{{ T "nav_contact" }}</a>
         </nav>
 
         <div class="ref-nav-tools">
-          <a class="ref-search-btn" href="{{ if $en }}/en/search/{{ else }}/search/{{ end }}" aria-label="{{ if $en }}Search{{ else }}站内搜索{{ end }}">⌕</a>
+          <a class="ref-search-btn" href="{{ $p }}/search/" aria-label="{{ T "search" }}">⌕</a>
           <div class="ref-lang-switch">
-            <label class="sr-only" for="ref-lang-select">{{ if $en }}Language{{ else }}语言{{ end }}</label>
-            <select id="ref-lang-select" aria-label="{{ if $en }}Select language{{ else }}选择语言{{ end }}" onchange="if (this.value) window.location.href = this.value;">
-              <option value="{{ .Permalink }}" selected>{{ if $en }}English{{ else }}中文{{ end }}</option>
-              {{ range .Translations }}
-              <option value="{{ .Permalink }}">{{ if eq .Language.Lang "zh-cn" }}中文{{ else }}English{{ end }}</option>
+            <label class="sr-only" for="ref-lang-select">{{ T "language" }}</label>
+            <select id="ref-lang-select" aria-label="{{ T "select_language" }}" onchange="if (this.value) window.location.href = this.value;">
+              {{ $curPath := strings.TrimPrefix $p .RelPermalink }}
+              {{ if not $curPath }}{{ $curPath = "/" }}{{ end }}
+              {{ range site.Languages }}
+              {{ $pfx := "" }}{{ if ne .Lang "zh-cn" }}{{ $pfx = printf "/%s" .Lang }}{{ end }}
+              <option value="{{ $pfx }}{{ $curPath }}"{{ if eq .Lang site.Language.Lang }} selected{{ end }}>{{ .Label }}</option>
               {{ end }}
             </select>
           </div>
@@ -88,65 +76,44 @@
       <div class="ref-container">
         <div class="ref-footer-grid">
           <div class="ref-footer-col ref-footer-about">
-            <h3>{{ if $en }}Dingshengda Machinery Co., Ltd.{{ else }}鼎盛达机械有限公司{{ end }}</h3>
-            {{ if $en }}
-            <p>Dingshengda Machinery supplies fully automatic brick machines, AAC block equipment and concrete mixers for construction worldwide. Precision engineering (±0.01 mm), ISO-compliant manufacturing and exports to 60+ countries have earned the trust of 500+ customers.</p>
-            <p class="ref-footer-strong">Request a quote today.</p>
-            <a class="ref-footer-quote" href="/en/contact/">Request a quote →</a>
-            {{ else }}
-            <p>鼎盛达机械有限公司为全球建筑提供全自动制砖机、AAC砌块设备和混凝土搅拌机。精密工程（±0.01毫米），符合ISO标准，出口至60+个国家。深受500+客户信赖。</p>
-            <p class="ref-footer-strong">今天就申请报价吧。</p>
-            <a class="ref-footer-quote" href="/contact/">申请报价 →</a>
-            {{ end }}
+            <h3>{{ T "footer_company_legal" }}</h3>
+            <p>{{ T "footer_about" }}</p>
+            <p class="ref-footer-strong">{{ T "footer_quote" }}</p>
+            <a class="ref-footer-quote" href="{{ $p }}/contact/">{{ T "footer_quote_link" }}</a>
           </div>
           <div class="ref-footer-col">
-            <h3>{{ if $en }}Our Products{{ else }}我们的产品{{ end }}</h3>
-            {{ if $en }}
-            <a href="/en/services/equipment-sales/">Fully automatic concrete hydraulic brick machine</a>
-            <a href="/en/services/equipment-sales/">Semi-automatic concrete brick machine</a>
-            <a href="/en/services/maintenance-parts/">GMT fiberglass brick pallet</a>
-            <a href="/en/services/equipment-sales/">Concrete pan mixer</a>
-            {{ else }}
-            <a href="/services/equipment-sales/">全自动混凝土液压制砖机</a>
-            <a href="/services/equipment-sales/">半自动混凝土制砖机</a>
-            <a href="/services/maintenance-parts/">GMT玻璃纤维砖机托盘</a>
-            <a href="/services/equipment-sales/">混凝土平口搅拌机</a>
-            {{ end }}
+            <h3>{{ T "footer_products" }}</h3>
+            <a href="{{ $p }}/services/equipment-sales/">{{ T "footer_prod_1" }}</a>
+            <a href="{{ $p }}/services/equipment-sales/">{{ T "footer_prod_2" }}</a>
+            <a href="{{ $p }}/services/maintenance-parts/">{{ T "footer_prod_3" }}</a>
+            <a href="{{ $p }}/services/equipment-sales/">{{ T "footer_prod_4" }}</a>
           </div>
           <div class="ref-footer-col">
-            <h3>{{ if $en }}Quick Links{{ else }}快速链接{{ end }}</h3>
-            {{ if $en }}
-            <a href="/en/">Home</a>
-            <a href="/en/services/">Products</a>
-            <a href="/en/services/maintenance-parts/">Parts</a>
-            <a href="/en/about/">About us</a>
-            <a href="/en/contact/">Contact us</a>
-            {{ else }}
-            <a href="/">首页</a>
-            <a href="/services/">产品</a>
-            <a href="/services/maintenance-parts/">配件</a>
-            <a href="/about/">关于我们</a>
-            <a href="/contact/">联系我们</a>
-            {{ end }}
+            <h3>{{ T "footer_quicklinks" }}</h3>
+            <a href="{{ $p }}/">{{ T "footer_link_home" }}</a>
+            <a href="{{ $p }}/services/">{{ T "footer_link_products" }}</a>
+            <a href="{{ $p }}/services/maintenance-parts/">{{ T "footer_link_parts" }}</a>
+            <a href="{{ $p }}/about/">{{ T "footer_link_about" }}</a>
+            <a href="{{ $p }}/contact/">{{ T "footer_link_contact" }}</a>
           </div>
           <div class="ref-footer-col">
-            <h3>{{ if $en }}Contact{{ else }}联系我们{{ end }}</h3>
-            <p>{{ if $en }}Address{{ else }}地址{{ end }}：中国山东省临沂市沂南县大庄经济开发区</p>
-            <p>{{ if $en }}Phone{{ else }}电话{{ end }}：<a href="tel:+8615863935779">+86-15863935779</a></p>
-            <p>{{ if $en }}Email{{ else }}邮箱{{ end }}：<a href="mailto:shifengjixie668@gmail.com">shifengjixie668@gmail.com</a></p>
+            <h3>{{ T "footer_contact" }}</h3>
+            <p>{{ T "footer_address" }}：{{ site.Params.address.street }}, {{ site.Params.address.country }}</p>
+            <p>{{ T "footer_phone" }}：<a href="tel:+8615863935779">+86-15863935779</a></p>
+            <p>{{ T "footer_email" }}：<a href="mailto:shifengjixie668@gmail.com">shifengjixie668@gmail.com</a></p>
           </div>
         </div>
         <div class="ref-footer-bottom">
-          <span>© {{ now.Year }} {{ site.Params.companyName }} {{ if $en }}All rights reserved.{{ else }}版权所有{{ end }}</span>
+          <span>© {{ now.Year }} {{ site.Params.companyName }} {{ T "footer_rights" }}</span>
           <span>
-            <a href="{{ if $en }}/en/legal/privacy/{{ else }}/legal/privacy/{{ end }}">{{ if $en }}Privacy{{ else }}隐私政策{{ end }}</a> ·
-            <a href="{{ if $en }}/en/legal/imprint/{{ else }}/legal/imprint/{{ end }}">{{ if $en }}Legal notice{{ else }}法律声明{{ end }}</a>
+            <a href="{{ $p }}/legal/privacy/">{{ T "footer_privacy" }}</a> ·
+            <a href="{{ $p }}/legal/imprint/">{{ T "footer_legal" }}</a>
           </span>
         </div>
       </div>
     </footer>
 
-    <a class="ref-back-top" href="#main" aria-label="{{ if $en }}Back to top{{ else }}返回顶部{{ end }}">↑</a>
+    <a class="ref-back-top" href="#main" aria-label="{{ T "back_to_top" }}">↑</a>
     <script src="/js/reference.js"></script>
   </body>
 </html>

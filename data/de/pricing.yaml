@@ -1,0 +1,41 @@
+- name: Installation & Commissioning
+  price: RMB 18,000
+  unit: per project, starting at
+  text: On-site installation, integrated commissioning and operator training for brick machines, mixers and packers, delivered against agreed acceptance criteria.
+  features:
+  - Site review within 48 hours in the city
+  - Positioning, levelling and wiring
+  - Line commissioning and loaded trial
+  - Operation and mould-change training
+  - Adjustments at project milestones
+  cta:
+    label: Ask for an installation quote
+    url: /de/contact/
+- name: Machine Purchase
+  price: From RMB 320,000
+  unit: depending on model
+  text: New machines and fully inspected used brick machines, with instalments, trade-in valuation and operator and servicing training at handover.
+  featured: true
+  badge: Most enquired
+  features:
+  - Own production workshop and machine warranty
+  - 128-point report for used machines
+  - Trade-in value against the deposit
+  - Operator training and service schedule
+  - Two follow-up visits in the first month
+  cta:
+    label: Get a machine quote
+    url: /de/contact/
+- name: Annual Consumables Supply
+  price: RMB 6,800
+  unit: per month, by machine
+  text: A consumables list built around your machine and brick type, with moulds, belts, filters and hydraulic parts in stock and supplied against a plan.
+  features:
+  - Consumables model and drawing list
+  - Annual usage estimate from capacity
+  - Priority shipping for common consumables
+  - Batch traceability on replacement
+  - Quarterly wear analysis
+  cta:
+    label: Learn about consumables
+    url: /de/contact/

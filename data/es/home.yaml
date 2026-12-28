@@ -1,0 +1,92 @@
+line:
+  kicker: DINGSHENGDA MACHINERY
+  title: Línea automática de producción de ladrillos
+  title2: Solución completa llave en mano
+  text: Desde el dosificado y la mezcla hasta el transporte, el moldeado y el paletizado automático, toda la línea funciona sincronizada con producción estable para plantas medianas y grandes.
+  tags:
+  - Dosificado automático
+  - Moldeado de precisión
+  - Paletizado automático
+  image: images/showcase/line-machine.webp
+showcase:
+  kicker: DINGSHENGDA MACHINERY
+  title: Ladrillos Dingshengda
+  title2: Máquina fabricante
+  text: 'Nuestros productos principales incluyen: máquinas hidráulicas totalmente automáticas para fabricar ladrillos, máquinas semiautomáticas, mezcladoras de hormigón, palés GMT, así como líneas completas
+    de dosificado, transporte y apilado y otros equipos auxiliares.'
+  cards:
+  - images/showcase/card-press.webp
+  - images/showcase/card-line.webp
+  - images/showcase/card-plant.webp
+  main: images/showcase/main-machine.webp
+  bg: images/showcase/blue-workshop.jpg
+pallet:
+  title: RESISTENTE A LA PRESIÓN Y LOS IMPACTOS, RESISTENTE AL DESGASTE Y A LA CORROSIÓN, LARGA VIDA ÚTIL Y ALTA RESISTENCIA.
+  button: Ver productos
+  url: /es/services/maintenance-parts/gmt-pallets/
+  panels:
+  - images/pallets/panel-dark.jpg
+  - images/pallets/panel-bundle.jpg
+  - images/pallets/panel-grey.jpg
+  circles:
+  - images/pallets/circle-dark.jpg
+  - images/pallets/circle-bundle.jpg
+  - images/pallets/circle-top.jpg
+  bg: images/pallets/pallet-bg.jpg
+about:
+  kicker: SOBRE NOSOTROS
+  title: Sobre Dingshengda
+  lead: Enfocados en la I+D y la producción de maquinaria para bloques de hormigón y ladrillos de cemento
+  heading: Calidad estable de las máquinas y servicio posventa de confianza
+  body: Shandong Brick Making Machinery Co., Ltd. (DSD Machinery) está ubicada en Linyi, cerca del puerto de Qingdao en China, con acceso cómodo a la exportación. Somos un fabricante profesional dedicado
+    a la I+D y producción de maquinaria para bloques de hormigón y ladrillos de cemento. Con más de 20 años de experiencia, nuestra fábrica ha ganado una sólida reputación en la industria mundial del ladrillo
+    gracias a la calidad estable de nuestras máquinas y un servicio posventa confiable. Nuestros equipos se han exportado a África, Oriente Medio, Sudeste Asiático y América Latina. Muchos clientes han
+    visitado nuestro taller para inspeccionar los equipos, y nuestras máquinas les han ayudado a construir plantas de ladrillos rentables.
+  points:
+  - Enfocados en la I+D y la producción de maquinaria para bloques de hormigón y ladrillos de cemento
+  - Máquinas exportadas a África, Oriente Medio, Sudeste Asiático y América Latina
+  - Le invitamos a inspeccionar los equipos en nuestro taller; nuestras máquinas ayudan a las plantas locales a ser rentables
+  more: Más información →
+products:
+  kicker: PRODUCTOS Y SERVICIOS
+  title: Productos y servicios
+  lead: Cuatro capacidades, un equipo para toda la línea de producción
+  more: Ver detalles →
+why:
+  kicker: NUESTRAS VENTAJAS
+  title: ¿Por qué elegirnos?
+  lead: Elegir nuestro equipo de fabricación de ladrillos le brinda una eficiencia de producción más estable, menores costes operativos y la mejor calidad de producto. Con nosotros disfrutará de un servicio
+    transfronterizo sin preocupaciones durante todo el proceso.
+  cards:
+  - icon: cost
+    title: Menores costes, mayor eficiencia
+    body: Con 26 años de experiencia en el sector, nuestro nuevo diseño reduce el coste energético por ladrillo en 20 yuanes y el coste de compra de los componentes clave es un 15% inferior a la media del
+      mercado, ayudando a los clientes a reducir sus costes de producción.
+  - icon: custom
+    title: Personalización profesional
+    body: Según su emplazamiento, materias primas y requisitos de capacidad, adaptamos soluciones de líneas de producción de ladrillos y ofrecemos seguimiento individual y personalización durante todo el
+      proceso.
+  - icon: service
+    title: Servicio posventa de por vida
+    body: Incluso después del periodo de garantía, seguimos ofreciendo reparación de equipos y sustitución de repuestos, con seguimiento periódico y consejos de mantenimiento para prolongar la vida útil
+      de la máquina.
+  - icon: response
+    title: Respuesta 24/7
+    body: Nuestro equipo técnico multilingüe está en línea 24 horas al día, 7 días a la semana. Los socios en el extranjero pueden ofrecer instalación y puesta en marcha in situ. Ofrecemos repuestos gratuitos
+      durante la garantía y diagnóstico remoto para resolver el 90% de las averías comunes.
+gallery:
+  kicker: ''
+  title: ''
+  captions:
+  - Máquina de ladrillos formando bloques de hormigón
+  - Mezcladora y sistema de dosificado alimentando la línea
+  - Máquina empaquetadora envolviendo ladrillos terminados
+testimonials:
+  kicker: CLIENTES
+  title: Voces de nuestros clientes
+  lead: La opinión de un jefe de producción vale más que un folleto
+cta:
+  kicker: CONTÁCTENOS
+  title: Cuéntenos su objetivo de producción
+  text: ¿Selección de máquina, condiciones de instalación o planificación de consumibles? Una conversación le dará una respuesta clara.
+  primary: Hablar con un asesor

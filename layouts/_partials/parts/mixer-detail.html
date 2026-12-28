@@ -3,15 +3,13 @@
 {{- $cid := .Params.category -}}
 {{- $cat := dict -}}
 {{- range $parts.categories }}{{ if eq .id $cid }}{{ $cat = . }}{{ end }}{{ end -}}
-{{- $en := eq site.Language.Lang "en" -}}
-{{- $base := "/services/maintenance-parts/" -}}
-{{- if $en }}{{ $base = "/en/services/maintenance-parts/" }}{{ end -}}
-{{- $productsURL := "/services/" -}}
-{{- if $en }}{{ $productsURL = "/en/services/" }}{{ end -}}
+{{- $p := site.LanguagePrefix -}}
+{{- $base := printf "%s/services/maintenance-parts/" $p -}}
+{{- $productsURL := printf "%s/services/" $p -}}
 <section class="ref-section ref-mxd">
   <div class="ref-container">
-    <nav class="ref-pcat-nav" aria-label="{{ if $en }}Parts categories{{ else }}配件分类{{ end }}">
-      <a href="{{ $base }}">{{ if $en }}All parts{{ else }}配件中心{{ end }}</a>
+    <nav class="ref-pcat-nav" aria-label="{{ T "parts_categories" }}">
+      <a href="{{ $base }}">{{ T "all_parts" }}</a>
       {{ range $parts.categories }}
       <a href="{{ $base }}{{ .id }}/"{{ if eq .id $cid }} class="is-active"{{ end }}>{{ .title }}</a>
       {{ end }}
@@ -54,7 +52,7 @@
               </div>
               {{ else }}
               <div class="ref-mxd-stage">
-                <span class="ref-mxd-ph">{{ if $en }}Photo to be added{{ else }}图片待添加{{ end }}</span>
+                <span class="ref-mxd-ph">{{ T "photo_to_be_added" }}</span>
               </div>
               {{ end }}
             </div>
@@ -74,12 +72,12 @@
                 </div>
                 {{ end }}
               </div>
-              <a class="ref-mxd-quote" href="{{ if $en }}/en/contact/{{ else }}/contact/{{ end }}">{{ $detail.quote }}</a>
+              <a class="ref-mxd-quote" href="{{ $p }}/contact/">{{ $detail.quote }}</a>
             </div>
           </div>
 
           {{ with $detail.tabs }}
-          <nav class="ref-mxd-tabs" aria-label="{{ if $en }}Product details{{ else }}产品详情{{ end }}">
+          <nav class="ref-mxd-tabs" aria-label="{{ T "product_details" }}">
             {{ range . }}
             {{ if eq .jump "products" }}
             <a class="ref-mxd-tab ref-mxd-tab-link" href="{{ $productsURL }}">{{ .label }} →</a>
@@ -144,8 +142,8 @@
               {{ else }}
               <div class="ref-mxd-stage">
                 <div class="ref-mxd-video-drop">
-                  <p class="ref-mxd-video-drop__title">{{ if $en }}No video uploaded yet{{ else }}尚未上传视频{{ end }}</p>
-                  <p class="ref-mxd-video-drop__hint">{{ if $en }}Video will appear here once uploaded.{{ else }}上传后视频将在此显示。{{ end }}</p>
+                  <p class="ref-mxd-video-drop__title">{{ T "no_video_yet" }}</p>
+                  <p class="ref-mxd-video-drop__hint">{{ T "no_video_hint" }}</p>
                 </div>
               </div>
               {{ end }}
@@ -155,17 +153,17 @@
               <div class="ref-mxd-rule"></div>
               <div class="ref-mxd-features">
                 <div class="ref-mxd-feature">
-                  <strong>{{ if $en }}Quality inspection{{ else }}质量检测{{ end }}</strong>
-                  <span>{{ if $en }}GMT pallet quality inspection videos, showing material structure, stress testing, hammer impact and forklift loading.{{ else }}GMT托板质量检测视频，展示托板材质结构、暴力踩踏、锤击强度与叉车搬运装载测试。{{ end }}</span>
+                  <strong>{{ T "quality_inspection" }}</strong>
+                  <span>{{ T "quality_inspection_desc" }}</span>
                 </div>
                 {{ with $cat.extraVideoUploadHint }}
                 <div class="ref-mxd-feature">
-                  <strong>{{ if $en }}How to upload{{ else }}如何上传{{ end }}</strong>
+                  <strong>{{ T "how_to_upload" }}</strong>
                   <span>{{ . }}</span>
                 </div>
                 {{ end }}
               </div>
-              <a class="ref-mxd-quote" href="{{ if $en }}/en/contact/{{ else }}/contact/{{ end }}">{{ if $en }}Contact us{{ else }}联系我们{{ end }}</a>
+              <a class="ref-mxd-quote" href="{{ $p }}/contact/">{{ T "contact_us" }}</a>
             </div>
           </div>
         </div>

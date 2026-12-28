@@ -1,0 +1,1089 @@
+machines:
+- model: QT8-15
+  detail:
+    title: QT8-15 Fully Automatic Concrete Brick Making Machine
+    features:
+    - label: 'Heavy-duty fully automatic system:'
+      text: Integrated electromechanical hydraulics with PLC intelligent control for stable, continuous production.
+    - label: 'Advanced vibration-pressure forming:'
+      text: Vertical directional vibration ensures high brick density, consistent quality and stable strength.
+    - label: 'Large-scale high-efficiency production:'
+      text: Designed for large-scale production of multiple block types, improving efficiency while supporting energy-saving and environmentally friendly manufacturing.
+    - label: 'Модель:'
+      text: QT8-15
+    brandLabel: 'Бренд:'
+    brand: Машины Dingshengda
+    quote: Запросить цену
+    images:
+    - images/machines/qt8-15.jpg
+    video: ''
+    videoInline: /videos/qt8-15.mp4?v=20261223
+    videoPoster: /images/qt8-15-video-poster.jpg?v=20261223
+    tabs:
+    - id: specs
+      label: Характеристики
+      body: The fully automatic QT8-15 brick making machine is an electromechanical-hydraulic integrated fully automatic hydraulic block forming machine. It is a heavy-duty brick making system combining
+        efficient production, intelligent control, energy saving and environmental protection. Using PLC intelligent control and vertical directional vibration-pressure forming technology, it is designed
+        for large building-material producers, engineering construction supporting plants and new wall-material processing factories. It enables automated mass production of various products such as uncured
+        bricks, permeable bricks, pavement bricks, hollow blocks and slope-protection bricks. As a core piece of equipment replacing traditional brick-making processes, it improves production efficiency
+        and product quality.
+      specTable:
+        headers:
+        - Параметр
+        - Значение
+        rows:
+        - - Тип
+          - Hollow block machine, paving brick machine, interlocking brick machine, kerbstone machine
+        - - Сырьё
+          - Crushed stone, sand, cement, stone dust and coal ash, cinder, slag, gangue, gravel, perlite and other industrial wastes.
+        - - Обработка
+          - Линия производства кирпича / формовачный станок
+        - - Размеры блоков
+          - 390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*200mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm
+        - - Происхождение
+          - Шаньдун, Китай
+        - - Ключевые преимущества
+          - Высокая точность, простота управления, долгий срок службы и безопасность
+        - - Основные узлы
+          - ПЛК, сосуд под давлением, двигатель, шестерни, насос, подшипники, редуктор
+        - - Вес (кг)
+          - 9800KG
+        - - Напряжение
+          - 380V
+        - - Способ
+          - Гидравлическое давление
+        - - Автоматизация
+          - Да
+        - - Габариты (Д*Ш*В)
+          - 8300*2800*2900mm
+        - - Номинальное давление
+          - 21Mpa
+        - - Возбуждающая сила
+          - 85KN
+        - - Частота вибрации
+          - 2800-5100 (r/min)
+        - - Тип вибрации
+          - Платформенная вибрация
+        - - Размер поддона
+          - 950*900*25mm
+        - - Цикл формования
+          - 15-20 seconds
+        - - Общая мощность
+          - 51KW
+    - id: application
+      label: Применение
+      items:
+      - title: Large building-material producers
+        text: Automated mass production of uncured bricks, permeable bricks, pavement bricks, hollow blocks and slope-protection bricks.
+      - title: Engineering construction supporting plants
+        text: Supplies paving bricks, kerbstones and slope-protection bricks for roads, squares and municipal projects.
+      - title: New wall-material processing factories
+        text: Uses cinder, slag and gangue to produce new wall materials, supporting environmentally friendly manufacturing.
+    - id: advantages
+      label: Преимущества
+      items:
+      - title: High-efficiency production
+        text: Automated mass production replaces traditional brick-making processes, significantly improving efficiency and product consistency.
+      - title: Intelligent control
+        text: PLC intelligent control combined with vertical directional vibration-pressure forming ensures high brick density and stable quality.
+      - title: Energy saving and environmental protection
+        text: Processes a variety of industrial wastes while balancing energy saving and environmental goals, ideal for new wall-material production.
+    - id: more
+      label: Другая продукция
+      jump: products
+- model: QT15-15
+  detail:
+    title: QT15-15 New Industrial Fully Automatic Hydraulic Brick Making Equipment
+    features:
+    - label: 'Flagship fully automatic system:'
+      text: Deep integration of mechanical, electrical and hydraulic systems with PLC intelligent control ensures high output and stable production.
+    - label: 'High-precision vibration and pressure forming:'
+      text: Strong vertical vibration combined with high-pressure composite forming produces dense, uniform blocks.
+    - label: 'Wide material compatibility and multi-spec output:'
+      text: Processes cement-based materials and a high proportion of industrial solid waste, producing 90+ types of uncured bricks for building, municipal, water conservancy and environmental projects.
+    - label: 'Модель:'
+      text: QT15-15
+    brandLabel: 'Бренд:'
+    brand: Машины Dingshengda
+    quote: Запросить цену
+    images:
+    - images/machines/qt15-15.jpg
+    video: ''
+    videoInline: /videos/qt15-15.mp4
+    videoPoster: /images/qt15-15-video-poster.jpg
+    tabs:
+    - id: specs
+      label: Характеристики
+      body: The QT15-15 is a flagship fully automatic hydraulic forming machine designed for large-scale production. It integrates mechanical, electrical and hydraulic technology with PLC intelligent control,
+        using vertical directional vibration and high-pressure composite forming as its core process. Its capacity and stability are a significant upgrade over the QT12-15, adapting to cement-based raw
+        materials and a high proportion of industrial solid waste. It produces 90+ types of uncured bricks and is a core machine for large brick plants, national solid waste resource demonstration projects
+        and cross-city infrastructure supporting production. It is widely used for large-scale material supply in building, municipal engineering, water conservancy and environmental protection.
+      specTable:
+        headers:
+        - Параметр
+        - Значение
+        rows:
+        - - Тип
+          - Hollow block machine, paving brick machine, interlocking brick machine, kerbstone machine
+        - - Сырьё
+          - Crushed stone, sand, cement, stone dust and coal ash, cinder, slag, gangue, gravel, perlite and other industrial wastes.
+        - - Обработка
+          - Линия производства кирпича / формовачный станок
+        - - Размеры блоков
+          - 390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*200mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm
+        - - Происхождение
+          - Шаньдун, Китай
+        - - Ключевые преимущества
+          - Высокая точность, простота управления, долгий срок службы и безопасность
+        - - Основные узлы
+          - ПЛК, сосуд под давлением, двигатель, шестерни, насос, подшипники, редуктор
+        - - Вес (кг)
+          - 15000KG
+        - - Напряжение
+          - 380V
+        - - Способ
+          - Гидравлическое давление
+        - - Автоматизация
+          - Да
+        - - Габариты (Д*Ш*В)
+          - 9350*3400*2900mm
+        - - Номинальное давление
+          - 21Mpa
+        - - Возбуждающая сила
+          - 110KN
+        - - Частота вибрации
+          - 2800-5100 (r/min)
+        - - Тип вибрации
+          - Платформенная вибрация
+        - - Размер поддона
+          - 1400*900*40mm
+        - - Цикл формования
+          - 15-20 seconds
+        - - Общая мощность
+          - 67KW
+    - id: application
+      label: Применение
+      items:
+      - title: Medium-sized uncured brick and building-material plants
+        text: Produces standard bricks and hollow blocks for self-built housing, real estate projects and municipal works.
+      - title: Municipal and landscape engineering
+        text: Customizes kerbstones, colored paving tiles and wall protection bricks for roads, squares and river management.
+      - title: On-site brick production
+        text: Large construction sites can produce bricks nearby to reduce transportation and cost losses.
+      - title: Special building-material production
+        text: Fully utilizes fly ash and coal gangue to produce insulation bricks and more.
+    - id: advantages
+      label: Преимущества
+      items:
+      - title: Full-process automation without interruption
+        text: From automatic raw-material measurement and feeding, multi-stage uniform distribution, high-pressure forming and automatic green-brick transport, to seamless connection with intelligent palletizing
+          and maintenance, the whole process runs continuously without operators. Compared with traditional manual assistance, production efficiency is increased by 60%, while key operating positions are
+          reduced and costs are significantly lowered.
+      - title: Ultra-high-strength structure and configuration
+        text: The body is integrally welded from Q345 high-strength steel plate, with double reinforcing ribs added to key load-bearing parts, increasing deformation resistance by 50% over ordinary models.
+          Core hydraulic components (pump, valves, cylinders) are selected from international top brands, and seals use high-pressure fluororubber. The mean time between failures (MTBF) exceeds 1,200 hours,
+          with an annual failure rate below 1%, greatly reducing economic losses from maintenance downtime.
+      - title: Upgraded wear resistance and service life
+        text: Mould surfaces receive a three-fold oxidation + chromium + nano-coating treatment with hardness above HRC62. Pallets are made of high-chromium wear-resistant cast iron (15% content), and conveyor
+          belts use 18 mm thick, tear-resistant and anti-aging rubber. Under normal use, the replacement cycle of wear parts is extended by 60% over ordinary models, and annual maintenance cost is reduced
+          by 40%.
+      - title: Optimized energy use and efficiency
+        text: Equipped with frequency-regulated motors and energy-saving hydraulic circuits, energy consumption is 25% lower than conventional models. The feeding system uses a four-fold design of five-stage
+          screening + high-frequency vibration + negative-pressure adsorption + automatic feeding, with raw-material filling error within 0.5% and utilization above 99.5%, cutting more than 1,500 tons of
+          raw-material waste per year and achieving dual cost savings in energy and materials to boost core competitiveness.
+    - id: faq
+      label: FAQ
+      items:
+      - title: What raw materials does the QT15-15 accept?
+        text: It handles cement-based materials and a high proportion of industrial solid waste such as fly ash, coal gangue and slag.
+      - title: What brick types can it produce?
+        text: More than 90 types of uncured bricks, including standard bricks, hollow blocks, kerbstones, colored paving tiles and slope-protection bricks.
+      - title: How automated is the machine?
+        text: Deep mechanical-electrical-hydraulic integration with PLC control enables uninterrupted operation from feeding to palletizing.
+    - id: more
+      label: Другая продукция
+      jump: products
+- model: QT6-15
+  detail:
+    title: QT6-15 Fully Automatic Brick Making Machine
+    features:
+    - label: 'High-performance hydraulic vibration forming:'
+      text: Four-column structure with high-pressure hydraulic high-frequency platform vibration ensures high block density and strength.
+    - label: 'Wide material range and product versatility:'
+      text: Compatible with concrete, fly ash, slag, coal gangue and recycled aggregate, producing a variety of block specifications.
+    - label: 'Medium-to-high capacity automation:'
+      text: Designed for medium and large uncured brick plants, balancing capacity, automation efficiency and overall investment cost.
+    - label: 'Модель:'
+      text: QT6-15
+    brandLabel: 'Бренд:'
+    brand: Машины Dingshengda
+    quote: Запросить цену
+    images:
+    - images/machines/qt6-15.jpg
+    video: ''
+    videoInline: /videos/qt6-15.mp4?v=20261223
+    videoPoster: /images/qt6-15-video-poster.jpg?v=20261223
+    tabs:
+    - id: specs
+      label: Характеристики
+      body: 'The QT6-15 is broadly similar to the QT5-15: a four-column hydraulic-vibration composite fully automatic uncured brick making machine. With ''high hydraulic pressure + high-frequency platform
+        vibration'' at its core, it works with concrete, fly ash, coal gangue, slag and recycled construction aggregate. It efficiently produces standard bricks, hollow blocks, perforated bricks, paving
+        bricks, kerbstones, slope-protection bricks and other building materials in multiple specifications. Focused on medium-to-high capacity, it suits medium-sized uncured brick plants, building-material
+        factories, municipal supporting projects and large construction sites. Balancing brick quality, automation efficiency and overall cost, it is the preferred model for medium-sized investors planning
+        large-scale uncured brick production.'
+      specTable:
+        headers:
+        - Параметр
+        - Значение
+        rows:
+        - - Тип
+          - Hollow block machine, paving brick machine, interlocking brick machine, kerbstone machine
+        - - Сырьё
+          - Crushed stone, sand, cement, stone dust and coal ash, cinder, slag, gangue, gravel, perlite and other industrial wastes.
+        - - Обработка
+          - Линия производства кирпича / формовачный станок
+        - - Размеры блоков
+          - 390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*200mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm
+        - - Происхождение
+          - Шаньдун, Китай
+        - - Ключевые преимущества
+          - Высокая точность, простота управления, долгий срок службы и безопасность
+        - - Основные узлы
+          - ПЛК, сосуд под давлением, двигатель, шестерни, насос, подшипники, редуктор
+        - - Вес (кг)
+          - 6500KG
+        - - Напряжение
+          - 380V
+        - - Способ
+          - Гидравлическое давление
+        - - Автоматизация
+          - Да
+        - - Габариты (Д*Ш*В)
+          - 7450*2450*2900mm
+        - - Номинальное давление
+          - 16Mpa
+        - - Возбуждающая сила
+          - 65KN
+        - - Частота вибрации
+          - 2800-5100 (r/min)
+        - - Тип вибрации
+          - Платформенная вибрация
+        - - Размер поддона
+          - 900*700*25mm
+        - - Цикл формования
+          - 15-20 seconds
+        - - Общая мощность
+          - 32KW
+    - id: application
+      label: Применение
+      items:
+      - title: Medium-sized uncured brick plants and building-material plants
+        text: Produces standard bricks and hollow blocks for self-built houses, real-estate projects and municipal works.
+      - title: Municipal and landscaping projects
+        text: Custom kerbstones, coloured paving bricks and slope-protection bricks for roads, squares and river management.
+      - title: On-site brick making
+        text: Large construction sites can supply bricks nearby, reducing transportation costs and losses.
+      - title: Special building-material production
+        text: Fully utilises fly ash/coal gangue to produce insulation bricks and similar products.
+    - id: advantages
+      label: Преимущества
+      items:
+      - title: Intelligent and convenient
+        text: Equipped with a PLC control system and touch-screen interface, it supports preset production parameters and real-time monitoring of machine status. Even beginners can get started quickly,
+          reducing manual operation difficulty. Every structure is designed around 'efficiency, stability and easy maintenance', ensuring a coherent production process and controllable product quality.
+      - title: Forming system
+        text: High-strength alloy guide sleeves are precision ground and paired with lubrication sets, keeping the upper mould from shifting during pressing, with error within 0.1mm and uniform thickness
+          for every brick.
+      - title: Hydraulic system
+        text: Dual-pump dual-circuit design provides stable oil supply, fast response and avoids sticking during pressing. The main pump handles high-pressure work such as forming and pressing, with output
+          pressure up to 25MPa; the auxiliary pump handles low-pressure operations such as mould opening/closing and feeding-port rotation, with output pressure of 10MPa. The two pumps work independently
+          to avoid power loss and improve response speed.
+      - title: Fabric system
+        text: A rotary fabric feeder distributes material evenly, with adjustable speed to reduce raw-material waste. It also works with materials of different particle sizes (such as fly ash, sand and
+          cement). Pallet distribution speed is adjusted by a variable-frequency motor (10-30r/min); together with an inclined scraper, material is layered into the mould, avoiding local shortages or stacking.
+          Raw-material filling error is kept within ±1%.
+    - id: more
+      label: Другая продукция
+      jump: products
+- model: QT5-15
+  detail:
+    title: QT5-15 Concrete Brick Making Machine
+    features:
+    - label: 'Four-column hydraulic vibration forming:'
+      text: Combines hydraulic pressure with platform vibration to produce high-strength, uniform blocks.
+    - label: 'Wide raw-material and product range:'
+      text: Processes concrete, fly ash, slag, coal gangue and recycled aggregate to produce a variety of block types.
+    - label: 'Efficient and cost-effective automation:'
+      text: Designed for medium-scale production, balancing product quality, output efficiency and investment cost.
+    - label: 'Модель:'
+      text: QT5-15
+    brandLabel: 'Бренд:'
+    brand: Машины Dingshengda
+    quote: Запросить цену
+    images:
+    - images/machines/qt5-15.jpg
+    video: ''
+    videoInline: /videos/qt5-15.mp4?v=20261223
+    videoPoster: /images/qt5-15-video-poster.jpg?v=20261223
+    tabs:
+    - id: specs
+      label: Характеристики
+      body: The QT5-15 is a fully automatic uncured brick making machine using a four-column hydraulic-vibration composite model. With 'hydraulic pressure + platform vibration' as its core process, it works
+        with concrete, fly ash, coal gangue, slag and recycled construction aggregate. It efficiently produces building materials in many specifications, such as standard bricks, hollow blocks, paving bricks,
+        kerbstones and slope-protection bricks. Focused on medium-scale production, it is widely used in medium-sized uncured brick plants, building-material factories, municipal supporting projects and
+        on-site brick making. Balancing brick quality, automation efficiency and overall cost, it is the preferred equipment for medium-sized investors entering the uncured brick sector.
+      specTable:
+        headers:
+        - Параметр
+        - Значение
+        rows:
+        - - Тип
+          - Hollow block machine, paving brick machine, interlocking brick machine, kerbstone machine
+        - - Сырьё
+          - Crushed stone, sand, cement, stone dust and coal ash, slag, gangue, perlite and other industrial wastes.
+        - - Обработка
+          - Линия производства кирпича / формовачный станок
+        - - Размеры блоков
+          - 390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*200mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm
+        - - Происхождение
+          - Шаньдун, Китай
+        - - Ключевые преимущества
+          - Высокая точность, простота управления, долгий срок службы и безопасность
+        - - Основные узлы
+          - ПЛК, сосуд под давлением, двигатель, шестерни, насос, подшипники, редуктор
+        - - Вес (кг)
+          - 5500KG
+        - - Напряжение
+          - 380V
+        - - Способ
+          - Гидравлическое давление
+        - - Автоматизация
+          - Да
+        - - Габариты (Д*Ш*В)
+          - 7300*2600*2890mm
+        - - Номинальное давление
+          - 16Mpa
+        - - Возбуждающая сила
+          - 60KN
+        - - Частота вибрации
+          - 2800-5100 (r/min)
+        - - Тип вибрации
+          - Платформенная вибрация
+        - - Размер поддона
+          - 1100*570*30mm
+        - - Цикл формования
+          - 15-20 seconds
+        - - Общая мощность
+          - 32KW
+    - id: application
+      label: Применение
+      items:
+      - title: Medium-sized uncured brick plants and building-material plants
+        text: Produces standard bricks and hollow blocks for local rural self-built houses, small-scale real-estate projects and other construction markets.
+      - title: Municipal and landscaping projects
+        text: Custom kerbstones, coloured paving bricks and slope-protection bricks for roads, squares and river management projects.
+      - title: On-site brick making
+        text: Large construction sites (such as new-village construction and relocation projects) make bricks nearby to reduce long-distance transport costs and losses.
+      - title: Special building-material production
+        text: Fly ash/coal gangue comprehensive utilisation projects, insulation block production and similar applications.
+    - id: advantages
+      label: Преимущества
+      items:
+      - title: Intelligent control
+        text: Equipped with a Siemens high-definition touch screen, supporting one-key start/stop, visual parameter adjustment and automatic/manual dual-mode switching. The entire automated process (automatic
+          loading, material distribution, forming, demoulding and brick output) needs only 1-2 operators per shift, significantly reducing labour costs.
+      - title: High-efficiency forming
+        text: Uses composite forming technology with stable 16-21MPa hydraulic pressure and 60-80KN high-frequency platform vibration. Concrete is fully compacted in 2-3 seconds, reaching brick strength
+          MU10-MU15 for direct stacking. A semi-enclosed storage hopper, forced arch-breaking and online fabric uniform distribution system prevent material bridging and keep weight error ≤2%.
+      - title: Stable and durable
+        text: The body is welded from heavy-duty steel structure with forged four-corner guide columns and wear-resistant bearings, offering excellent impact and torque resistance and staying deformation-free
+          over long-term use. Core components use imported hydraulic proportional valves, vane pumps and wear-resistant vibrators. Moulds are heat-treated and hardened for a service life of ≥120,000 cycles.
+      - title: Multi-product adaptability
+        text: An optional secondary fabric system supports coloured facing bricks, expanding high-value-added categories. It can be connected to palletising machines, curing lines and other equipment, easily
+          upgrading to a fully automatic production line to meet capacity growth.
+    - id: more
+      label: Другая продукция
+      jump: products
+- model: QT4-15B
+  detail:
+    title: QT4-15B Fully Automatic Hydraulic Cement Hollow Block Making Machine
+    features:
+    - label: 'Hydraulic-vibration combined forming:'
+      text: Combines table vibration with hydraulic pressure for stable, high-quality block production.
+    - label: 'Wide raw-material adaptability:'
+      text: Processes concrete, fly ash, slag, coal gangue and recycled construction waste.
+    - label: 'Efficient and cost-effective automation:'
+      text: Fully automatic operation with multi-specification output, ideal for small and medium-sized uncured brick producers.
+    - label: 'Модель:'
+      text: QT4-15B
+    brandLabel: 'Бренд:'
+    brand: Машины Dingshengda
+    quote: Запросить цену
+    images:
+    - images/machines/qt4-15b.jpg
+    video: ''
+    videoInline: /videos/qt4-15b.mp4
+    videoPoster: /images/qt4-15b-video-poster.jpg
+    tabs:
+    - id: specs
+      label: Характеристики
+      body: The QT4-15B is a mature and stable fully automatic hydraulic-vibration combined forming machine for uncured bricks. With table vibration and hydraulic pressure at its core, it works with concrete,
+        fly ash, coal gangue, slag and recycled construction aggregate. It efficiently produces building materials in many specifications, such as standard bricks, hollow blocks, paving bricks, kerbstones
+        and slope-protection bricks. Designed for small-scale production, it is widely used in small uncured brick plants, building-material factories, municipal supporting projects and on-site brick making.
+        Balancing brick quality, automation efficiency and overall cost, it is an economical choice for small and medium-sized investors entering the uncured brick sector.
+      specTable:
+        headers:
+        - Параметр
+        - Значение
+        rows:
+        - - Тип
+          - Hollow block machine, paving brick machine, interlocking brick machine, kerbstone machine
+        - - Сырьё
+          - Crushed stone, sand, cement, stone dust and coal ash, slag, gangue, perlite and other industrial wastes.
+        - - Обработка
+          - Линия производства кирпича / формовачный станок
+        - - Размеры блоков
+          - 390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*200mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm
+        - - Происхождение
+          - Шаньдун, Китай
+        - - Ключевые преимущества
+          - Высокая точность, простота управления, долгий срок службы и безопасность
+        - - Основные узлы
+          - ПЛК, сосуд под давлением, двигатель, шестерни, насос, подшипники, редуктор
+        - - Вес (кг)
+          - 4200KG
+        - - Напряжение
+          - 380V
+        - - Способ
+          - Гидравлическое давление
+        - - Автоматизация
+          - Да
+        - - Габариты (Д*Ш*В)
+          - 7310*2500*2810mm
+        - - Номинальное давление
+          - 16Mpa
+        - - Возбуждающая сила
+          - 55KN
+        - - Частота вибрации
+          - 2800-5100 (r/min)
+        - - Тип вибрации
+          - Платформенная вибрация
+        - - Размер поддона
+          - 1020*570*25mm
+        - - Цикл формования
+          - 15-20 seconds
+        - - Общая мощность
+          - 27.5KW
+    - id: application
+      label: Применение
+      items:
+      - title: Medium-sized uncured brick plants and building-material plants
+        text: Produces standard bricks and hollow blocks for local rural self-built houses, real-estate projects and other construction markets.
+      - title: Municipal and landscaping projects
+        text: Custom kerbstones, coloured paving bricks and slope-protection bricks for roads, squares and river management projects.
+      - title: On-site brick making
+        text: Reduces transportation costs and material losses, and suits short-term projects such as rural self-built houses and municipal supporting facilities.
+    - id: advantages
+      label: Преимущества
+      items:
+      - title: Hydraulic + high-frequency vibration combined forming
+        text: Stable hydraulic pressure of about 21MPa and variable-frequency vertical synchronous vibration (60-75KN) ensure concrete is fully compacted in 2-3 seconds, reaching brick strength MU10-MU15.
+      - title: Rigid body
+        text: Heavy-duty steel structure welding, chrome-plated four-corner guide columns and extra-long guide bearings resist impact and torque, keeping the machine deformation-free over long-term use.
+      - title: Long-life key components
+        text: Independently designed hydraulic station with easy filter and oil replacement; the vibrator is made of wear-resistant materials and the moulds have strong height adaptability.
+      - title: Stable quality
+        text: Bricks have uniform density, meet strength standards and come in neat dimensions, suitable for project acceptance and market circulation.
+      - title: Recycled aggregate compatible
+        text: Compatible with recycled cement, sand, fly ash, slag and construction waste (particle size ≤40-60mm), helping environmental protection, lowering raw-material costs, complying with green building-material
+          policies and boosting project competitiveness.
+    - id: more
+      label: Другая продукция
+      jump: products
+- model: QT10-15
+  detail:
+    title: QT10-15 Custom Brick Making Machine
+    features:
+    - label: 'Medium-to-large fully automatic system:'
+      text: Mechanical-electrical-hydraulic integration with PLC control delivers stable, high-capacity production.
+    - label: 'High-precision hydraulic vibration forming:'
+      text: Vertical vibration combined with high-pressure forming ensures uniform, high-quality blocks.
+    - label: 'Wide material compatibility and output:'
+      text: Processes cement-based materials, fly ash, construction waste and other industrial solids, producing 60+ types of uncured bricks for building, municipal and infrastructure projects.
+    - label: 'Модель:'
+      text: QT10-15
+    brandLabel: 'Бренд:'
+    brand: Машины Dingshengda
+    quote: Запросить цену
+    images:
+    - images/machines/qt10-15.jpg
+    video: ''
+    videoInline: /videos/qt10-15.mp4
+    videoPoster: /images/qt10-15-video-poster.jpg
+    tabs:
+    - id: specs
+      label: Характеристики
+      body: The QT10-15 is a medium-to-large fully automatic hydraulic block forming machine designed for large-scale production. It integrates mechanical-electrical-hydraulic technology and PLC intelligent
+        control, with vertical directional vibration and high-pressure composite forming at its core. Focused on high capacity, high precision and wide adaptability, it works with cement-based materials,
+        construction waste, fly ash and other industrial solid waste. It can rapidly produce over 60 types of uncured bricks and is the preferred model for large brick plants, solid-waste recycling projects
+        and infrastructure supporting large-scale production. It widely meets the bulk material supply needs of building, municipal engineering, water conservancy, environmental protection and landscaping.
+      specTable:
+        headers:
+        - Параметр
+        - Значение
+        rows:
+        - - Тип
+          - Hollow block machine, paving brick machine, interlocking brick machine, kerbstone machine
+        - - Сырьё
+          - Crushed stone, sand, cement, stone dust and coal ash, cinder, slag, gangue, gravel, perlite and other industrial wastes.
+        - - Обработка
+          - Линия производства кирпича / формовачный станок
+        - - Размер кирпича
+          - 390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*200mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm
+        - - Происхождение
+          - Шаньдун, Китай
+        - - Ключевые преимущества
+          - Высокая точность, простота управления, долгий срок службы и безопасность
+        - - Основные узлы
+          - PLC, pressure vessel, engine, gear, motor, pump, bearing, gearbox
+        - - Вес (кг)
+          - 10000KG
+        - - Напряжение
+          - 380V
+        - - Способ
+          - Гидравлическое давление
+        - - Автоматизация
+          - Да
+        - - Габариты (Д*Ш*В)
+          - 9350*3000*2900mm
+        - - Номинальное давление
+          - 21Mpa
+        - - Возбуждающая сила
+          - 110KN
+        - - Частота вибрации
+          - 2800-5100 (r/min)
+        - - Тип вибрации
+          - Платформенная вибрация
+        - - Размер поддона
+          - 1100*900*35mm
+        - - Цикл формования
+          - 15-20 s
+        - - Общая мощность
+          - 67KW
+    - id: application
+      label: Применение
+      items:
+      - title: Medium-sized uncured brick and building-material plants
+        text: Produces standard bricks and hollow blocks for self-built housing, real estate projects and municipal works.
+      - title: Municipal and landscape engineering
+        text: Customizes kerbstones, colored paving tiles and slope-protection bricks for roads, squares and river management.
+      - title: On-site brick production
+        text: Large construction sites can produce bricks nearby to reduce transportation and cost losses.
+      - title: Special building-material production
+        text: Fully utilizes fly ash and coal gangue to produce insulation bricks and more.
+    - id: advantages
+      label: Преимущества
+      items:
+      - title: Continuous operation without interruption
+        text: The conveying system is precisely matched with the forming host and palletizer, enabling a seamless flow from raw-material distribution and pressure forming to brick transport and automatic
+          palletizing, with no manual handling breaks. Compared with traditional models, actual production efficiency is increased by over 40%.
+      - title: High production efficiency
+        text: Supports mould changes to produce more than 20 brick types, including standard bricks, hollow bricks (max bore 120 mm), permeable bricks (permeability coefficient ≥1.0×10⁻²m/s), kerbstones
+          and slope-protection bricks. Mould change takes only 25 minutes, with flexible switching between building masonry, municipal roads and water resource protection.
+      - title: Strong raw-material compatibility
+        text: Adapts to gravel, fly ash, recycled construction aggregate, slag and other materials. Raw-material particle size is within ≤8 mm, moisture content 8%-18%, and solid-waste mixing ratio up to
+          60%, reducing raw-material cost while meeting environmental requirements.
+      - title: High reliability of structure and components
+        text: The body is integrally welded from Q345 high-strength steel, increasing deformation resistance by 30% over ordinary steel. Core components such as hydraulic pumps and motors come from international
+          top brands, with mean time between failures (MTBF) over 800 hours and an annual failure rate below 2%, significantly reducing maintenance downtime.
+      - title: Low energy and raw-material loss
+        text: Equipped with an energy-saving drive system, energy consumption is 18% lower than traditional models. The feeding system uses three-stage screening and high-frequency vibration, with raw-material
+          filling error within ±1% and utilization above 98%, effectively reducing energy and material waste in production.
+    - id: more
+      label: Другая продукция
+      jump: products
+- model: QT12-15
+  detail:
+    title: QT12-15 Fully Automatic Hydraulic Brick Making Machine
+    features:
+    - label: 'Heavy-duty fully automatic system:'
+      text: Integrated electromechanical hydraulics, PLC control and vertical directional strong vibration ensure ultra-high forming force and capacity.
+    - label: 'Wide material compatibility:'
+      text: Processes cement-based materials and 30-60% industrial solid waste to produce over 80 types of uncured bricks and blocks.
+    - label: 'Core equipment for large-scale production:'
+      text: Ideal for large brick plants, solid-waste demonstration projects and major infrastructure, meeting the needs of construction, municipal, water conservancy, environmental and landscaping materials.
+    - label: 'Модель:'
+      text: QT12-15
+    brandLabel: 'Бренд:'
+    brand: Машины Dingshengda
+    quote: Запросить цену
+    images:
+    - images/machines/qt12-15-detail.jpg
+    video: ''
+    videoInline: /videos/qt12-15.mp4
+    videoPoster: /images/qt12-15-video-poster.jpg
+    tabs:
+    - id: specs
+      label: Характеристики
+      body: The QT12-15 is a heavy-duty fully automatic hydraulic block forming machine designed for ultra-large-scale production. With electromechanical-hydraulic integration, PLC intelligent control and
+        vertical directional strong vibration pressure at its core, its forming force and production capacity are significantly higher than the QT10-15. It works with cement-based materials and 30%-60%
+        high-ratio industrial solid waste, producing over 80 types of uncured bricks. It is the core main model for extra-large brick plants, solid-waste recycling demonstration projects and large production
+        infrastructure, widely serving construction, municipal, water conservancy, environmental protection and landscaping material supply scenarios.
+      specTable:
+        headers:
+        - Параметр
+        - Значение
+        rows:
+        - - Тип
+          - Hollow block machine, paving brick machine, interlocking brick machine, kerbstone machine
+        - - Сырьё
+          - Crushed stone, sand, cement, stone dust and coal ash, cinder, slag, gangue, gravel, perlite and other industrial wastes.
+        - - Обработка
+          - Линия производства кирпича / формовачный станок
+        - - Размеры блоков
+          - 390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*200mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm
+        - - Происхождение
+          - Шаньдун, Китай
+        - - Ключевые преимущества
+          - Высокая точность, простота управления, долгий срок службы и безопасность
+        - - Основные узлы
+          - ПЛК, сосуд под давлением, двигатель, шестерни, насос, подшипники, редуктор
+        - - Вес (кг)
+          - 12000KG
+        - - Напряжение
+          - 380V
+        - - Способ
+          - Гидравлическое давление
+        - - Автоматизация
+          - Да
+        - - Габариты (Д*Ш*В)
+          - 9350*3200*2900mm
+        - - Номинальное давление
+          - 21Mpa
+        - - Возбуждающая сила
+          - 110KN
+        - - Частота вибрации
+          - 2800-5100 (r/min)
+        - - Тип вибрации
+          - Платформенная вибрация
+        - - Размер поддона
+          - 1300*900*40mm
+        - - Цикл формования
+          - 15-20 seconds
+        - - Общая мощность
+          - 67KW
+    - id: application
+      label: Применение
+      items:
+      - title: Medium-sized uncured brick plants and building-material plants
+        text: Produces standard bricks and hollow blocks for self-built houses, real-estate projects and municipal works.
+      - title: Municipal and landscaping projects
+        text: Custom kerbstones, colour bricks and slope-protection bricks for roads, squares and river management.
+      - title: On-site brick making
+        text: Large construction sites can supply bricks nearby, reducing transportation costs and losses.
+      - title: Special building-material production
+        text: Fully utilises fly ash and coal gangue to produce insulation bricks and other special blocks.
+    - id: advantages
+      label: Преимущества
+      items:
+      - title: High capacity ceiling
+        text: One mould produces 12 hollow bricks (400*200*200mm) with a stable forming cycle of 15 seconds per mould. Theoretical output is 3000 hollow bricks per hour, 20% higher than the QT10-15, easily
+          meeting the huge demand for bricks in large projects such as highways and new city construction.
+      - title: Uninterrupted workflow
+        text: From automatic raw-material feeding and precise distribution, through pressure forming and brick conveyance, to automatic palletising and connection with the curing kiln, the whole process
+          runs seamlessly, improving efficiency by 50% over traditional segmented production and avoiding energy loss from manual handling.
+      - title: Full coverage of brick types
+        text: By changing moulds it supports over 30 brick types. Besides traditional standard bricks and hollow blocks, it can produce large slope-protection bricks (e.g. 400x300x150mm), thick permeable
+          bricks (thickness ≤120mm) and various custom blocks.
+      - title: Safe and reliable
+        text: 'Robust structure and components: the body is integrally welded from Q345 high-strength steel with welded ribs reinforcing key parts, increasing deformation resistance by 40% versus ordinary
+          models. Core hydraulic components (pumps, valves, cylinders) are selected from top international brands, with mean time between failures (MTBF) over 1000 hours and annual failure rate below 1.5%,
+          greatly reducing downtime and maintenance losses.'
+      - title: Intelligent energy saving
+        text: 'Dual reduction of energy use and waste: equipped with variable-frequency energy-saving motors and an energy-saving hydraulic circuit, cutting energy consumption by 22% versus traditional
+          models. The feeding system uses four-stage scraping + high-frequency vibration + negative-pressure adsorption, with raw-material filling error ≤0.8%, utilisation over 99%, and over 100 tonnes
+          of raw-material waste cut per year, achieving dual cost savings in energy and materials.'
+    - id: more
+      label: Другая продукция
+      jump: products
+- model: QT4-26
+  detail:
+    title: QTJ4-26 Semi-automatic Hollow Cement Brick Making Machine
+    features:
+    - label: 'Flexible and economical design:'
+      text: Suitable for small and medium-sized production and construction sites.
+    - label: 'Semi-automatic electromechanical control:'
+      text: Manual pallet assistance handles material distribution, forming and block output.
+    - label: 'Economical for startups:'
+      text: Balances efficiency and investment, ideal for startups and engineering support.
+    - label: 'Модель:'
+      text: QTJ4-26
+    brandLabel: 'Бренд:'
+    brand: Машины Dingshengda
+    quote: Запросить цену
+    images:
+    - images/machines/qt4-26.jpg
+    video: ''
+    videoInline: /videos/qt4-26.mp4
+    videoPoster: /images/qt4-26-video-poster.jpg
+    tabs:
+    - id: specs
+      label: Характеристики
+      body: The semi-automatic 4-26 brick machine is a block-forming machine suitable for small and medium-sized production and construction sites. It uses mechanical/electrical linkage control for semi-automatic
+        operation of material distribution, forming and brick output, with manual assistance for pallet loading and unloading. It combines flexibility and economy, making it an economical choice for startups
+        and engineering projects.
+      specTable:
+        headers:
+        - Параметр
+        - Значение
+        rows:
+        - - Тип
+          - Hollow block machine, paving brick machine, interlocking block machine, kerbstone machine
+        - - Сырьё
+          - Crushed stone, sand, cement, stone dust and coal ash, cinder, slag, gangue, gravel, perlite and other industrial wastes.
+        - - Обработка
+          - Линия производства кирпича / формовачный станок
+        - - Размеры блоков
+          - 390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*200mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm
+        - - Происхождение
+          - Шаньдун, Китай
+        - - Ключевые преимущества
+          - Высокая точность, простота управления, долгий срок службы и безопасность
+        - - Вес (кг)
+          - 2200kg
+        - - Напряжение
+          - 380V customizable
+        - - Способ
+          - Механическая вибрация
+        - - Автоматизация
+          - Да
+        - - Габариты (Д*Ш*В)
+          - 2150*1660*2550mm
+        - - Возбуждающая сила
+          - 45KN
+        - - Частота вибрации
+          - 4200 (r/min)
+        - - Тип вибрации
+          - Платформенная вибрация
+        - - Размер поддона
+          - 850*550*20mm
+        - - Цикл формования
+          - '26'
+        - - Общая мощность
+          - 11.6KW
+    - id: application
+      label: Применение
+      items:
+      - title: Small building-material plants / individual brick plants
+        text: Serves county and rural markets, producing standard bricks and hollow blocks to meet housing and rural infrastructure needs. Suitable for producers with limited capital, moderate capacity
+          and lower site and labour requirements.
+      - title: On-site brick making at construction sites
+        text: Deployed on site to produce concrete bricks and other engineering bricks, reducing transportation costs. Production is on demand and adapts to the construction schedule; construction waste
+          can also be processed into recycled bricks, meeting environmental and efficiency needs.
+      - title: Custom special bricks
+        text: With flexible mould changing, it handles small-batch custom block production that is difficult for fully automatic lines to cover, adapting to special sizes and shapes and making up for the
+          inflexibility of large-scale production.
+    - id: advantages
+      label: Преимущества
+      items:
+      - title: Cost-effective production capacity
+        text: The machine weighs about 2 tonnes and occupies a small area. Paired with a JQ350 mixer and a 6-metre conveyor, it forms a compact production line. Ideal for small brick plants, building-material
+          plants and rural or municipal small projects, with low investment and quick returns.
+      - title: Integrated structure
+        text: The whole machine is compact, using pneumatic mould dragging and semi-automatic feeding, greatly reducing manual work and requiring no complex training. Four-axis guidance (chrome-plated on
+          some models) and dual/four-axis synchronous vibration boxes provide good stability, low failure rates and quick mould changes. Variable-frequency braking reduces energy consumption and mechanical
+          impact; total power is about 12.75-16.55kW, saving 15% to 20% energy versus traditional models, with no steam curing needed.
+      - title: Finished product quality
+        text: Cured blocks can be stacked 3-5 layers high for high-strength block production. The product has clear edges and corners and a neat appearance, with a forming cycle of about 26 seconds. It
+          balances efficiency and quality for continuous stable production. Natural curing is the main method, needing no steam treatment and further reducing energy and environmental costs.
+      - title: Versatility
+        text: By changing moulds it produces blocks of various specifications and shapes, such as hollow bricks, solid bricks, paving bricks and slope-protection bricks.
+    - id: more
+      label: Другая продукция
+      jump: products
+- model: QT4-40
+  detail:
+    title: QTJ4-40 Semi-automatic Brick Making Machine
+    features:
+    - label: 'Compact and economical:'
+      text: Designed for micro-enterprises, rural building-material supply and fast on-site production.
+    - label: 'Semi-automatic mould vibration process:'
+      text: Combines mould vibration and pressure, with manual assistance for pallet handling.
+    - label: 'Flexible and versatile:'
+      text: Suitable for various block types, small-scale projects and village and town building-material sites.
+    - label: 'Модель:'
+      text: QTJ4-40
+    brandLabel: 'Бренд:'
+    brand: Машины Dingshengda
+    quote: Запросить цену
+    images:
+    - images/machines/qt4-40.jpg
+    video: ''
+    videoInline: /videos/qt4-40.mp4
+    videoPoster: /images/qt4-40-video-poster.jpg
+    tabs:
+    - id: specs
+      label: Характеристики
+      body: The QTJ4-40 semi-automatic block machine is a compact block-making device designed for micro-enterprises, rural building-material supply and fast on-site production. It uses a combined 'mould
+        vibration + pressure' process to semi-automatically complete material feeding, forming and demoulding output, with manual assistance for pallet loading and unloading. Thanks to its low cost, easy
+        operation and wide adaptability, it has become a cost-effective choice for individual or husband-and-wife startups, small building-material workshops in villages and towns, and small-scale projects.
+      specTable:
+        headers:
+        - Параметр
+        - Значение
+        rows:
+        - - Тип
+          - Hollow block machine, paving brick machine, interlocking brick machine, kerbstone machine
+        - - Сырьё
+          - Crushed stone, sand, cement, fly ash, cinder, slag, gangue, gravel, perlite and other industrial wastes.
+        - - Обработка
+          - Линия производства кирпича / формовачный станок
+        - - Размеры блоков
+          - 390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*200mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm
+        - - Происхождение
+          - Шаньдун, Китай
+        - - Ключевые преимущества
+          - Высокая точность, простота управления, долгий срок службы и безопасность
+        - - Основные узлы
+          - Engine, gears, motor, pump, bearings, gearbox
+        - - Вес (кг)
+          - 1500KG
+        - - Напряжение
+          - 380V customizable
+        - - Способ
+          - Механическая вибрация
+        - - Автоматизация
+          - Да
+        - - Габариты (Д*Ш*В)
+          - 1500*1750*1900mm
+        - - Возбуждающая сила
+          - 40KN
+        - - Частота вибрации
+          - 2800 (r/min)
+        - - Тип вибрации
+          - Платформенная вибрация
+        - - Размер поддона
+          - 850*450*20mm
+        - - Цикл формования
+          - 40 seconds
+        - - Общая мощность
+          - 9.3kW
+    - id: application
+      label: Применение
+      items:
+      - title: Rural / county individual brick plants, small building-material sites
+        text: Ideal for individual startups and rural building-material supply, with a small footprint and quick start-up.
+      - title: Construction sites
+        text: Produce bricks right on site to reduce brick transportation costs.
+      - title: On-site brick making, small-batch custom block production
+        text: Change moulds to produce multiple block types, flexibly handling small-batch orders.
+      - title: Small-scale solid-waste recycling sites
+        text: Use fly ash, cinder and other industrial wastes to make bricks and recover resources.
+    - id: advantages
+      label: Преимущества
+      items:
+      - title: Low initial investment
+        text: Only one 350 mixer is needed to start production, ideal for entrepreneurs with limited funds.
+      - title: High forming precision
+        text: Four-column guidance + upper-mould pressure + vertical table vibration, with four columns vibrating in sync. Block strength can exceed 10.5MPa, geometric error is under 1.5mm, with clear corners
+          and fewer burrs.
+      - title: Balance of efficiency and quality
+        text: Forming cycle is about 40 seconds per mould, with uniform density and weight error of ±3%, meeting the requirements of both load-bearing and non-load-bearing walls.
+      - title: Environmental compliance
+        text: Suitable for industrial wastes such as fly ash, coal gangue and construction waste, achieving resource recovery, complying with environmental policies, lowering raw-material costs and increasing
+          added value.
+      - title: Versatility
+        text: By changing moulds it can make hollow bricks, paving bricks, slope-protection bricks, kerbstones and more, with wide product coverage. Mould changes take about 10-15 minutes, with fast switching
+          between small-batch and multi-variety production.
+    - id: more
+      label: Другая продукция
+      jump: products
+- model: QT4-35
+  detail:
+    title: QTJ4-35B Compact Semi-automatic Block Making Machine
+    features:
+    - label: 'Ultra-compact and low cost:'
+      text: Designed for micro-enterprises and fast on-site production, with minimal investment.
+    - label: 'Simple semi-automatic forming:'
+      text: Uses mould box and pressure head resonance forming, with manual pallet handling.
+    - label: 'Highly flexible and efficient:'
+      text: Requires only two operators, ideal for small building-material outlets and construction sites.
+    - label: 'Модель:'
+      text: QTJ4-35B
+    brandLabel: 'Бренд:'
+    brand: Машины Dingshengda
+    quote: Запросить цену
+    images:
+    - images/machines/qt4-35.jpg
+    video: ''
+    videoInline: /videos/qt4-35.mp4?v=20261224
+    videoPoster: /images/qt4-35-video-poster.jpg?v=20261224
+    tabs:
+    - id: specs
+      label: Характеристики
+      body: The small 4-35B semi-automatic block machine is an ultra-compact block forming device designed for micro-enterprises and rapid on-site production. It features low cost, easy operation and great
+        flexibility. It adopts mould-box and pressure-head resonance compression forming, with manual assistance for loading and unloading pallets. Two people can run this production line, making it an
+        economical choice for individual or couple startups, rural small building-material outlets and on-site brick making.
+      specTable:
+        headers:
+        - Параметр
+        - Значение
+        rows:
+        - - Тип
+          - Hollow block machine, paving brick machine, interlocking brick machine, kerbstone machine
+        - - Сырьё
+          - Crushed stone, sand, cement, stone dust and coal ash, cinder, slag, gangue, gravel, perlite and other industrial wastes.
+        - - Обработка
+          - Линия производства кирпича / формовачный станок
+        - - Размер кирпича
+          - 390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*100mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm
+        - - Происхождение
+          - Шаньдун, Китай
+        - - Ключевые преимущества
+          - Высокая точность, простота управления, долгий срок службы и безопасность
+        - - Основные узлы
+          - Pressure vessel, engine, gear, motor, pump, bearing, gearbox
+        - - Вес (кг)
+          - 1000KG
+        - - Напряжение
+          - 380V customized
+        - - Способ
+          - Механическая вибрация
+        - - Автоматизация
+          - 'No'
+        - - Габариты (Д*Ш*В)
+          - 1200*1300*1650mm
+        - - Возбуждающая сила
+          - 30KN
+        - - Частота вибрации
+          - 2500 (per minute)
+        - - Тип вибрации
+          - Платформенная вибрация
+        - - Размер поддона
+          - 850*450*20mm / 850*550*20mm
+        - - Цикл формования
+          - 35-40 s
+        - - Общая мощность
+          - 6KW
+    - id: application
+      label: Применение
+      items:
+      - title: Rural / county individual brick yards and small building-material plants
+        text: ''
+      - title: On-site brick making at construction sites
+        text: ''
+      - title: Small-batch custom block production
+        text: ''
+      - title: Small-scale solid-waste recycling and utilisation sites
+        text: ''
+    - id: advantages
+      label: Преимущества
+      items:
+      - title: Capacity adaptability
+        text: 8-hour output is about 2,400-2,900 hollow blocks and about 16,000 standard bricks. Suitable for rural self-built housing, small municipal projects and building-material processing points,
+          with low investment and fast payback.
+      - title: Simple operation
+        text: Total machine power is about 6.8 kW, weight about 1 ton and compact size; it can work with a JQ350 mixer and a short-distance conveyor. The semi-automatic feeding system can be operated by
+          2-3 people per shift with no complex training.
+      - title: Structural features
+        text: Simple structure and easy operation; suspension and connecting parts are spring-isolated for good shock absorption and reduced mould wear.
+      - title: Cost reduction
+        text: Accepts crushed stone, river sand, fly ash, coal gangue, tailings and construction waste for resource recovery and lower raw-material costs.
+    - id: more
+      label: Другая продукция
+      jump: products
+- model: QT4-25
+  detail:
+    title: QTJ4-25 Semi-automatic Brick Making Machine for Cement Brick Forming
+    features:
+    - label: 'Fully automatic intelligent control:'
+      text: The PLC system automates pallet feeding, material distribution, forming and block output.
+    - label: 'Stable hydraulic and vibration forming:'
+      text: Hydraulic drive combined with vibration technology ensures stable block quality.
+    - label: 'Efficient and user-friendly production:'
+      text: Designed for small and medium-sized factories, balancing high efficiency with easy operation.
+    - label: 'Модель:'
+      text: QTJ4-25
+    brandLabel: 'Бренд:'
+    brand: Машины Dingshengda
+    quote: Запросить цену
+    images:
+    - images/machines/qt4-25.jpg
+    video: ''
+    videoInline: /videos/qt4-25.mp4
+    videoPoster: /images/qt4-25-video-poster.jpg
+    tabs:
+    - id: specs
+      label: Характеристики
+      body: The QTJ4-25 semi-automatic brick making machine is an uncured brick equipment designed for small and medium-sized block plants and building-material processors. It produces various building
+        components such as hollow bricks, standard bricks, perforated bricks and permeable bricks. Whether for rural self-built housing, urban infrastructure material supply or large-scale production of
+        small building-material enterprises, it meets needs with flexibility and stability, requiring no complex infrastructure investment and enabling quick start-up.
+      specTable:
+        headers:
+        - Параметр
+        - Значение
+        rows:
+        - - Тип
+          - Hollow block machine, paving brick machine, interlocking brick machine, kerbstone machine
+        - - Сырьё
+          - Crushed stone, sand, cement, stone dust and coal ash, cinder, slag, gangue, gravel, perlite and other industrial wastes.
+        - - Обработка
+          - Линия производства кирпича / формовачный станок
+        - - Размер кирпича
+          - 390*190*190mm, 400*100*200mm, 400*120*200mm, 200*100*60mm, 300*150*100mm, 400*150*200mm, 240*115*90mm, 200*200*60mm, 150*150*100mm, 400*200*200mm, 230*220*115mm
+        - - Происхождение
+          - Шаньдун, Китай
+        - - Ключевые преимущества
+          - Высокая точность, простота управления, долгий срок службы и безопасность
+        - - Основные узлы
+          - Control cabinet, pressure vessel, engine, gear, motor, pump, bearing, gearbox
+        - - Вес (кг)
+          - 3200KG
+        - - Напряжение
+          - 380V customized
+        - - Способ
+          - Механическая вибрация
+        - - Автоматизация
+          - Да
+        - - Габариты (Д*Ш*В)
+          - 5600*2240*2400mm
+        - - Возбуждающая сила
+          - 50KN
+        - - Частота вибрации
+          - 3500 (per minute)
+        - - Тип вибрации
+          - Платформенная вибрация
+        - - Размер поддона
+          - 900*550*22mm
+        - - Цикл формования
+          - 25 s
+        - - Общая мощность
+          - 20.6KW
+    - id: application
+      label: Применение
+      items:
+      - title: Small building-material plants / individual brick yards
+        text: Serves county and rural markets, producing standard bricks, hollow bricks and other common types to meet housing and rural infrastructure needs. Ideal for producers with limited capital, medium
+          capacity and lower site and labour requirements.
+      - title: On-site brick production at construction sites
+        text: Deployed on site to produce concrete bricks and other engineering bricks, reducing transport cost, producing to demand and adapting to project schedules. It can also process construction waste
+          into recycled bricks, meeting environmental and efficiency needs.
+      - title: Custom special bricks
+        text: With flexible mould changes, it handles small-scale custom brick production that fully automated lines cannot cover, adapting to special specifications and shapes and compensating for the
+          inflexibility of mass production.
+    - id: advantages
+      label: Преимущества
+      items:
+      - title: Easy operation
+        text: Uses semi-automatic control; core operations (pressure and demoulding) are automatic. Handling of raw materials, fabric and bricks requires manual assistance with no specialist skills. An
+          ordinary person can work independently after one hour of training, lowering the barrier of physical labour.
+      - title: Strong cost control
+        text: The body is made of economical steel and core components are selected from mature domestic brands. Overall purchase cost is over 40% lower than fully automatic models, with lower energy consumption.
+      - title: Flexible adaptation to multiple scenarios
+        text: Supports mould changes to produce standard bricks, hollow bricks, small permeable bricks and more. Mould change takes about 15 minutes, products can be adjusted flexibly to order needs, and
+          the machine occupies a small area (about 15 m²), needing no large factory — suitable for courtyards or small workshops.
+      - title: Production adaptability
+        text: Each mould cycle takes 25 seconds, with an output of about 3,000 standard bricks per hour and over 22,000 bricks per 8-hour day — a medium level of capacity.
+    - id: more
+      label: Другая продукция
+      jump: products

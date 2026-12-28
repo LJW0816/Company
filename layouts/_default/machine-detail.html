@@ -1,17 +1,17 @@
 {{ define "main" }}
-  {{ $en := eq site.Language.Lang "en" }}
+  {{ $p := site.LanguagePrefix }}
   {{ $products := partial "lang-data.html" (dict "name" "products") }}
   {{ $machines := partial "lang-data.html" (dict "name" "machines") }}
   {{ $catID := .Params.category }}
   {{ $cat := dict }}
   {{ range $products.categories }}{{ if eq .id $catID }}{{ $cat = . }}{{ end }}{{ end }}
-  {{ $productsURL := "/services/" }}{{ if $en }}{{ $productsURL = "/en/services/" }}{{ end }}
+  {{ $productsURL := printf "%s/services/" $p }}
   {{ $currentModel := .Params.model }}
 
   <section class="ref-section ref-mdetail">
     <div class="ref-container">
-      <nav class="ref-pcat-nav" aria-label="{{ if $en }}Machine categories{{ else }}设备分类{{ end }}">
-        <a href="{{ $productsURL }}">{{ if $en }}All products{{ else }}所有产品{{ end }}</a>
+      <nav class="ref-pcat-nav" aria-label="{{ T "machine_categories" }}">
+        <a href="{{ $productsURL }}">{{ T "all_products" }}</a>
         {{ range $products.categories }}
         <a href="{{ $productsURL }}#cat-{{ .id }}"{{ if eq .id $catID }} class="is-active"{{ end }}>{{ .title }}</a>
         {{ end }}
@@ -31,10 +31,10 @@
           {{ $devModel := upper .slug }}
           {{ $panelID := .slug }}
           {{ $imgs := slice }}{{ if .image }}{{ $imgs = $imgs | append .image }}{{ end }}
-          {{ $quote := "获取报价" }}{{ if $en }}{{ $quote = "Get a quote" }}{{ end }}
+          {{ $quote := T "quote_button" }}
           {{ $detail := dict "title" .name "images" $imgs "features" (slice) "tabs" (slice) "quote" $quote }}
           {{ range $machines.machines }}{{ if eq .model $devModel }}{{ $detail = .detail }}{{ end }}{{ end }}
-          {{ partial "machine-detail-panel.html" (dict "model" $devModel "detail" $detail "en" $en "productsURL" $productsURL "panelID" $panelID "active" (eq $devModel $currentModel)) }}
+          {{ partial "machine-detail-panel.html" (dict "model" $devModel "detail" $detail "productsURL" $productsURL "panelID" $panelID "active" (eq $devModel $currentModel)) }}
           {{ end }}
         </div>
       </div>

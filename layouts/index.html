@@ -1,9 +1,8 @@
 {{ define "main" }}
-{{ $en := eq site.Language.Lang "en" }}
-{{ $p := cond $en "/en" "" }}
+{{ $p := site.LanguagePrefix }}
 {{ $t := partial "lang-data.html" (dict "name" "home") }}
 
-<section class="ref-hero" aria-label="{{ if $en }}Featured{{ else }}焦点图{{ end }}">
+<section class="ref-hero" aria-label="{{ T "home_featured" }}">
   <div class="ref-slides">
     <div class="ref-slide is-active">
       {{ with $t.line }}
@@ -28,7 +27,7 @@
 {{ with $t.showcase }}
 {{ $bg := resources.Get .bg }}
 {{ $main := resources.Get .main }}
-<section class="ref-showcase" aria-label="{{ if $en }}Brick making machines{{ else }}制砖机械{{ end }}">
+<section class="ref-showcase" aria-label="{{ T "home_brick_machines" }}">
   <div class="ref-showcase-blue">
     <img class="ref-showcase-bg" src="{{ $bg.RelPermalink }}" alt="" fetchpriority="high" decoding="async" />
   </div>
@@ -55,7 +54,7 @@
     {{ end }}
   </div>
 
-  <img class="ref-showcase-main" src="{{ $main.RelPermalink }}" alt="{{ if $en }}Automatic brick making machine{{ else }}自动水泥液压制砖机{{ end }}" fetchpriority="high" decoding="async" />
+  <img class="ref-showcase-main" src="{{ $main.RelPermalink }}" alt="{{ T "home_automatic_machine" }}" fetchpriority="high" decoding="async" />
 </section>
 {{ end }}
     </div>
@@ -63,12 +62,12 @@
     <div class="ref-slide">
 {{ with $t.pallet }}
 {{ $bg := resources.Get .bg }}
-<section class="ref-pallet-banner" aria-label="{{ if $en }}GMT pallets{{ else }}GMT托板{{ end }}">
+<section class="ref-pallet-banner" aria-label="{{ T "home_gmt_pallets" }}">
   <div class="ref-pallet-left">
     <span class="ref-pallet-deco" aria-hidden="true"></span>
     <div class="ref-pallet-stack">
-      {{ range $i, $p := .panels }}
-      {{ $img := resources.Get $p }}
+      {{ range $i, $panel := .panels }}
+      {{ $img := resources.Get $panel }}
       <img class="ref-pallet-panel ref-pallet-panel-{{ $i }}" src="{{ $img.RelPermalink }}" alt="" loading="lazy" decoding="async" />
       {{ end }}
     </div>
