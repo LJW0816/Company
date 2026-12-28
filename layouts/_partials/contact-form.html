@@ -13,7 +13,6 @@
 {{- $action := $form.action | default "" -}}
 {{- $live := ne $action "" -}}
 {{- $honeypot := $form.honeypot | default "_gotcha" -}}
-{{- $budgets := site.Params.contactBudgets | default (slice (T "budget_1") (T "budget_2") (T "budget_3") (T "budget_4") (T "budget_5")) -}}
 
 <form
   class="stack"
@@ -55,17 +54,14 @@
         <input type="email" id="contact-email" name="email" autocomplete="email" required />
       </div>
 
-      <div class="form-field">
-        <label for="contact-company">{{ i18n "formCompany" }}</label>
-        <input type="text" id="contact-company" name="company" autocomplete="organization" />
+      <div class="form-field form-field--required">
+        <label for="contact-whatsapp">{{ i18n "formWhatsapp" }}</label>
+        <input type="tel" id="contact-whatsapp" name="whatsapp" autocomplete="tel" placeholder="+86 138 0000 0000" required />
       </div>
 
       <div class="form-field">
-        <label for="contact-budget">{{ i18n "formBudget" }}</label>
-        <select id="contact-budget" name="budget">
-          <option value="">{{ i18n "formChoose" }}</option>
-          {{ range $budgets }}<option value="{{ . }}">{{ . }}</option>{{ end }}
-        </select>
+        <label for="contact-country">{{ i18n "formCountry" }}</label>
+        <input type="text" id="contact-country" name="country" autocomplete="country-name" />
       </div>
 
       <div class="form-field form-field--required form-grid__full">
