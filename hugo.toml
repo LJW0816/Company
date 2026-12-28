@@ -129,7 +129,7 @@ capitalizeListTitles = false
   phone = '+86-15863935779'
   phoneHref = '+8615863935779'
   whatsapp = '+86 158 6393 5779'
-  whatsappHref = 'https://wa.me/8615863935779'
+  whatsappHref = '8615863935779'
   vatId = '91310115MA1HXXXXXX'
   openingHours = '周一至周六 08:00–18:00（北京时间）'
   dateFormat = '2006年1月2日'
@@ -237,6 +237,8 @@ capitalizeListTitles = false
   email = 'shifengjixie668@gmail.com'
   phone = '+86-15863935779'
   phoneHref = '+8615863935779'
+  whatsapp = '+86 158 6393 5779'
+  whatsappHref = '8615863935779'
       openingHours = 'Mon–Sat 08:00–18:00 (Beijing time)'
       [languages.en.params.address]
         street = 'Yinan County, Linyi, Shandong'

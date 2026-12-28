@@ -21,7 +21,7 @@
           {{ end }}
           {{ with site.Params.whatsapp }}
             <dt>WhatsApp</dt>
-            <dd><a href="{{ site.Params.whatsappHref | default (printf "https://wa.me/%s" (replace . " " "")) }}" target="_blank" rel="noopener">{{ . }}</a></dd>
+            <dd><a href="https://wa.me/{{ site.Params.whatsappHref | default (. | replaceRE "[^0-9]" "") }}" target="_blank" rel="noopener">{{ . }}</a></dd>
           {{ end }}
           {{ with site.Params.address }}
             <dt>{{ i18n "studio" }}</dt>
