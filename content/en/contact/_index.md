@@ -1,8 +1,8 @@
 ---
 title: "Contact"
-description: "Tell us about your production line and equipment needs. An advisor replies within one working day."
+description: "Share your budget, site conditions and target output to receive a tailored equipment recommendation."
 eyebrow: "Contact"
-lead: "Tell us the site, the machines and the start date. An advisor will reply within one working day and provide a written quote."
+lead: "Whether your company plans to install a compact semi-automatic brick-making machine or a fully automatic block production line, please provide your budget range, site conditions and target output. We will carry out a technical assessment on this basis and recommend an appropriate equipment solution for your brick-making project."
 sections:
   - type: faq
     eyebrow: "Before you write"
@@ -13,9 +13,3 @@ sections:
     title: "Pricing and how we work"
     group: pricing
 ---
-
-## What happens next
-
-A real advisor replies within one working day, not an autoresponder. If the fit looks right, we arrange a 30-minute call and send a written quotation. If it does not, we say so and point you to a better supplier.
-
-We do not sell enquiry details to third parties or add you to marketing lists.

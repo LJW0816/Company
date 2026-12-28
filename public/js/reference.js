@@ -66,6 +66,25 @@
   if (mqMobile.addEventListener) mqMobile.addEventListener('change', onViewportChange);
   else if (mqMobile.addListener) mqMobile.addListener(onViewportChange);
 
+  // ---------- 语言切换：国旗图标下拉菜单（原生 details，无 JS 也可展开） ----------
+  var langSwitch = document.querySelector('[data-lang-switch]');
+  if (langSwitch) {
+    var langMenu = langSwitch.querySelector('.ref-lang-menu');
+    function setLangOpen(open) { langSwitch.open = !!open; }
+    document.addEventListener('click', function (e) {
+      if (!langSwitch.contains(e.target)) setLangOpen(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') setLangOpen(false);
+    });
+    langMenu.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        setLangOpen(false);
+        closeNav();
+      });
+    });
+  }
+
   // ---------- 首页轮播 ----------
   var slides = Array.prototype.slice.call(document.querySelectorAll('.ref-slide'));
   var dots = Array.prototype.slice.call(document.querySelectorAll('.ref-slide-indicators button'));

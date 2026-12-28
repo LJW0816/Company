@@ -1,8 +1,8 @@
 ---
 title: Kontakt
-description: Erzählen Sie uns von Ihrer Produktionslinie und Ihrem Equipmentbedarf. Ein Berater antwortet innerhalb eines Werktags.
+description: "Teilen Sie Budget, Standortbedingungen und angestrebte Leistung mit, um eine passende Anlagenempfehlung zu erhalten."
 eyebrow: Kontakt
-lead: Nennen Sie uns Standort, Maschinen und Starttermin. Ein Berater antwortet innerhalb eines Werktags mit einem schriftlichen Angebot.
+lead: "Ob Ihr Unternehmen eine kompakte halbautomatische Ziegelmaschine oder eine vollständig automatische Blockproduktionslinie plant, bitten wir um Angaben zu Budget, Standortbedingungen und angestrebter Leistung. Auf dieser Grundlage führen wir eine technische Bewertung durch und empfehlen eine geeignete Anlagenlösung für Ihr Projekt."
 sections:
 - type: faq
   eyebrow: Bevor Sie schreiben
@@ -13,8 +13,3 @@ sections:
   title: Preise und Arbeitsweise
   group: pricing
 ---
-## Wie es weitergeht
-
-A real advisor replies within one working day, not an autoresponder. If the fit looks right, we arrange a 30-minute call and send a written quotation. If it does not, we say so and point you to a better supplier.
-
-We do not sell enquiry details to third parties or add you to marketing lists.

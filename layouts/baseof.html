@@ -22,7 +22,7 @@
     {{ partial "head/favicon.html" . }}
     {{ partial "head/schema.html" . }}
     {{ partial "head/css.html" . }}
-    <link rel="stylesheet" href="/css/reference.css" />
+    <link rel="stylesheet" href="/css/reference.css?v=20261228b" />
   </head>
   <body class="ref-body">
     <header class="ref-header">
@@ -53,17 +53,25 @@
 
         <div class="ref-nav-tools">
           <a class="ref-search-btn" href="{{ $p }}/search/" aria-label="{{ T "search" }}">⌕</a>
-          <div class="ref-lang-switch">
-            <label class="sr-only" for="ref-lang-select">{{ T "language" }}</label>
-            <select id="ref-lang-select" aria-label="{{ T "select_language" }}" onchange="if (this.value) window.location.href = this.value;">
-              {{ $curPath := strings.TrimPrefix $p .RelPermalink }}
-              {{ if not $curPath }}{{ $curPath = "/" }}{{ end }}
+          {{ $curPath := strings.TrimPrefix $p .RelPermalink }}
+          {{ if not $curPath }}{{ $curPath = "/" }}{{ end }}
+          {{ $langCodes := dict "zh-cn" "ZH" "en" "EN" "es" "ES" "ru" "RU" "fr" "FR" "ar" "AR" "pt" "PT" "de" "DE" }}
+          <details class="ref-lang-switch" data-lang-switch>
+            <summary class="ref-lang-btn" aria-label="{{ T "select_language" }}">
+              <img class="ref-lang-flag" src="/images/flags/{{ site.Language.Lang }}.svg?v=20261228b" width="24" height="16" alt="" />
+              <span class="ref-lang-current">{{ site.Language.Label }}</span>
+              <span class="ref-lang-caret" aria-hidden="true">▾</span>
+            </summary>
+            <div class="ref-lang-menu">
               {{ range site.Languages }}
               {{ $pfx := "" }}{{ if ne .Lang "zh-cn" }}{{ $pfx = printf "/%s" .Lang }}{{ end }}
-              <option value="{{ $pfx }}{{ $curPath }}"{{ if eq .Lang site.Language.Lang }} selected{{ end }}>{{ .Label }}</option>
+              <a class="ref-lang-opt{{ if eq .Lang site.Language.Lang }} is-active{{ end }}" href="{{ $pfx }}{{ $curPath }}" title="{{ .Label }}">
+                <img class="ref-lang-flag" src="/images/flags/{{ .Lang }}.svg?v=20261228b" width="24" height="16" alt="" />
+                <span class="ref-lang-code">{{ index $langCodes .Lang }}</span>
+              </a>
               {{ end }}
-            </select>
-          </div>
+            </div>
+          </details>
         </div>
       </div>
     </header>
@@ -114,6 +122,6 @@
     </footer>
 
     <a class="ref-back-top" href="#main" aria-label="{{ T "back_to_top" }}">↑</a>
-    <script src="/js/reference.js"></script>
+    <script src="/js/reference.js?v=20261228b"></script>
   </body>
 </html>

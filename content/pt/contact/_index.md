@@ -1,8 +1,8 @@
 ---
 title: Contacto
-description: Conte-nos sobre a sua linha de produção e necessidades de equipamento. Um consultor responde num dia útil.
+description: "Indique o orçamento, as condições do local e a produção-alvo para receber uma recomendação de equipamento adequada."
 eyebrow: Contacto
-lead: Indique-nos o local, as máquinas e a data de início. Um consultor responderá num dia útil com um orçamento escrito.
+lead: "Independentemente de a sua empresa pretender instalar uma máquina semiautomática compacta para tijolos ou uma linha completa de produção automática de blocos, solicitamos o envio do orçamento, das condições do local e da produção-alvo. Com base nestes elementos, efetuaremos uma avaliação técnica e recomendaremos a solução de equipamento adequada ao seu projeto."
 sections:
 - type: faq
   eyebrow: Antes de nos escrever
@@ -13,8 +13,3 @@ sections:
   title: Preços e como trabalhamos
   group: pricing
 ---
-## O que acontece a seguir
-
-A real advisor replies within one working day, not an autoresponder. If the fit looks right, we arrange a 30-minute call and send a written quotation. If it does not, we say so and point you to a better supplier.
-
-We do not sell enquiry details to third parties or add you to marketing lists.

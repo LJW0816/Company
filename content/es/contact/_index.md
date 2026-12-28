@@ -1,8 +1,8 @@
 ---
 title: Contacto
-description: Cuéntenos sobre su línea de producción y sus necesidades de equipo. Un asesor responde en un día hábil.
+description: "Indique su presupuesto, las condiciones del emplazamiento y la producción objetivo para recibir una recomendación de equipo adaptada."
 eyebrow: Contacto
-lead: Indíquenos el emplazamiento, las máquinas y la fecha de inicio. Un asesor responderá en un día hábil y le enviará un presupuesto por escrito.
+lead: "Ya sea que su empresa planee incorporar una máquina semiautomática compacta para fabricar ladrillos o una línea automática completa de producción de bloques, sírvase indicar su presupuesto, las condiciones del emplazamiento y la producción objetivo. A partir de estos datos realizaremos una evaluación técnica y le recomendaremos la solución de equipo adecuada para su proyecto de fabricación de ladrillos."
 sections:
 - type: faq
   eyebrow: Antes de escribirnos
@@ -13,8 +13,3 @@ sections:
   title: Precios y forma de trabajar
   group: pricing
 ---
-## Qué ocurre a continuación
-
-A real advisor replies within one working day, not an autoresponder. If the fit looks right, we arrange a 30-minute call and send a written quotation. If it does not, we say so and point you to a better supplier.
-
-We do not sell enquiry details to third parties or add you to marketing lists.

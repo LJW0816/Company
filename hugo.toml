@@ -196,7 +196,7 @@ capitalizeListTitles = false
     action = 'https://form.dsdm.cc.cd/api/submit/9d4250c3-26b8-4d87-9b59-4d0ad5a1ce69'
     honeypot = '_gotcha'
     method = 'POST'
-    successMessage = '已收到，设备顾问会在一个工作日内与你联系。'
+        successMessage = '已收到您的咨询，我们将结合您提供的信息进行评估。'
 
   [[params.social]]
     name = '销售邮箱'
@@ -261,7 +261,7 @@ capitalizeListTitles = false
         text = 'From brick machine production and sales to installation and consumables supply. Sixteen years focused on one thing: keeping brick lines producing on site.'
         note = ''
       [languages.en.params.contactForm]
-        successMessage = 'Received. An advisor will get back to you within one working day.'
+        successMessage = 'Thank you. Your enquiry has been received and will be reviewed.'
       [languages.en.params.seo]
         titleSeparator = '·'
         organizationType = 'Corporation'
@@ -316,7 +316,7 @@ capitalizeListTitles = false
       [languages.es.params.footer]
         text = 'Desde la fabricación y venta de máquinas de ladrillos hasta la instalación y el suministro de consumibles. Dieciséis años dedicados a un objetivo: mantener las líneas produciendo en obra.'
       [languages.es.params.contactForm]
-        successMessage = 'Recibido. Un asesor se pondrá en contacto con usted en un día hábil.'
+        successMessage = 'Gracias. Hemos recibido su consulta y procederemos a su revisión.'
       [[languages.es.params.social]]
         name = 'Correo de ventas'
         icon = 'mail'
@@ -367,7 +367,7 @@ capitalizeListTitles = false
       [languages.ru.params.footer]
         text = 'От производства и продажи Brick-оборудования до монтажа и поставки расходников. Шестнадцать лет мы делаем одно: поддерживаем стабильную работу линий на площадке.'
       [languages.ru.params.contactForm]
-        successMessage = 'Заявка получена. Консультант свяжется с вами в течение одного рабочего дня.'
+        successMessage = 'Спасибо. Ваш запрос получен и будет рассмотрен.'
       [[languages.ru.params.social]]
         name = 'Эл. почта отдела продаж'
         icon = 'mail'
@@ -418,7 +418,7 @@ capitalizeListTitles = false
       [languages.fr.params.footer]
         text = 'De la fabrication et la vente de machines à briques à l’installation et à la fourniture de consommables. Seize ans concentrés sur un seul objectif : garder vos lignes en production sur site.'
       [languages.fr.params.contactForm]
-        successMessage = 'Message reçu. Un conseiller vous contactera sous un jour ouvré.'
+        successMessage = 'Merci. Votre demande a bien été reçue et sera examinée.'
       [[languages.fr.params.social]]
         name = 'E-mail commercial'
         icon = 'mail'
@@ -470,7 +470,7 @@ capitalizeListTitles = false
       [languages.ar.params.footer]
         text = 'من تصنيع وبيع آلات الطوب إلى التركيب وتوريد المواد الاستهلاكية. ستة عشر عاماً نركز على أمر واحد: إبقاء خطوط الإنتاج تعمل بثبات في الموقع.'
       [languages.ar.params.contactForm]
-        successMessage = 'تم الاستلام. سيتواصل معك المستشار خلال يوم عمل واحد.'
+        successMessage = 'شكراً لكم. تم استلام استفساركم وسيتم مراجعته.'
       [[languages.ar.params.social]]
         name = 'بريد المبيعات'
         icon = 'mail'
@@ -521,7 +521,7 @@ capitalizeListTitles = false
       [languages.pt.params.footer]
         text = 'Da produção e venda de máquinas de tijolos à instalação e fornecimento de consumíveis. Dezasseis anos focados numa só coisa: manter as linhas a produzir no local.'
       [languages.pt.params.contactForm]
-        successMessage = 'Recebido. Um consultor entrará em contacto consigo num dia útil.'
+        successMessage = 'Obrigado. A sua consulta foi recebida e será analisada.'
       [[languages.pt.params.social]]
         name = 'E-mail de vendas'
         icon = 'mail'
@@ -572,7 +572,7 @@ capitalizeListTitles = false
       [languages.de.params.footer]
         text = 'Von der Herstellung und dem Verkauf von Ziegelmaschinen bis zu Montage und Verbrauchsmaterial. Sechzehn Jahre mit einem Ziel: Produktionslinien vor Ort stabil in Betrieb halten.'
       [languages.de.params.contactForm]
-        successMessage = 'Eingegangen. Ein Berater meldet sich innerhalb eines Werktags bei Ihnen.'
+        successMessage = 'Vielen Dank. Ihre Anfrage ist eingegangen und wird geprüft.'
       [[languages.de.params.social]]
         name = 'Vertriebs-E-Mail'
         icon = 'mail'
