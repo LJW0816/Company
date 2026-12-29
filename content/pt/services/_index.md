@@ -2,7 +2,8 @@
 title: Centro de Produtos
 description: Duas linhas de produtos — máquinas totalmente automáticas e semiautomáticas — para diferentes capacidades e condições de obra.
 eyebrow: Centro de Produtos
-lead: Escolha uma linha totalmente automática ou uma máquina semiautomática conforme a sua capacidade e obra. Ambas incluem aconselhamento de configuração, entrega, instalação e formação de operadores.
+sampleTitle: "Amostras de tijolos acabados"
+sampleDesc: "Com a troca de molde, a máquina produz blocos ocos, tijolos maciços, pavimentos interligados, placas coloridas, meio-fio e peças de formatos especiais. As amostras abaixo são produtos reais das nossas máquinas, com geometria regular, arestas nítidas e bom acabamento superficial."
 layout: product-hub
 productCategories:
 - title: Máquinas totalmente automáticas

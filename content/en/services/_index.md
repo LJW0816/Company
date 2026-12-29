@@ -2,7 +2,8 @@
 title: "Product Center"
 description: "Two product lines — fully automatic and semi-automatic machines — for different capacities and site conditions."
 eyebrow: "Product Center"
-lead: "Choose a full automatic line or a semi-automatic machine based on your capacity and site. Both lines include configuration advice, delivery, installation and operator training."
+sampleTitle: "Finished Brick Samples"
+sampleDesc: "By changing moulds, the machine can form hollow blocks, solid bricks, interlocking pavers, coloured tiles, kerbstones and custom-shaped units. The samples shown below are actual finished products from our brick machines, demonstrating consistent shape, crisp edges and surface finish."
 layout: "product-hub"
 productCategories:
   - title: "Fully Automatic Machines"

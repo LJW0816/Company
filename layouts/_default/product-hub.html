@@ -5,9 +5,19 @@
 
   <section class="ref-section ref-catalog">
     <div class="ref-container">
-      <div class="ref-catalog-lead">
-        {{ with .Params.lead }}<p>{{ . }}</p>{{ end }}
+      {{ with .Params.sampleTitle }}
+      <div class="ref-samples">
+        <div class="ref-samples__media">
+          <video controls preload="metadata" playsinline poster="/images/brick-samples-poster.jpg?v=20261229" aria-label="{{ . }}">
+            <source src="/videos/brick-samples.mp4?v=20261229" type="video/mp4" />
+          </video>
+        </div>
+        <div class="ref-samples__body">
+          <h2 class="ref-samples__title">{{ . }}</h2>
+          {{ with $.Params.sampleDesc }}<p class="ref-samples__desc">{{ . }}</p>{{ end }}
+        </div>
       </div>
+      {{ end }}
 
       <div class="ref-catalog-layout">
         <aside class="ref-catalog-side">

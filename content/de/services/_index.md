@@ -2,7 +2,8 @@
 title: Produktzentrum
 description: Zwei Produktlinien — vollautomatische und halbautomatische Maschinen — für unterschiedliche Kapazitäten und Standortbedingungen.
 eyebrow: Produktzentrum
-lead: Wählen Sie je nach Kapazität und Standort eine vollautomatische Linie oder eine halbautomatische Maschine. Beide Varianten umfassen Konfigurationsberatung, Lieferung, Montage und Bedienerschulung.
+sampleTitle: "Muster der fertigen Ziegel"
+sampleDesc: "Durch einen Formwechsel lassen sich Hohlblocksteine, Vollziegel, Verbundpflaster, farbige Platten, Bordsteine und Sonderformen herstellen. Die nachfolgenden Muster stammen aus der tatsächlichen Produktion unserer Maschinen und zeigen gleichmäßige Formen, scharfe Kanten und eine saubere Oberfläche."
 layout: product-hub
 productCategories:
 - title: Vollautomatische Maschinen
