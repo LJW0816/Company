@@ -2,5 +2,5 @@
 title: Kontakt
 description: "Teilen Sie Budget, Standortbedingungen und angestrebte Leistung mit, um eine passende Anlagenempfehlung zu erhalten."
 eyebrow: Kontakt
-lead: "Ob Ihr Unternehmen eine kompakte halbautomatische Ziegelmaschine oder eine vollständig automatische Blockproduktionslinie plant, bitten wir um Angaben zu Budget, Standortbedingungen und angestrebter Leistung. Auf dieser Grundlage führen wir eine technische Bewertung durch und empfehlen eine geeignete Anlagenlösung für Ihr Projekt."
+lead: "Ob Ihr Unternehmen kompakte halbautomatische Ziegelgeräte anschaffen oder eine vollständig automatische Blockproduktionslinie errichten möchte, bitten wir um Angaben zu Ihrem Budgetrahmen, den Standortbedingungen und der angestrebten Leistung. Wir nehmen uns Zeit, Ihre tatsächlichen Anforderungen zu verstehen, führen die entsprechende technische Bewertung durch und empfehlen eine passende Gerätekonfiguration für Ihr Projekt."
 ---
