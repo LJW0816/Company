@@ -152,6 +152,7 @@ capitalizeListTitles = false
 
   [params.navCta]
     label = '获取设备报价'
+    languageName = '获取设备报价'
     url = '/contact/'
 
   [params.address]
@@ -220,11 +221,13 @@ capitalizeListTitles = false
 [languages]
   [languages.zh-cn]
     label = '中文'
+    languageName = '中文'
     weight = 1
     contentDir = 'content/zh'
 
   [languages.en]
     label = 'English'
+    languageName = 'English'
     weight = 2
     locale = 'en-US'
     contentDir = 'content/en'
@@ -288,6 +291,7 @@ capitalizeListTitles = false
   # -------------------------------------------------------------------------
   [languages.es]
     label = 'Español'
+    languageName = 'Español'
     weight = 3
     locale = 'es-ES'
     contentDir = 'content/es'
@@ -339,6 +343,7 @@ capitalizeListTitles = false
   # -------------------------------------------------------------------------
   [languages.ru]
     label = 'Русский'
+    languageName = 'Русский'
     weight = 4
     locale = 'ru-RU'
     contentDir = 'content/ru'
@@ -390,6 +395,7 @@ capitalizeListTitles = false
   # -------------------------------------------------------------------------
   [languages.fr]
     label = 'Français'
+    languageName = 'Français'
     weight = 5
     locale = 'fr-FR'
     contentDir = 'content/fr'
@@ -441,6 +447,7 @@ capitalizeListTitles = false
   # -------------------------------------------------------------------------
   [languages.ar]
     label = 'العربية'
+    languageName = 'العربية'
     weight = 6
     locale = 'ar-SA'
     direction = 'rtl'
@@ -493,6 +500,7 @@ capitalizeListTitles = false
   # -------------------------------------------------------------------------
   [languages.pt]
     label = 'Português'
+    languageName = 'Português'
     weight = 7
     locale = 'pt-PT'
     contentDir = 'content/pt'
@@ -544,6 +552,7 @@ capitalizeListTitles = false
   # -------------------------------------------------------------------------
   [languages.de]
     label = 'Deutsch'
+    languageName = 'Deutsch'
     weight = 8
     locale = 'de-DE'
     contentDir = 'content/de'

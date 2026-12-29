@@ -1,6 +1,6 @@
 {{ $p := site.LanguagePrefix }}<!DOCTYPE html>
 {{ $ogLocale := "zh_CN" }}{{ if eq site.Language.Lang "en" }}{{ $ogLocale = "en_US" }}{{ else if eq site.Language.Lang "es" }}{{ $ogLocale = "es_ES" }}{{ else if eq site.Language.Lang "ru" }}{{ $ogLocale = "ru_RU" }}{{ else if eq site.Language.Lang "fr" }}{{ $ogLocale = "fr_FR" }}{{ else if eq site.Language.Lang "ar" }}{{ $ogLocale = "ar_SA" }}{{ else if eq site.Language.Lang "pt" }}{{ $ogLocale = "pt_PT" }}{{ else if eq site.Language.Lang "de" }}{{ $ogLocale = "de_DE" }}{{ end }}
-<html lang="{{ site.Language.Lang }}" dir="{{ site.Language.Direction | default "ltr" }}">
+<html lang="{{ site.Language.Lang }}" dir="{{ if eq site.Language.Lang "ar" }}rtl{{ else }}ltr{{ end }}">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -59,13 +59,13 @@
           <details class="ref-lang-switch" data-lang-switch>
             <summary class="ref-lang-btn" aria-label="{{ T "select_language" }}">
               <img class="ref-lang-flag" src="/images/flags/{{ site.Language.Lang }}.svg?v=20261228b" width="24" height="16" alt="" />
-              <span class="ref-lang-current">{{ site.Language.Label }}</span>
+              <span class="ref-lang-current">{{ site.Language.LanguageName }}</span>
               <span class="ref-lang-caret" aria-hidden="true">▾</span>
             </summary>
             <div class="ref-lang-menu">
               {{ range site.Languages }}
               {{ $pfx := "" }}{{ if ne .Lang "zh-cn" }}{{ $pfx = printf "/%s" .Lang }}{{ end }}
-              <a class="ref-lang-opt{{ if eq .Lang site.Language.Lang }} is-active{{ end }}" href="{{ $pfx }}{{ $curPath }}" title="{{ .Label }}">
+              <a class="ref-lang-opt{{ if eq .Lang site.Language.Lang }} is-active{{ end }}" href="{{ $pfx }}{{ $curPath }}" title="{{ .LanguageName }}">
                 <img class="ref-lang-flag" src="/images/flags/{{ .Lang }}.svg?v=20261228b" width="24" height="16" alt="" />
                 <span class="ref-lang-code">{{ index $langCodes .Lang }}</span>
               </a>
