@@ -157,7 +157,7 @@ capitalizeListTitles = false
 
   [params.address]
     street = '中国山东省临沂市沂南县大庄经济开发区'
-    postalCode = '276305'
+    postalCode = '276300'
     city = '临沂'
     region = '山东'
     country = '中国'
@@ -245,7 +245,7 @@ capitalizeListTitles = false
       openingHours = 'Mon–Sat 08:00–18:00 (Beijing time)'
       [languages.en.params.address]
         street = 'Yinan County, Linyi, Shandong'
-        postalCode = '276305'
+        postalCode = '276300'
         city = 'Linyi'
         region = 'Shandong'
         country = 'China'
@@ -304,7 +304,7 @@ capitalizeListTitles = false
       openingHours = 'Lun–Sáb 08:00–18:00 (hora de Pekín)'
       [languages.es.params.address]
         street = 'Condado de Yinan, Linyi, Shandong'
-        postalCode = '276305'
+        postalCode = '276300'
         city = 'Linyi'
         region = 'Shandong'
         country = 'China'
@@ -356,7 +356,7 @@ capitalizeListTitles = false
       openingHours = 'Пн–Сб 08:00–18:00 (пекинское время)'
       [languages.ru.params.address]
         street = 'Уезд Инань, Линьи, Шаньдун'
-        postalCode = '276305'
+        postalCode = '276300'
         city = 'Линьи'
         region = 'Шаньдун'
         country = 'Китай'
@@ -408,7 +408,7 @@ capitalizeListTitles = false
       openingHours = 'Lun–Sam 08:00–18:00 (heure de Pékin)'
       [languages.fr.params.address]
         street = 'Comté de Yinan, Linyi, Shandong'
-        postalCode = '276305'
+        postalCode = '276300'
         city = 'Linyi'
         region = 'Shandong'
         country = 'Chine'
@@ -461,7 +461,7 @@ capitalizeListTitles = false
       openingHours = 'الإثنين–السبت 08:00–18:00 (بتوقيت بكين)'
       [languages.ar.params.address]
         street = 'مقاطعة يينان، لينيي، شاندونغ'
-        postalCode = '276305'
+        postalCode = '276300'
         city = 'لينيي'
         region = 'شاندونغ'
         country = 'الصين'
@@ -513,7 +513,7 @@ capitalizeListTitles = false
       openingHours = 'Seg–Sáb 08:00–18:00 (hora de Pequim)'
       [languages.pt.params.address]
         street = 'Condado de Yinan, Linyi, Shandong'
-        postalCode = '276305'
+        postalCode = '276300'
         city = 'Linyi'
         region = 'Shandong'
         country = 'China'
@@ -565,7 +565,7 @@ capitalizeListTitles = false
       openingHours = 'Mo–Sa 08:00–18:00 (Pekinger Zeit)'
       [languages.de.params.address]
         street = 'Landkreis Yinan, Linyi, Shandong'
-        postalCode = '276305'
+        postalCode = '276300'
         city = 'Linyi'
         region = 'Shandong'
         country = 'China'

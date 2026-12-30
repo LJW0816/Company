@@ -9,7 +9,7 @@ breadcrumbs: true
 ## Company
 
 Yinan Dingshengda Machinery Co., Ltd.  
-Yinan County, Linyi, Shandong 276305, China  
+Yinan County, Linyi, Shandong 276300, China  
 Email: liujw@dingshengdamachinery.com  
 Phone: +86 158 6393 5779
 

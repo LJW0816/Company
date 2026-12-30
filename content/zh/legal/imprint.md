@@ -11,7 +11,7 @@ breadcrumbs: true
 
 沂南县鼎盛达机械有限公司  
 地址：山东省临沂市沂南县  
-邮编：276305  
+邮编：276300  
 邮箱：liujw@dingshengdamachinery.com  
 电话：+86 158 6393 5779
 
