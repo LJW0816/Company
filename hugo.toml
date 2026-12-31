@@ -178,7 +178,7 @@ capitalizeListTitles = false
     primaryURL = '/contact/'
 
   [params.footer]
-    text = '从砖机生产、销售、安装，到配套耗材供应。十六年只做一件事：让制砖产线在现场稳定出料。'
+    text = '从砖机生产、销售、安装，到配套耗材供应。16年只做一件事：让制砖产线在现场稳定出料。'
     note = ''
 
   [params.seo]
@@ -265,7 +265,7 @@ capitalizeListTitles = false
         secondaryLabel = 'See our services'
         secondaryURL = '/en/services/'
       [languages.en.params.footer]
-        text = 'From brick machine production and sales to installation and consumables supply. Sixteen years focused on one thing: keeping brick lines producing on site.'
+        text = 'From brick machine production and sales to installation and consumables supply. 16 years focused on one thing: keeping brick lines producing on site.'
         note = ''
       [languages.en.params.contactForm]
         successMessage = 'Thank you. Your enquiry has been received and will be reviewed.'
@@ -322,7 +322,7 @@ capitalizeListTitles = false
         secondaryLabel = 'Ver nuestros servicios'
         secondaryURL = '/es/services/'
       [languages.es.params.footer]
-        text = 'Desde la fabricación y venta de máquinas de ladrillos hasta la instalación y el suministro de consumibles. Dieciséis años dedicados a un objetivo: mantener las líneas produciendo en obra.'
+        text = 'Desde la fabricación y venta de máquinas de ladrillos hasta la instalación y el suministro de consumibles. 16 años dedicados a un objetivo: mantener las líneas produciendo en obra.'
       [languages.es.params.contactForm]
         successMessage = 'Gracias. Hemos recibido su consulta y procederemos a su revisión.'
       [[languages.es.params.social]]
@@ -374,7 +374,7 @@ capitalizeListTitles = false
         secondaryLabel = 'Посмотреть услуги'
         secondaryURL = '/ru/services/'
       [languages.ru.params.footer]
-        text = 'От производства и продажи Brick-оборудования до монтажа и поставки расходников. Шестнадцать лет мы делаем одно: поддерживаем стабильную работу линий на площадке.'
+        text = 'От производства и продажи Brick-оборудования до монтажа и поставки расходников. 16 лет мы делаем одно: поддерживаем стабильную работу линий на площадке.'
       [languages.ru.params.contactForm]
         successMessage = 'Спасибо. Ваш запрос получен и будет рассмотрен.'
       [[languages.ru.params.social]]
@@ -426,7 +426,7 @@ capitalizeListTitles = false
         secondaryLabel = 'Voir nos services'
         secondaryURL = '/fr/services/'
       [languages.fr.params.footer]
-        text = 'De la fabrication et la vente de machines à briques à l’installation et à la fourniture de consommables. Seize ans concentrés sur un seul objectif : garder vos lignes en production sur site.'
+        text = 'De la fabrication et la vente de machines à briques à l’installation et à la fourniture de consommables. 16 ans concentrés sur un seul objectif : garder vos lignes en production sur site.'
       [languages.fr.params.contactForm]
         successMessage = 'Merci. Votre demande a bien été reçue et sera examinée.'
       [[languages.fr.params.social]]
@@ -479,7 +479,7 @@ capitalizeListTitles = false
         secondaryLabel = 'اطلع على خدماتنا'
         secondaryURL = '/ar/services/'
       [languages.ar.params.footer]
-        text = 'من تصنيع وبيع آلات الطوب إلى التركيب وتوريد المواد الاستهلاكية. ستة عشر عاماً نركز على أمر واحد: إبقاء خطوط الإنتاج تعمل بثبات في الموقع.'
+        text = 'من تصنيع وبيع آلات الطوب إلى التركيب وتوريد المواد الاستهلاكية. 16 عاماً نركز على أمر واحد: إبقاء خطوط الإنتاج تعمل بثبات في الموقع.'
       [languages.ar.params.contactForm]
         successMessage = 'شكراً لكم. تم استلام استفساركم وسيتم مراجعته.'
       [[languages.ar.params.social]]
@@ -531,7 +531,7 @@ capitalizeListTitles = false
         secondaryLabel = 'Ver os nossos serviços'
         secondaryURL = '/pt/services/'
       [languages.pt.params.footer]
-        text = 'Da produção e venda de máquinas de tijolos à instalação e fornecimento de consumíveis. Dezasseis anos focados numa só coisa: manter as linhas a produzir no local.'
+        text = 'Da produção e venda de máquinas de tijolos à instalação e fornecimento de consumíveis. 16 anos focados numa só coisa: manter as linhas a produzir no local.'
       [languages.pt.params.contactForm]
         successMessage = 'Obrigado. A sua consulta foi recebida e será analisada.'
       [[languages.pt.params.social]]
@@ -583,7 +583,7 @@ capitalizeListTitles = false
         secondaryLabel = 'Unsere Leistungen ansehen'
         secondaryURL = '/de/services/'
       [languages.de.params.footer]
-        text = 'Von der Herstellung und dem Verkauf von Ziegelmaschinen bis zu Montage und Verbrauchsmaterial. Sechzehn Jahre mit einem Ziel: Produktionslinien vor Ort stabil in Betrieb halten.'
+        text = 'Von der Herstellung und dem Verkauf von Ziegelmaschinen bis zu Montage und Verbrauchsmaterial. 16 Jahre mit einem Ziel: Produktionslinien vor Ort stabil in Betrieb halten.'
       [languages.de.params.contactForm]
         successMessage = 'Vielen Dank. Ihre Anfrage ist eingegangen und wird geprüft.'
       [[languages.de.params.social]]
