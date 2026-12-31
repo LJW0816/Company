@@ -7,7 +7,7 @@ sections:
   - type: about
     class: "about-machine-photo"
     title: "稳定设备，可靠服务，走向全球"
-    lead: "多年制造经验积累，让设备质量与售后服务成为客户长期信赖的基础。"
+    lead: "16年制造经验积累，让设备质量与售后服务成为客户长期信赖的基础。"
     image: images/about-factory.jpg
     imageAlt: "鼎盛达机械车间内的砖机设备"
     body: |
@@ -23,7 +23,7 @@ sections:
         text: "客户可到车间检查设备，砖机帮助众多客户建设盈利的本地砖厂。"
   - type: stats
     eyebrow: "用数字说话"
-    title: "16年积累"
+    title: "十六年积累"
   - type: about
     class: "service-feature"
     eyebrow: "服务保障 01"

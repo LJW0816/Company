@@ -7,7 +7,7 @@ sections:
 - type: about
   class: about-machine-photo
   title: Máquinas estáveis, serviço fiável, alcance global
-  lead: Years of manufacturing experience have made machine quality and after-sales service the foundation of long-term customer trust.
+  lead: 16 years of manufacturing experience have made machine quality and after-sales service the foundation of long-term customer trust.
   image: images/about-factory.jpg
   imageAlt: A brick making machine in the Dingshengda workshop
   body: 'Shandong Brick Making Machinery Co., Ltd. (DSD Machinery) is located in Linyi, near Qingdao Port in China, with convenient export access. We are a professional manufacturer focused on the R&D and

@@ -7,7 +7,7 @@ sections:
   - type: about
     class: "about-machine-photo"
     title: "Stable machines, reliable service, global reach"
-    lead: "Years of manufacturing experience have made machine quality and after-sales service the foundation of long-term customer trust."
+    lead: "16 years of manufacturing experience have made machine quality and after-sales service the foundation of long-term customer trust."
     image: images/about-factory.jpg
     imageAlt: "A brick making machine in the Dingshengda workshop"
     body: |
@@ -23,7 +23,7 @@ sections:
         text: "Customers are welcome to inspect equipment in our workshop, and our machines help build profitable local brick plants."
   - type: stats
     eyebrow: "In numbers"
-    title: "16 years of service"
+    title: "Sixteen years of service"
   - type: about
     class: "service-feature"
     eyebrow: "SERVICE 01"
