@@ -32,7 +32,7 @@ sections:
   - type: about
     eyebrow: "关于鼎盛达"
     title: "不只是生产砖机，更是保证产线一直出料"
-    lead: "鼎盛达机械成立于 2009 年。我们建有自有生产车间和耗材仓，安装工程师直接驻场，产线问题不等排期。"
+    lead: "鼎盛达机械成立于 2010 年。我们建有自有生产车间和耗材仓，安装工程师直接驻场，产线问题不等排期。"
     tone: muted
     image: images/concrete-mixer.png
     imageAlt: "搅拌机与配料系统为砖机生产线供料"
