@@ -10,6 +10,7 @@
     <link rel="canonical" href="{{ .Permalink }}" />
     <meta name="author" content="{{ site.Params.companyName }}" />
     {{ with site.Params.seo.googleSiteVerification }}<meta name="google-site-verification" content="{{ . }}" />{{ end }}
+    {{ with site.Params.seo.baiduSiteVerification }}<meta name="baidu-site-verification" content="{{ . }}" />{{ end }}
     {{/* 社交分享 / Open Graph */}}
     <meta property="og:site_name" content="{{ site.Params.companyName }}" />
     <meta property="og:type" content="website" />

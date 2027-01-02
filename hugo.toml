@@ -188,6 +188,8 @@ capitalizeListTitles = false
     organizationType = 'Corporation'
     # Google Search Console 验证串：从 GSC 复制后填入，留空则不输出
     googleSiteVerification = 'W6e6eNdQz8gKb6lbYVTLHUZgs0O6cFs6qHDADKcD-mI'
+    # 百度搜索资源平台 HTML 标签验证串
+    baiduSiteVerification = 'codeva-kzq4p8wnRz'
 
   [params.analytics]
     plausibleDomain = ''
@@ -273,6 +275,7 @@ capitalizeListTitles = false
         titleSeparator = '·'
         organizationType = 'Corporation'
         googleSiteVerification = 'W6e6eNdQz8gKb6lbYVTLHUZgs0O6cFs6qHDADKcD-mI'
+        baiduSiteVerification = 'codeva-kzq4p8wnRz'
       [[languages.en.params.social]]
         name = 'Sales email'
         icon = 'mail'
