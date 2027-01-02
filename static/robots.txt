@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dingshengdamachine.com/sitemap.xml
+Sitemap: https://www.dingshengdamachine.com/sitemap.xml
