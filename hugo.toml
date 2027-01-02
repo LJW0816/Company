@@ -2,10 +2,10 @@
 # 鼎盛达机械 · 制砖机械企业官网
 # 主题：hugo-theme-pico-corp
 # 构建：hugo.exe（在本文件所在目录运行 hugo --gc --cleanDestinationDir）
-# 部署前请把 baseURL 改成真实域名。
+# 正式主域名：统一使用 www
 # ---------------------------------------------------------------------------
 
-baseURL = '/'
+baseURL = 'https://www.dingshengdamachine.com/'
 title = '鼎盛达机械'
 theme = 'hugo-theme-pico-corp'
 defaultContentLanguage = 'zh-cn'

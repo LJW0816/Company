@@ -1,0 +1,12 @@
+{
+  "hugoVersion": "0.147.5",
+  "buildCommand": "hugo --gc --cleanDestinationDir",
+  "outputDirectory": "public",
+  "redirects": [
+    {
+      "source": "$host",
+      "destination": "$wwwhost",
+      "statusCode": 301
+    }
+  ]
+}
