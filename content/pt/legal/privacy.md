@@ -2,19 +2,13 @@
 title: Política de privacidade
 description: What this site collects, why, and how long it is kept.
 eyebrow: Informação legal
-lead: This is a demo site. Replace this text with your own policy and have it reviewed before launch.
+lead: This policy explains how we handle enquiry information you submit and the rights you have over your personal data.
 cta: false
 breadcrumbs: true
 ---
-## Conteúdo do modelo
-
-This page exists so the footer links resolve and so you have a structure to replace. Have a qualified professional review your own policy before publishing.
-
 ## O que este site recolhe
 
-Nothing by default. The theme loads no webfonts, no third-party scripts and sets no cookies. Your colour preference is stored in your browser's local storage and never leaves your device.
-
-If analytics are enabled through `params.analytics`, a third-party script is loaded and must be described here.
+By default, this site does not collect any personal information. It loads no third-party analytics scripts and sets no cookies. Your colour preference is stored only in your browser's local storage and never leaves your device.
 
 ## Pedidos
 
