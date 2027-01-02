@@ -25,6 +25,8 @@ capitalizeListTitles = false
 
 [minify]
   minifyOutput = true
+  # 保留 HTML 属性引号，满足百度站长 HTML 标签验证的严格格式要求
+  disableHTML = true
 
 [imaging]
   resampleFilter = 'Lanczos'
